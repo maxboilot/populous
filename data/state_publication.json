@@ -10,65 +10,32 @@
     "L17-VD235060DEC"
   ],
   "dernier_reel": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.8,
+          "duree": 3.4,
           "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi une commission mixte paritaire ?",
+          "titre": "C'est quoi une niche parlementaire ?",
           "type": "titre"
         },
         {
-          "duree": 4.2,
-          "kicker": "Le problème",
-          "texte": "Députés et sénateurs ne sont **pas d'accord** sur un texte.",
+          "kicker": "Le principe",
+          "sous": "réservé aux groupes d'opposition et minoritaires",
+          "titre": "Un **jour de séance** par mois",
+          "type": "mois"
+        },
+        {
+          "duree": 4.4,
+          "kicker": "Pourquoi ?",
+          "texte": "Ces groupes choisissent **les textes** qu'ils veulent faire examiner.",
           "type": "texte"
-        },
-        {
-          "groupes": [
-            {
-              "couleur": [
-                143,
-                166,
-                255
-              ],
-              "label": "**7 députés**",
-              "n": 7
-            },
-            {
-              "couleur": [
-                255,
-                140,
-                80
-              ],
-              "label": "**7 sénateurs**",
-              "n": 7
-            }
-          ],
-          "kicker": "La solution",
-          "titre": "Un compromis à **14**",
-          "type": "points"
-        },
-        {
-          "droite": {
-            "kicker": "Sinon",
-            "sous": "si le Gouvernement lui demande de statuer",
-            "titre": "**Dernier mot** à l'Assemblée"
-          },
-          "gauche": {
-            "kicker": "Si ça marche",
-            "sous": "si les deux assemblées l'adoptent",
-            "titre": "Texte **définitif**"
-          },
-          "titre": "Et ensuite ?",
-          "type": "compare"
         }
       ],
-      "source": "Source : senat.fr, « La commission mixte paritaire »"
+      "source": "Source : Constitution, art. 48"
     },
     "scrutin": null,
     "type_reel": "pedagogique"
@@ -111,7 +78,8 @@
     "article-49-3",
     "projet-ou-proposition",
     "amendement",
-    "cmp"
+    "cmp",
+    "niche-parlementaire"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
