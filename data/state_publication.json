@@ -10,7 +10,7 @@
     "L17-VD235060DEC"
   ],
   "dernier_reel": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -19,23 +19,40 @@
         {
           "duree": 3.4,
           "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi une niche parlementaire ?",
+          "titre": "Comment est voté le budget de l'État ?",
           "type": "titre"
         },
         {
-          "kicker": "Le principe",
-          "sous": "réservé aux groupes d'opposition et minoritaires",
-          "titre": "Un **jour de séance** par mois",
-          "type": "mois"
+          "duree": 4.2,
+          "kicker": "Le point de départ",
+          "texte": "Le Gouvernement dépose un **projet de loi de finances** pour l'année.",
+          "type": "texte"
         },
         {
-          "duree": 4.4,
-          "kicker": "Pourquoi ?",
-          "texte": "Ces groupes choisissent **les textes** qu'ils veulent faire examiner.",
+          "etapes": [
+            {
+              "kicker": "1re partie",
+              "sous": "Elle autorise l'État à les percevoir et fixe l'équilibre général des finances publiques",
+              "titre": "Les **recettes**"
+            },
+            {
+              "kicker": "2nde partie",
+              "sous": "C'est-à-dire les dépenses",
+              "titre": "Les **crédits**"
+            }
+          ],
+          "titre": "Deux parties, dans l'ordre",
+          "type": "etapes",
+          "verrou": true
+        },
+        {
+          "duree": 4.8,
+          "kicker": "Un ordre obligé",
+          "texte": "La seconde partie **ne peut pas être discutée** avant l'adoption de la première.",
           "type": "texte"
         }
       ],
-      "source": "Source : Constitution, art. 48"
+      "source": "Sources : loi organique relative aux lois de finances (art. 34 et 42)"
     },
     "scrutin": null,
     "type_reel": "pedagogique"
@@ -68,18 +85,8 @@
     10168
   ],
   "reels_pedagogiques_publies": [
-    "budget-deux-parties",
-    "naissance-loi",
-    "assemblee-nationale",
     "bleuet-11-novembre",
-    "senat",
-    "lire-un-vote",
-    "vote-solennel",
-    "article-49-3",
-    "projet-ou-proposition",
-    "amendement",
-    "cmp",
-    "niche-parlementaire"
+    "budget-deux-parties"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
