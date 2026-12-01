@@ -4271,6 +4271,18 @@
     "type": "scrutin"
   },
   {
+    "numero": 10205,
+    "date": "2026-11-30",
+    "titre": "Renforcer les interdictions de détenir un animal par la création d'un fichier national",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0380_texte-adopte-seance.pdf",
+    "themes": [
+      "environnement"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10181,
     "date": "2026-11-30",
     "titre": "L'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
@@ -4283,5 +4295,18 @@
       "agriculture"
     ],
     "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54724",
+    "date": "2026-11-30",
+    "titre": "Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "travail"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0381_texte-adopte-seance.pdf",
+    "type": "main_levee"
   }
 ]

@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-01T00:09:13.102423Z",
+  "generated_at": "2026-12-01T04:45:00.883842Z",
   "depuis": "2025-12-01",
-  "nombre": 122,
+  "nombre": 123,
   "lois": [
+    {
+      "numero": 10205,
+      "date": "2026-11-30",
+      "titre": "Renforcer les interdictions de détenir un animal par la création d'un fichier national",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "environnement"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 91,
+        "contre": 0,
+        "abstention": 7,
+        "absent": 483
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0380_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10181,
       "date": "2026-11-30",

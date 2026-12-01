@@ -1,6 +1,38 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235249DEC",
+   "dossier": "DLR5L17N54724",
+   "titre": "Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-11-30",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": null,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54724"
+  },
+  {
+   "id": "L17-VD235248DEC",
+   "dossier": "DLR5L17N55071",
+   "titre": "Renforcer les interdictions de détenir un animal par la création d’un fichier national",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-11-30",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10205,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55071"
+  },
+  {
    "id": "L17-VD235245DEC",
    "dossier": "DLR5L17N54904",
    "titre": "Assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement",
