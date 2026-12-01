@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-11-30T21:30:06.268843Z",
-  "depuis": "2025-11-30",
-  "nombre": 121,
+  "generated_at": "2026-12-01T00:09:13.102423Z",
+  "depuis": "2025-12-01",
+  "nombre": 122,
   "lois": [
+    {
+      "numero": 10181,
+      "date": "2026-11-30",
+      "titre": "L'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+      "titre_officiel": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+      "nature": null,
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "travail",
+        "social",
+        "agriculture"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 99,
+        "contre": 0,
+        "abstention": 4,
+        "absent": 478
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0379_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10168,
       "date": "2026-11-26",
