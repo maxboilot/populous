@@ -8,55 +8,49 @@
   ],
   "decisions_reel_publiees": [
     "L17-VD235059DEC",
-    "L17-VD235060DEC"
+    "L17-VD235060DEC",
+    "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.4,
-          "eyebrow": "Populous · Les institutions",
-          "titre": "Comment est voté le budget de l'État ?",
+          "duree": 3.8,
+          "eyebrow": "Votes du 30 novembre",
+          "titre": "2 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
-          "duree": 4.2,
-          "kicker": "Le point de départ",
-          "texte": "Le Gouvernement dépose un **projet de loi de finances** pour l'année.",
-          "type": "texte"
+          "chiffres": {
+            "abstention": 7,
+            "contre": 0,
+            "pour": 91
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 30 novembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
+          "type": "loi_resume"
         },
         {
-          "etapes": [
-            {
-              "kicker": "1re partie",
-              "sous": "Elle autorise l'État à les percevoir et fixe l'équilibre général des finances publiques",
-              "titre": "Les **recettes**"
-            },
-            {
-              "kicker": "2nde partie",
-              "sous": "C'est-à-dire les dépenses",
-              "titre": "Les **crédits**"
-            }
-          ],
-          "titre": "Deux parties, dans l'ordre",
-          "type": "etapes",
-          "verrou": true
-        },
-        {
-          "duree": 4.8,
-          "kicker": "Un ordre obligé",
-          "texte": "La seconde partie **ne peut pas être discutée** avant l'adoption de la première.",
-          "type": "texte"
+          "chiffres": null,
+          "couleur": "vert",
+          "eyebrow": "Vote du 30 novembre 2026",
+          "suite": "Le texte est transmis au Sénat, qui l’examine à son tour en première lecture.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi : Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine…",
+          "type": "loi_resume"
         }
       ],
-      "source": "Sources : loi organique relative aux lois de finances (art. 34 et 42)"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · assemblee-nationale.fr (dossier législatif)"
     },
     "scrutin": null,
-    "type_reel": "pedagogique"
+    "type_reel": "lois"
   },
   "dernier_sondage_publie": "2026-11-26|OpinonWay",
   "lois_publiees": [
@@ -84,7 +78,8 @@
     10102,
     10106,
     10117,
-    10168
+    10168,
+    10205
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
