@@ -35,21 +35,11 @@
   {
     "date": "2026-12-02",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Faciliter le financement de la rénovation énergétique par les économies d'énergie",
+    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire",
     "themes": [
-      "economie",
-      "environnement"
+      "education"
     ],
-    "dossier": "DLR5L17N55184",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-02",
-    "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Faire contribuer davantage les héritiers les plus fortunés",
-    "themes": [],
-    "dossier": "DLR5L17N55143",
+    "dossier": "DLR5L17N55305",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -78,13 +68,13 @@
   {
     "date": "2026-12-02",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées",
     "themes": [
-      "logement"
+      "education"
     ],
-    "dossier": "DLR5L16N47217",
+    "dossier": "DLR5L17N55308",
     "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
+    "lecture": "1ʳᵉ lecture"
   },
   {
     "date": "2026-12-02",
@@ -100,9 +90,29 @@
   {
     "date": "2026-12-02",
     "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Pour que toute amende soit payée",
+    "themes": [],
+    "dossier": "DLR5L17N55307",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "09:30",
     "ordre_du_jour": "Examen du texte — Proposition de loi visant à conforter la filière cinématographique en France",
     "themes": [],
     "dossier": "DLR5L16N48687",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Reconnaître l'approche « Une seule santé »",
+    "themes": [
+      "sante"
+    ],
+    "dossier": "DLR5L17N55309",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -116,6 +126,38 @@
     "dossier": "DLR5L17N54988",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "09:35",
+    "ordre_du_jour": "Examen du texte — Faciliter le financement de la rénovation énergétique par les économies d'énergie",
+    "themes": [
+      "economie",
+      "environnement"
+    ],
+    "dossier": "DLR5L17N55184",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "09:35",
+    "ordre_du_jour": "Examen du texte — Faire contribuer davantage les héritiers les plus fortunés",
+    "themes": [],
+    "dossier": "DLR5L17N55143",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "09:35",
+    "ordre_du_jour": "Examen du texte — Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+    "themes": [
+      "logement"
+    ],
+    "dossier": "DLR5L16N47217",
+    "scrutin_annonce": false,
+    "lecture": "2ᵉ lecture"
   },
   {
     "date": "2026-12-02",
