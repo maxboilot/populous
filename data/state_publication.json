@@ -12,7 +12,7 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -20,34 +20,38 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 30 novembre",
+          "eyebrow": "Votes du 1 décembre",
           "titre": "2 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
           "chiffres": {
-            "abstention": 7,
+            "abstention": 99,
             "contre": 0,
-            "pour": 91
+            "pour": 203
           },
           "couleur": "vert",
-          "eyebrow": "Vote du 30 novembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "eyebrow": "Vote du 1 décembre 2026",
+          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
+          "titre": "Proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième…",
           "type": "loi_resume"
         },
         {
-          "chiffres": null,
+          "chiffres": {
+            "abstention": 1,
+            "contre": 1,
+            "pour": 160
+          },
           "couleur": "vert",
-          "eyebrow": "Vote du 30 novembre 2026",
-          "suite": "Le texte est transmis au Sénat, qui l’examine à son tour en première lecture.",
+          "eyebrow": "Vote du 1 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi : Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine…",
+          "titre": "Proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
           "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · assemblee-nationale.fr (dossier législatif)"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
     },
     "scrutin": null,
     "type_reel": "lois"
@@ -81,7 +85,9 @@
     10106,
     10117,
     10168,
-    10205
+    10205,
+    10227,
+    10258
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
