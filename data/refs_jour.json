@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T06:58:39.705097Z",
+  "generated_at": "2026-12-02T21:27:35.287553Z",
   "source_note": "Dates et faits vérifiés (Légifrance, Assemblée nationale, France Mémoire, INA, Herodote.net, Encyclopædia Universalis). Couverture assumée comme partielle : seuls les jours reposant sur un fait vérifié sont renseignés.",
   "refs": {
     "01-01": [
@@ -5539,6 +5539,15 @@
         "titre": null,
         "texte": "victoire de l'UNR, aux élections législatives françaises.",
         "source": "https://fr.wikipedia.org/wiki/30_novembre"
+      }
+    ],
+    "12-01": [
+      {
+        "annee": 2026,
+        "categorie": "texte",
+        "titre": "Interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations",
+        "texte": "Ce jour-là, l'Assemblée nationale a adopté proposition de loi « Interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations », par 160 voix contre 1.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0383_texte-adopte-seance.pdf"
       }
     ],
     "12-02": [
