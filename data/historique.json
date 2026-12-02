@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-02T00:02:28.716348Z",
+  "generated_at": "2026-12-02T05:53:34.550259Z",
   "depuis": "2025-12-02",
-  "nombre": 123,
+  "nombre": 125,
   "lois": [
+    {
+      "numero": 10258,
+      "date": "2026-12-01",
+      "titre": "Interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations",
+      "titre_officiel": "l'ensemble de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 160,
+        "contre": 1,
+        "abstention": 1,
+        "absent": 418
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0383_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
+    {
+      "numero": 10227,
+      "date": "2026-12-01",
+      "titre": "Reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+      "nature": "proposition de loi",
+      "lecture": "deuxième lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "justice",
+        "environnement"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 203,
+        "contre": 0,
+        "abstention": 99,
+        "absent": 280
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0382_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10205,
       "date": "2026-11-30",

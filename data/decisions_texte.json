@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235261DEC",
+   "dossier": "DLR5L17N50645",
+   "titre": "Interdire la vente de chiens et de chats dans les foires et salons",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-01",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10258,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50645"
+  },
+  {
    "id": "L17-VD235256DEC",
    "dossier": "DLR5L17N53276",
    "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
@@ -13,7 +29,7 @@
    "adopte": true,
    "sans_modification": true,
    "premiere_assemblee": true,
-   "vote_ref": null,
+   "vote_ref": 10227,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53276"
   },
   {

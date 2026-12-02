@@ -141,32 +141,11 @@
   {
     "date": "2026-12-02",
     "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-    "themes": [],
-    "dossier": "DLR5L17N50645",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-02",
-    "heure": "14:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
     "themes": [],
     "dossier": "DLR5L16N46821",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-02",
-    "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-    "themes": [
-      "justice",
-      "environnement"
-    ],
-    "dossier": "DLR5L17N53276",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
   },
   {
     "date": "2026-12-02",
@@ -327,32 +306,11 @@
   {
     "date": "2026-12-04",
     "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-    "themes": [],
-    "dossier": "DLR5L17N50645",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
     "themes": [],
     "dossier": "DLR5L16N46821",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-    "themes": [
-      "justice",
-      "environnement"
-    ],
-    "dossier": "DLR5L17N53276",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
   },
   {
     "date": "2026-12-04",
@@ -367,18 +325,6 @@
   },
   {
     "date": "2026-12-07",
-    "heure": "16:00",
-    "ordre_du_jour": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N54951",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-07",
     "heure": "16:30",
     "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
     "themes": [
@@ -387,17 +333,6 @@
     "dossier": "DLR5L17N54344",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-08",
-    "heure": "15:00",
-    "ordre_du_jour": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-    "themes": [
-      "social"
-    ],
-    "dossier": "DLR5L17N53279",
-    "scrutin_annonce": false,
-    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-08",
@@ -421,17 +356,6 @@
     "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
     "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-08",
-    "heure": "21:30",
-    "ordre_du_jour": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-    "themes": [
-      "justice"
-    ],
-    "dossier": "DLR5L17N53159",
-    "scrutin_annonce": false,
-    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-09",
@@ -538,6 +462,17 @@
     "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
     "lecture": "Nouvelle lecture"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+    "themes": [
+      "social"
+    ],
+    "dossier": "DLR5L17N53279",
+    "scrutin_annonce": false,
+    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-10",

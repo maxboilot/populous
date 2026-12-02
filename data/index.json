@@ -4310,17 +4310,26 @@
     "type": "main_levee"
   },
   {
-    "numero": null,
-    "dossier": "DLR5L17N53276",
+    "numero": 10258,
     "date": "2026-12-01",
-    "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+    "titre": "Interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations",
     "adopte": true,
     "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0383_texte-adopte-seance.pdf",
+    "themes": [],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10227,
+    "date": "2026-12-01",
+    "titre": "Reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0382_texte-adopte-seance.pdf",
     "themes": [
       "justice",
       "environnement"
     ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0382_texte-adopte-seance.pdf",
-    "type": "main_levee"
+    "type": "scrutin"
   }
 ]
