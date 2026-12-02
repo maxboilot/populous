@@ -4308,5 +4308,19 @@
     ],
     "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0381_texte-adopte-seance.pdf",
     "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N53276",
+    "date": "2026-12-01",
+    "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "justice",
+      "environnement"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0382_texte-adopte-seance.pdf",
+    "type": "main_levee"
   }
 ]

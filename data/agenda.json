@@ -1,97 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Améliorer l’efficacité de l’État au niveau local",
-    "themes": [],
-    "dossier": "DLR5L17N55186",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Instaurer une motion de censure constructive",
-    "themes": [],
-    "dossier": "DLR5L17N55151",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Examen du texte — Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-    "themes": [
-      "environnement",
-      "institutions"
-    ],
-    "dossier": "DLR5L17N54778",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-    "themes": [
-      "sante",
-      "social"
-    ],
-    "dossier": "DLR5L17N55079",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-    "themes": [],
-    "dossier": "DLR5L17N50645",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
-    "themes": [],
-    "dossier": "DLR5L17N51549",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
-    "themes": [],
-    "dossier": "DLR5L16N46821",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-    "themes": [
-      "justice",
-      "environnement"
-    ],
-    "dossier": "DLR5L17N53276",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
-  },
-  {
-    "date": "2026-12-01",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
-    "themes": [
-      "environnement"
-    ],
-    "dossier": "DLR5L17N53067",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
-  },
-  {
     "date": "2026-12-02",
     "heure": "09:00",
     "ordre_du_jour": "Examen du texte — Projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
@@ -212,6 +120,15 @@
   {
     "date": "2026-12-02",
     "heure": "14:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
+    "themes": [],
+    "dossier": "DLR5L17N51549",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "14:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
     "themes": [
       "sante",
@@ -233,16 +150,7 @@
   {
     "date": "2026-12-02",
     "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
-    "themes": [],
-    "dossier": "DLR5L17N51549",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-02",
-    "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
     "themes": [],
     "dossier": "DLR5L16N46821",
     "scrutin_annonce": false,
@@ -251,7 +159,7 @@
   {
     "date": "2026-12-02",
     "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
     "themes": [
       "justice",
       "environnement"
@@ -263,7 +171,7 @@
   {
     "date": "2026-12-02",
     "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
     "themes": [
       "environnement"
     ],
@@ -398,6 +306,15 @@
   {
     "date": "2026-12-04",
     "heure": "09:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
+    "themes": [],
+    "dossier": "DLR5L17N51549",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-04",
+    "heure": "09:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
     "themes": [
       "sante",
@@ -419,16 +336,7 @@
   {
     "date": "2026-12-04",
     "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
-    "themes": [],
-    "dossier": "DLR5L17N51549",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
     "themes": [],
     "dossier": "DLR5L16N46821",
     "scrutin_annonce": false,
@@ -437,7 +345,7 @@
   {
     "date": "2026-12-04",
     "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
     "themes": [
       "justice",
       "environnement"
@@ -449,7 +357,7 @@
   {
     "date": "2026-12-04",
     "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
     "themes": [
       "environnement"
     ],
@@ -460,47 +368,14 @@
   {
     "date": "2026-12-07",
     "heure": "16:00",
-    "ordre_du_jour": "Discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
+    "ordre_du_jour": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
     "themes": [
-      "institutions"
-    ],
-    "dossier": "DLR5L17N53456",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-07",
-    "heure": "16:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-    "themes": [
+      "securite",
       "economie"
     ],
-    "dossier": "DLR5L17N54762",
+    "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-07",
-    "heure": "16:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-    "themes": [
-      "economie",
-      "defense"
-    ],
-    "dossier": "DLR5L17N54923",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-07",
-    "heure": "16:00",
-    "ordre_du_jour": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-    "themes": [
-      "justice"
-    ],
-    "dossier": "DLR5L17N53159",
-    "scrutin_annonce": false,
-    "lecture": "Commission mixte paritaire"
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-07",
@@ -526,18 +401,6 @@
   },
   {
     "date": "2026-12-08",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N54951",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-08",
     "heure": "16:30",
     "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
     "themes": [
@@ -550,22 +413,25 @@
   {
     "date": "2026-12-08",
     "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
+    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
     "themes": [
-      "institutions"
+      "securite",
+      "economie"
     ],
-    "dossier": "DLR5L17N53456",
+    "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-08",
     "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-    "themes": [],
-    "dossier": "DLR5L17N54703",
+    "ordre_du_jour": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N53159",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
+    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-09",
@@ -640,12 +506,38 @@
   },
   {
     "date": "2026-12-09",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-    "themes": [],
-    "dossier": "DLR5L17N54703",
+    "heure": "14:00",
+    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+    "themes": [
+      "economie"
+    ],
+    "dossier": "DLR5L17N54762",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "14:00",
+    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+    "themes": [
+      "economie",
+      "defense"
+    ],
+    "dossier": "DLR5L17N54923",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+    "themes": [
+      "securite",
+      "economie"
+    ],
+    "dossier": "DLR5L17N54951",
+    "scrutin_annonce": false,
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-10",
@@ -746,11 +638,14 @@
   {
     "date": "2026-12-11",
     "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-    "themes": [],
-    "dossier": "DLR5L17N54703",
+    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+    "themes": [
+      "securite",
+      "economie"
+    ],
+    "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-15",
@@ -858,5 +753,113 @@
     "dossier": "DLR5L17N54344",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+    "themes": [
+      "economie"
+    ],
+    "dossier": "DLR5L17N51430",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55308",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+    "themes": [
+      "institutions"
+    ],
+    "dossier": "DLR5L17N53267",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à ce que toute amende soit payée",
+    "themes": [],
+    "dossier": "DLR5L17N55307",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55305",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+    "themes": [],
+    "dossier": "DLR5L17N53771",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+    "themes": [
+      "sante"
+    ],
+    "dossier": "DLR5L17N55309",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N55306",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N54979",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-07",
+    "heure": "15:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+    "themes": [
+      "sante",
+      "securite",
+      "environnement"
+    ],
+    "dossier": "DLR5L17N55282",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
   }
 ]

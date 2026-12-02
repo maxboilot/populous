@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235256DEC",
+   "dossier": "DLR5L17N53276",
+   "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-01",
+   "lecture": "deuxieme",
+   "statut": "adoptée sans modification",
+   "adopte": true,
+   "sans_modification": true,
+   "premiere_assemblee": true,
+   "vote_ref": null,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53276"
+  },
+  {
    "id": "L17-VD235249DEC",
    "dossier": "DLR5L17N54724",
    "titre": "Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
