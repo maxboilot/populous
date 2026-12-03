@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-03T10:21:12.042110Z",
+  "generated_at": "2026-12-03T13:35:28.446354Z",
   "depuis": "2025-12-03",
-  "nombre": 126,
+  "nombre": 127,
   "lois": [
+    {
+      "numero": 10287,
+      "date": "2026-12-03",
+      "titre": "La réparation des préjudices résultant de la traite et de l'esclavage",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "defense"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 134,
+        "contre": 0,
+        "abstention": 49,
+        "absent": 400
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10287",
+      "type": "scrutin"
+    },
     {
       "numero": 10285,
       "date": "2026-12-02",

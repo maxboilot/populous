@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235332DEC",
+   "dossier": "DLR5L17N54448",
+   "titre": "La réparation des préjudices résultant de la traite et de l'esclavage",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-03",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": null,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54448"
+  },
+  {
    "id": "L17-VD235324DEC",
    "dossier": "DLR5L17N55079",
    "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
