@@ -211,6 +211,20 @@ export async function historique(env, requete) {
   return rep({ propositions: sorties });
 }
 
+// Relance d'une proposition (test ou échec de publication) : remise en attente pour 3 h et renvoi sur WhatsApp. Protégé par CLE_API.
+// N'a d'effet que si la vidéo est encore en mémoire (3 jours) et si la proposition n'a pas été publiée ni ignorée.
+export async function relancer(env, requete, now = Date.now()) {
+  if (!env.CLE_API || !egalConstant((requete.headers.get("authorization") || "").replace(/^Bearer /, ""), env.CLE_API)) return rep({ erreur: "non autorisé" }, 401);
+  const id = new URL(requete.url).searchParams.get("id") || "";
+  const prop = await kvJson(env, `prop:${id}`);
+  if (!prop) return rep({ erreur: "proposition introuvable" }, 404);
+  if (!["echec_publication", "expiree", "echec_envoi"].includes(prop.statut)) return rep({ erreur: `statut ${prop.statut} : relance impossible` }, 409);
+  if (!(await env.PROPS.get(`vid:${id}`, "arrayBuffer"))) return rep({ erreur: "vidéo plus en mémoire" }, 410);
+  prop.statut = "en_attente"; prop.expire = now + VALIDITE_MS; delete prop.erreur; await kvEcrire(env, `prop:${id}`, prop);
+  await envoyerProposition(env, id);
+  return rep({ id, statut: prop.statut, expire: new Date(prop.expire).toISOString() });
+}
+
 // Abonnement du compte WhatsApp Business (WABA_ID) à l'app Meta : sans lui, Meta n'envoie aucun événement au webhook.
 // GET : lit les apps abonnées ; POST : abonne l'app du jeton. Protégé par CLE_API.
 export async function abonnement(env, requete) {
@@ -358,6 +372,7 @@ export const gestionnaire = {
       if (u.pathname === "/webhook") return await webhook(env, requete);
       if (u.pathname === "/proposition" && requete.method === "POST") return await creerProposition(env, requete);
       if (u.pathname === "/quota" && requete.method === "GET") return await quota(env, requete);
+      if (u.pathname === "/relancer" && requete.method === "POST") return await relancer(env, requete);
       if (u.pathname === "/historique" && requete.method === "GET") return await historique(env, requete);
       if (u.pathname === "/abonnement" && (requete.method === "GET" || requete.method === "POST")) return await abonnement(env, requete);
       if (u.pathname === "/") return new Response("populous-validation", { status: 200 });
