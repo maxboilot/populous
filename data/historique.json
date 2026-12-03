@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-03T20:34:44.919654Z",
+  "generated_at": "2026-12-03T22:10:52.135789Z",
   "depuis": "2025-12-03",
-  "nombre": 127,
+  "nombre": 128,
   "lois": [
+    {
+      "numero": 10288,
+      "date": "2026-12-03",
+      "titre": "Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture).",
+      "nature": "proposition de loi",
+      "lecture": "deuxième lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "logement"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 60,
+        "contre": 0,
+        "abstention": 0,
+        "absent": 518
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0388_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10287,
       "date": "2026-12-03",

@@ -4346,6 +4346,18 @@
     "type": "scrutin"
   },
   {
+    "numero": 10288,
+    "date": "2026-12-03",
+    "titre": "Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0388_texte-adopte-seance.pdf",
+    "themes": [
+      "logement"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10287,
     "date": "2026-12-03",
     "titre": "La réparation des préjudices résultant de la traite et de l'esclavage",

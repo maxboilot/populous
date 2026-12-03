@@ -1,6 +1,40 @@
 [
   {
     "date": "2026-12-03",
+    "heure": "09:00",
+    "ordre_du_jour": "Discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
+    "themes": [
+      "defense"
+    ],
+    "dossier": "DLR5L17N54448",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-03",
+    "heure": "09:00",
+    "ordre_du_jour": "Discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
+    "themes": [
+      "sante",
+      "travail"
+    ],
+    "dossier": "DLR5L17N55118",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
+  },
+  {
+    "date": "2026-12-03",
+    "heure": "09:00",
+    "ordre_du_jour": "Discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+    "themes": [
+      "logement"
+    ],
+    "dossier": "DLR5L16N47217",
+    "scrutin_annonce": false,
+    "lecture": "2ᵉ lecture (Sénat)"
+  },
+  {
+    "date": "2026-12-03",
     "heure": "15:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
     "themes": [
@@ -58,17 +92,6 @@
   {
     "date": "2026-12-03",
     "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-    "themes": [
-      "defense"
-    ],
-    "dossier": "DLR5L17N54448",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
     "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
     "themes": [
       "environnement"
@@ -89,48 +112,15 @@
     "lecture": "1ʳᵉ lecture"
   },
   {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
+    "date": "2026-12-04",
+    "heure": "09:00",
+    "ordre_du_jour": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
     "themes": [
-      "sante",
-      "travail"
+      "environnement"
     ],
-    "dossier": "DLR5L17N55118",
-    "scrutin_annonce": false,
-    "lecture": "Lecture unique"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-    "themes": [
-      "logement"
-    ],
-    "dossier": "DLR5L16N47217",
+    "dossier": "DLR5L17N53067",
     "scrutin_annonce": false,
     "lecture": "2ᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-    "themes": [],
-    "dossier": "DLR5L17N51549",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-    "themes": [
-      "sante",
-      "social"
-    ],
-    "dossier": "DLR5L17N55079",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
   },
   {
     "date": "2026-12-04",
@@ -140,17 +130,6 @@
     "dossier": "DLR5L16N46821",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-04",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-    "themes": [
-      "environnement"
-    ],
-    "dossier": "DLR5L17N53067",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture"
   },
   {
     "date": "2026-12-07",
