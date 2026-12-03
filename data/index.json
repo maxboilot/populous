@@ -4323,6 +4323,19 @@
     "type": "scrutin"
   },
   {
+    "numero": 10285,
+    "date": "2026-12-02",
+    "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0385_texte-adopte-seance.pdf",
+    "themes": [
+      "sante",
+      "social"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10271,
     "date": "2026-12-02",
     "titre": "Création d'un ordre national des audioprothésistes",

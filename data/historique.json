@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-03T00:40:01.541238Z",
+  "generated_at": "2026-12-03T05:19:26.590058Z",
   "depuis": "2025-12-03",
-  "nombre": 125,
+  "nombre": 126,
   "lois": [
+    {
+      "numero": 10285,
+      "date": "2026-12-02",
+      "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "sante",
+        "social"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 121,
+        "contre": 26,
+        "abstention": 8,
+        "absent": 424
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0385_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10271,
       "date": "2026-12-02",
