@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235294DEC",
+   "dossier": "DLR5L17N51549",
+   "titre": "Création d’un ordre national des audioprothésistes",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-02",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10271,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51549"
+  },
+  {
    "id": "L17-VD235261DEC",
    "dossier": "DLR5L17N50645",
    "titre": "Interdire la vente de chiens et de chats dans les foires et salons",

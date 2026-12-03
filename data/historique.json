@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-02T18:19:51.167182Z",
-  "depuis": "2025-12-02",
+  "generated_at": "2026-12-03T00:40:01.541238Z",
+  "depuis": "2025-12-03",
   "nombre": 125,
   "lois": [
+    {
+      "numero": 10271,
+      "date": "2026-12-02",
+      "titre": "Création d'un ordre national des audioprothésistes",
+      "titre_officiel": "l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 114,
+        "contre": 29,
+        "abstention": 5,
+        "absent": 436
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0384_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10258,
       "date": "2026-12-01",
@@ -2904,27 +2925,6 @@
         "absent": 1
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0187_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4442,
-      "date": "2025-12-02",
-      "titre": "De fin de gestion pour 2025",
-      "titre_officiel": "l'ensemble du projet de loi de fin de gestion pour 2025 (texte de la commission mixte paritaire).",
-      "nature": "projet de loi",
-      "lecture": "texte de la commission mixte paritaire",
-      "solennel": true,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 217,
-        "contre": 213,
-        "abstention": 84,
-        "absent": 1
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0185_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]

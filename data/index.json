@@ -1,15 +1,5 @@
 [
   {
-    "numero": 4442,
-    "date": "2025-12-02",
-    "titre": "De fin de gestion pour 2025",
-    "adopte": true,
-    "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0185_texte-adopte-seance.pdf",
-    "themes": [],
-    "type": "scrutin"
-  },
-  {
     "numero": null,
     "dossier": "DLR5L17N52716",
     "date": "2025-12-03",
@@ -4330,6 +4320,16 @@
       "justice",
       "environnement"
     ],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10271,
+    "date": "2026-12-02",
+    "titre": "Création d'un ordre national des audioprothésistes",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0384_texte-adopte-seance.pdf",
+    "themes": [],
     "type": "scrutin"
   }
 ]
