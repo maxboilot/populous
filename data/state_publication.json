@@ -12,7 +12,7 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -20,38 +20,51 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 1 décembre",
-          "titre": "2 textes votés à l’Assemblée nationale",
+          "eyebrow": "Votes du 2 décembre au 3 décembre",
+          "titre": "3 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
           "chiffres": {
-            "abstention": 99,
-            "contre": 0,
-            "pour": 203
+            "abstention": 5,
+            "contre": 29,
+            "pour": 114
           },
           "couleur": "vert",
-          "eyebrow": "Vote du 1 décembre 2026",
-          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
+          "eyebrow": "Vote du 2 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième…",
+          "titre": "Proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
           "type": "loi_resume"
         },
         {
           "chiffres": {
-            "abstention": 1,
-            "contre": 1,
-            "pour": 160
+            "abstention": 8,
+            "contre": 26,
+            "pour": 121
           },
           "couleur": "vert",
-          "eyebrow": "Vote du 1 décembre 2026",
+          "eyebrow": "Vote du 2 décembre 2026",
           "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+          "titre": "Proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une…",
+          "type": "loi_resume"
+        },
+        {
+          "chiffres": {
+            "abstention": 49,
+            "contre": 0,
+            "pour": 134
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 3 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture)",
           "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46)"
     },
     "scrutin": null,
     "type_reel": "lois"
@@ -90,7 +103,10 @@
     10168,
     10205,
     10227,
-    10258
+    10258,
+    10271,
+    10285,
+    10287
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
