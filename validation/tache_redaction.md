@@ -8,7 +8,7 @@ Chaque exécution : repérer AU PLUS UNE actualité politique marquante, la vér
 
 ## 1. Choisir (au plus UNE actualité)
 - Cherche (WebSearch) l'actualité politique française des dernières heures : gouvernement, Assemblée et Sénat, présidentielle 2027, décisions de justice visant des responsables politiques, chiffres officiels (Insee, etc.), sondages majeurs, élections.
-- Ne retiens que ce qui est important et confirmé par au moins DEUX sources fiables indépendantes (AFP/Reuters, grands médias, sources officielles). Pas de rumeur, de polémique de réseaux sociaux ni de « petite phrase ».
+- Ne retiens que ce qui est important et confirmé par au moins DEUX sources fiables indépendantes : agences (AFP, Reuters), grands médias nationaux (Le Monde, Le Figaro, Libération, Les Échos, franceinfo, Radio France, France Télévisions, Public Sénat, LCP, BFMTV, TF1, Ouest-France, La Croix, L'Opinion…) ou sources officielles (Assemblée, Sénat, gouvernement, Insee, Conseil constitutionnel, tribunaux). Un site agrégateur ou peu connu ne compte pas comme source, même s'il reprend l'AFP : citer l'original. Pas de rumeur, de polémique de réseaux sociaux ni de « petite phrase ».
 - Vérifie aussi que Populous ne l'a pas déjà publié : `git log --oneline -40 -- data/reels_prets`.
 - Si rien ne mérite une proposition : réponds « Rien à proposer » (une ligne : pourquoi) et arrête-toi. C'est le cas le plus fréquent et c'est normal. N'installe rien dans ce cas.
 
@@ -22,7 +22,7 @@ Chaque exécution : repérer AU PLUS UNE actualité politique marquante, la vér
 ## 3. Préparer l'outil vidéo (seulement si tu as un sujet)
 ```bash
 command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) || (apt-get update -qq && apt-get install -y -qq ffmpeg)
-python3 -c "import PIL, numpy" 2>/dev/null || pip install -q pillow numpy
+python3 -I -c "from PIL import ImageFont; import numpy" 2>/dev/null || python3 -m pip install -q --ignore-installed --break-system-packages pillow numpy
 D=carrousels/moteur/reel/assets/audio
 [ -f $D/instru2.mp3 ] || openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in $D/instru2.mp3.enc -out $D/instru2.mp3 -pass env:INSTRU_CLE
 ```

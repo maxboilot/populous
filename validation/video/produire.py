@@ -19,6 +19,7 @@ def lancer(cmd, cwd, **kw):
     return subprocess.run(cmd, cwd=cwd, env=ENV, capture_output=True, text=True, **kw)
 
 def main(spec_path):
+    spec_path = str(Path(spec_path).resolve())      # construire_actu.py tourne dans un autre dossier : chemin absolu
     spec = json.loads(Path(spec_path).read_text(encoding="utf-8"))
     sortie = Path(os.environ.get("ACTUS_DIR") or ICI / "_rendus") / spec["id"]
     r = lancer([sys.executable, "-I", str(ICI / "construire_actu.py"), str(spec_path), str(sortie)], ICI)
