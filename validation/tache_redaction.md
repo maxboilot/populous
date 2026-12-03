@@ -10,6 +10,7 @@ Chaque exécution : repérer AU PLUS UNE actualité politique marquante, la vér
 - Cherche (WebSearch) l'actualité politique française des dernières heures : gouvernement, Assemblée et Sénat, présidentielle 2027, décisions de justice visant des responsables politiques, chiffres officiels (Insee, etc.), sondages majeurs, élections.
 - Ne retiens que ce qui est important et confirmé par au moins DEUX sources fiables indépendantes : agences (AFP, Reuters), grands médias nationaux (Le Monde, Le Figaro, Libération, Les Échos, franceinfo, Radio France, France Télévisions, Public Sénat, LCP, BFMTV, TF1, Ouest-France, La Croix, L'Opinion…) ou sources officielles (Assemblée, Sénat, gouvernement, Insee, Conseil constitutionnel, tribunaux). Un site agrégateur ou peu connu ne compte pas comme source, même s'il reprend l'AFP : citer l'original. Pas de rumeur, de polémique de réseaux sociaux ni de « petite phrase ».
 - Vérifie aussi que Populous ne l'a pas déjà publié : `git log --oneline -40 -- data/reels_prets`.
+- Fais plusieurs recherches (au moins 3, formulées différemment, dont une sur les dépêches AFP du jour) et, avant de conclure, examine les 2 ou 3 pistes les plus importantes en lisant les articles (WebFetch) : une page d'accueil ou une archive sans date ne suffit pas pour écarter une piste.
 - Si rien ne mérite une proposition : réponds « Rien à proposer » (une ligne : pourquoi) et arrête-toi. C'est le cas le plus fréquent et c'est normal. N'installe rien dans ce cas.
 
 ## 2. Vérifier
