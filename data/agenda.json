@@ -155,7 +155,7 @@
   {
     "date": "2026-12-07",
     "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
       "education"
     ],
@@ -166,7 +166,7 @@
   {
     "date": "2026-12-08",
     "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
       "education"
     ],
@@ -216,7 +216,7 @@
   {
     "date": "2026-12-09",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
       "education"
     ],
@@ -227,7 +227,7 @@
   {
     "date": "2026-12-09",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Proposition de loi visant à conforter la filière cinématographique en France (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Proposition de loi visant à conforter la filière cinématographique en France",
     "themes": [],
     "dossier": "DLR5L16N48687",
     "scrutin_annonce": false,
@@ -424,6 +424,17 @@
   },
   {
     "date": "2026-12-15",
+    "heure": "16:30",
+    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire (séance éventuelle)",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55305",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-15",
     "heure": "18:30",
     "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (séance éventuelle)",
     "themes": [
@@ -434,6 +445,17 @@
       "transports"
     ],
     "dossier": "DLR5L17N53140",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées (séance éventuelle)",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55308",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
