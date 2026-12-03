@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Envoie une proposition de post au Worker de validation (qui prévient Max sur WhatsApp), ou lit le quota du jour.
-Configuration : variables d'environnement CLE_API (et URL_VALIDATION, facultative) — c'est le cas de la tâche cloud —,
+Configuration : tâche cloud (ni CLE_API ni fichier) : aucune clé ici, le proxy de l'environnement ajoute l'en-tête Authorization (« secret réseau »).
+Sinon : variables d'environnement CLE_API (et URL_VALIDATION, facultative) — c'est le cas de la tâche cloud —,
 sinon ~/.populous/validation.env (Mac de Max, droits 600), deux lignes :  URL=https://populous-validation.<compte>.workers.dev   et   CLE_API=<clé>
 La clé n'est jamais affichée ni passée en argument de commande (curl la lit sur son entrée standard).
 Usage : python3 -I proposer.py quota
@@ -16,7 +17,8 @@ URL_DEFAUT = "https://populous-validation.maxboilotpopulous.workers.dev"
 
 def config():
     if os.environ.get("CLE_API"): return (os.environ.get("URL_VALIDATION") or URL_DEFAUT).rstrip("/"), os.environ["CLE_API"].strip()
-    if not CONF.exists(): raise SystemExit(f"STOP : {CONF} introuvable (le dispositif WhatsApp n'est pas encore configuré).")
+    if not CONF.exists():    # tâche cloud : la clé est ajoutée par le proxy (« secret réseau » de l'environnement)
+        return (os.environ.get("URL_VALIDATION") or URL_DEFAUT).rstrip("/"), None
     d = dict(l.strip().split("=", 1) for l in CONF.read_text().splitlines() if "=" in l and not l.startswith("#"))
     if not d.get("URL") or not d.get("CLE_API"): raise SystemExit("STOP : URL ou CLE_API manquant dans " + str(CONF))
     return d["URL"].rstrip("/"), d["CLE_API"]
@@ -25,7 +27,7 @@ def appeler(methode, chemin, formulaire=None):
     url, cle = config()
     cmd = ["curl", "-sS", "-m", "120", "-X", methode, "-w", "\n%{http_code}", "-K", "-", url + chemin]
     for k, v in (formulaire or {}).items(): cmd += ["-F", f"{k}={v}"]
-    r = subprocess.run(cmd, input=f'header = "Authorization: Bearer {cle}"\n', capture_output=True, text=True)
+    r = subprocess.run(cmd, input=f'header = "Authorization: Bearer {cle}"\n' if cle else "", capture_output=True, text=True)
     corps, _, code = r.stdout.rpartition("\n")
     try: j = json.loads(corps)
     except ValueError: j = {"brut": corps[:300]}

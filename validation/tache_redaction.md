@@ -3,7 +3,7 @@ Chaque exécution : repérer AU PLUS UNE actualité politique marquante, la vér
 
 ## 0. Avant tout (rapide)
 1. Lis `CLAUDE.md` à la racine (règles éditoriales non négociables : aucune position politique fabriquée, une source fiable au minimum, rien d'inventé, n'afficher que ce qui est sûr).
-2. `python3 -I validation/video/proposer.py quota`. Si la commande échoue (variable CLE_API absente, réseau) ou si `restantes` = 0 : arrête-toi et dis pourquoi en une phrase.
+2. `python3 -I validation/video/proposer.py quota`. Si la commande échoue (HTTP 401 : secret réseau du Worker absent ; réseau) ou si `restantes` = 0 : arrête-toi et dis pourquoi en une phrase.
 3. `python3 -I validation/video/proposer.py historique` : propositions des 3 derniers jours (titre, statut). Ne repropose jamais un sujet déjà proposé (quel que soit son statut), sauf fait nouveau important.
 
 ## 1. Choisir (au plus UNE actualité)
@@ -38,4 +38,4 @@ Si une étape échoue : arrête-toi et décris l'erreur exacte (rien n'est envoy
 - Termine par un compte rendu de 3 lignes : sujet, numéro de proposition, sources.
 
 ## Interdits
-Ne jamais commit, push, créer de branche ou de pull request, déclencher un workflow, ni publier sur Instagram/Facebook. Ne jamais afficher ni écrire une clé, un jeton ou un numéro de téléphone (CLE_API et INSTRU_CLE restent dans les variables d'environnement).
+Ne jamais commit, push, créer de branche ou de pull request, déclencher un workflow, ni publier sur Instagram/Facebook. Ne jamais afficher ni écrire une clé, un jeton ou un numéro de téléphone (la clé du Worker est ajoutée par le proxy de l’environnement ; INSTRU_CLE reste dans les variables d’environnement).
