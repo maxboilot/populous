@@ -338,6 +338,15 @@ async function trouverRun(env, depuis) {
   return candidats[0] || null;
 }
 
+// Statut final d'une proposition après le suivi du run (publiee, echec_publication, echec_story).
+async function marquer(env, id, statut, detail) {
+  const prop = await kvJson(env, `prop:${id}`);
+  if (!prop) return;
+  prop.statut = statut;
+  if (detail) prop.erreur = String(detail).slice(0, 300); else delete prop.erreur;
+  await kvEcrire(env, `prop:${id}`, prop);
+}
+
 export async function suivre(env, now = Date.now()) {
   const liste = (await kvJson(env, "watch")) || [];
   if (!liste.length) return 0;
@@ -350,6 +359,7 @@ export async function suivre(env, now = Date.now()) {
       w.runId = run.id;
       if (run.status !== "completed") { restants.push(w); continue; }
       if (run.conclusion !== "success") {
+        await marquer(env, w.id, w.etape === "story" ? "echec_story" : "echec_publication", run.html_url);
         await envoyerTexte(env, `❌ Proposition n°${w.id} : la publication ${w.etape === "story" ? "de la Story " : ""}a échoué (${run.conclusion}). Détail : ${run.html_url}\nCe qui a pu partir sur une plateforme est enregistré, rien n'est republié automatiquement.`);
         continue;
       }
@@ -358,6 +368,7 @@ export async function suivre(env, now = Date.now()) {
         restants.push({ ...w, etape: "story", runId: null, depuis: now });
         continue;
       }
+      await marquer(env, w.id, "publiee");
       await envoyerTexte(env, `🎉 Proposition n°${w.id} publiée : Reel sur Instagram et Facebook${w.story ? ", Story sur Instagram" : ""}.`);
     } catch (e) { console.error("suivi", e.message); restants.push(w); }
   }

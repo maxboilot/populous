@@ -160,6 +160,7 @@ test("STO : story_le dans meta ; la Story n'est déclenchée qu'après le succè
   await suivre(env, maintenant + 200_000);
   assert.ok(envoisWa(m3.appels).some((e) => e.type === "text" && /publiée/.test(e.text.body) && /Story/.test(e.text.body)));
   assert.deepEqual(JSON.parse(await env.PROPS.get("watch")), []);
+  assert.equal(JSON.parse(await env.PROPS.get("prop:1")).statut, "publiee");
 });
 
 test("échec du run : message d'échec, pas de Story", async () => {
@@ -172,6 +173,7 @@ test("échec du run : message d'échec, pas de Story", async () => {
   await suivre(env, maintenant + 90_000);
   assert.equal(m.appels.filter((a) => a.url.includes("/dispatches")).length, 0);
   assert.ok(envoisWa(m.appels).some((e) => e.type === "text" && /échoué/.test(e.text.body)));
+  assert.equal(JSON.parse(await env.PROPS.get("prop:1")).statut, "echec_publication");
 });
 
 test("NON : ignorée, vidéo supprimée, jamais publiée", async () => {
