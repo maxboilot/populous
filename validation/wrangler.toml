@@ -1,0 +1,28 @@
+name = "populous-validation"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Suivi des publications lancées après une validation : toutes les 2 minutes (sans effet quand rien n'est en cours).
+[triggers]
+crons = ["*/2 * * * *"]
+
+# À remplacer par l'identifiant donné par : npx wrangler kv namespace create PROPS
+[[kv_namespaces]]
+binding = "PROPS"
+id = "9ef39c452b0d4e4786ad8c5f521c88a7"
+
+[vars]
+# Identifiant du numéro d'envoi WhatsApp (numéro de test Meta, pas un secret). Compte WhatsApp Business (WABA) : 1833421374370013. App Meta « Validation Max » : 2429315387869075.
+WHATSAPP_PHONE_ID = "1516749651520680"
+WABA_ID = "1833421374370013"
+TEMPLATE_NAME = "proposition_a_valider"
+TEMPLATE_LANG = "fr"
+GRAPH_VERSION = "v25.0"
+
+# Secrets (jamais dans ce fichier) : npx wrangler secret put <NOM>
+#   WHATSAPP_TOKEN  jeton permanent d'un utilisateur système Meta
+#   APP_SECRET      clé secrète de l'application Meta (vérifie la signature des événements)
+#   VERIFY_TOKEN    mot de passe choisi pour valider l'URL du webhook côté Meta
+#   DESTINATAIRE    numéro de Max, chiffres seuls avec l'indicatif (33 6 ...)
+#   CLE_API         clé qui autorise la tâche de rédaction à créer des propositions
+#   GITHUB_TOKEN    jeton GitHub fine-grained du dépôt : Contents (lecture/écriture) + Actions (lecture/écriture)

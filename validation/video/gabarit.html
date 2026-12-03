@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      /*%%CSS_COMMUN%%*/
+      .host { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+      .t { position:absolute; white-space:nowrap; line-height:1; }
+      .soft { color:#BECAFF; }
+      .orb { position:absolute; width:900px; height:900px; border-radius:50%; }
+      .eb2 { position:absolute; left:90px; font-size:34px; line-height:1; letter-spacing:.07em; text-transform:uppercase; white-space:nowrap; }
+      .hl { position:absolute; left:90px; white-space:nowrap; line-height:1; letter-spacing:-.02em; }
+      .carte { position:absolute; left:90px; width:900px; border-radius:46px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="%%DUREE%%" data-width="1080" data-height="1920">
+
+      %%HOTES%%
+
+      <!-- carte Populous -->
+      <div id="hostFin" class="clip host" data-start="%%AF%%" data-duration="%%DF%%" data-track-index="%%PISTE_FIN%%" style="z-index:50">
+        %%FINALE_HTML%%
+      </div>
+
+      <audio id="son" src="assets/audio/bande_son.wav" data-start="0" data-duration="%%DUREE%%" data-track-index="90" data-volume="1"></audio>
+    </div>
+
+    <script>
+      /*%%LIB_JS%%*/
+      const P1 = %%P1%%, HOOKEND = %%HOOKEND%%;
+      const tl = gsap.timeline({ paused: true });
+      const blurIn = (sel, t, d = 0.32, y = 0) => tl.fromTo(sel, { opacity: 0, filter: "blur(12px)", y }, { opacity: 1, filter: "blur(0px)", y: 0, duration: d, ease: "power3.out" }, t);
+      const blurOut = (sel, t, d = 0.2) => tl.to(sel, { opacity: 0, filter: "blur(9px)", duration: d, ease: "power2.in" }, t);
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, y: 44, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.25)", transformOrigin: "50% 50%" }, t);
+      const monte = (sel, t) => tl.fromTo(sel, { y: 1920 }, { y: 0, duration: 0.42, ease: "power3.inOut" }, t);
+
+      /* accroche : lisible dès la première image */
+      tl.fromTo("#orbs", { rotation: 0 }, { rotation: 18, duration: HOOKEND, ease: "none", transformOrigin: "50% 50%" }, 0);
+      tl.fromTo("#a1", { filter: "blur(16px)" }, { filter: "blur(0px)", duration: 0.34, ease: "power3.out" }, 0);
+      blurIn("#a2", 0.18, 0.3); blurIn("#a0", 0.34, 0.28); blurIn("#a3", 0.48, 0.28);
+      ["#a0", "#a1", "#a2", "#a3"].forEach((s, i) => blurOut(s, P1 - 0.45 + i * 0.03));
+
+      %%SCENES_JS%%
+
+      %%FINALE_JS%%
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

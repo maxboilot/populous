@@ -1,0 +1,24 @@
+{
+  "id": "exemple-sarkozy-appel",
+  "kicker": "Affaire libyenne",
+  "ligne1": "Nicolas Sarkozy",
+  "ligne2": "condamné en appel",
+  "sous": "30 novembre 2026",
+  "scenes": [
+    {"type": "chiffre", "surtitre": "Cour d'appel de Paris", "titre": "La peine prononcée",
+     "grand": "5 ans", "ligne_a": "de prison ferme,", "ligne_b": "sans mandat de dépôt.",
+     "cartes": [{"titre": "100 000 € d'amende", "texte": "5 ans d'inéligibilité"}],
+     "notes": ["Pas d'incarcération immédiate.", "L'affaire : le financement libyen présumé de sa campagne présidentielle de 2007."]},
+    {"type": "cartes", "surtitre": "Dans le détail", "titre": "Ce que la cour a jugé",
+     "cartes": [
+       {"etiquette": "Coupable", "titre": "d'association de malfaiteurs.", "accent": true},
+       {"etiquette": "Relaxé", "titre": "de corruption passive", "texte": "couverte par l'immunité présidentielle."},
+       {"etiquette": "Relaxé aussi", "texte": "de financement illégal de campagne et de recel de détournement de fonds publics."}]},
+    {"type": "cartes", "surtitre": "Et maintenant ?", "titre": "Ce n'est pas définitif.",
+     "cartes": [
+       {"titre": "Un pourvoi en cassation est possible.", "texte": "Il est suspensif et porte sur le droit, sans rejuger les faits."},
+       {"titre": "Présumé innocent", "texte": "tant que la condamnation n'est pas définitive. Il conteste les faits.", "accent": true}],
+     "notes": ["Informations du 30 novembre 2026"]}
+  ],
+  "finale": {"surtitre": "Justice", "sources": "franceinfo · ICI · France 24 · Reuters"}
+}
