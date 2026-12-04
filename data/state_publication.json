@@ -12,7 +12,7 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -20,51 +20,38 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 2 décembre au 3 décembre",
-          "titre": "3 textes votés à l’Assemblée nationale",
+          "eyebrow": "Votes du 3 décembre",
+          "titre": "2 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
           "chiffres": {
-            "abstention": 5,
-            "contre": 29,
-            "pour": 114
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 2 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
-          "type": "loi_resume"
-        },
-        {
-          "chiffres": {
-            "abstention": 8,
-            "contre": 26,
-            "pour": 121
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 2 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une…",
-          "type": "loi_resume"
-        },
-        {
-          "chiffres": {
-            "abstention": 49,
+            "abstention": 0,
             "contre": 0,
-            "pour": 134
+            "pour": 60
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 3 décembre 2026",
+          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture)",
+          "type": "loi_resume"
+        },
+        {
+          "chiffres": {
+            "abstention": 26,
+            "contre": 21,
+            "pour": 84
           },
           "couleur": "vert",
           "eyebrow": "Vote du 3 décembre 2026",
           "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture)",
+          "titre": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première…",
           "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46)"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
     },
     "scrutin": null,
     "type_reel": "lois"
@@ -108,7 +95,9 @@
     10258,
     10271,
     10285,
-    10287
+    10287,
+    10288,
+    10315
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
