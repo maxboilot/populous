@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235348DEC",
+   "dossier": "DLR5L17N55142",
+   "titre": "Garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-03",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10315,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55142"
+  },
+  {
    "id": "L17-VD235332DEC",
    "dossier": "DLR5L17N54448",
    "titre": "La réparation des préjudices résultant de la traite et de l'esclavage",

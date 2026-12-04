@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-    "themes": [
-      "defense"
-    ],
-    "dossier": "DLR5L17N54448",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
-    "themes": [
-      "sante",
-      "travail"
-    ],
-    "dossier": "DLR5L17N55118",
-    "scrutin_annonce": false,
-    "lecture": "Lecture unique"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-    "themes": [
-      "logement"
-    ],
-    "dossier": "DLR5L16N47217",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture (Sénat)"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
-    "themes": [
-      "justice",
-      "institutions"
-    ],
-    "dossier": "DLR5L17N53375",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré",
-    "themes": [
-      "logement",
-      "transports"
-    ],
-    "dossier": "DLR5L17N55144",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés",
-    "themes": [],
-    "dossier": "DLR5L17N55143",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
-    "themes": [
-      "sante",
-      "agriculture"
-    ],
-    "dossier": "DLR5L17N55142",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire",
-    "themes": [
-      "education"
-    ],
-    "dossier": "DLR5L17N55127",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
-    "themes": [
-      "environnement"
-    ],
-    "dossier": "DLR5L17N55141",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-03",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique",
-    "themes": [
-      "environnement"
-    ],
-    "dossier": "DLR5L17N54858",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
     "date": "2026-12-04",
     "heure": "09:00",
     "ordre_du_jour": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
@@ -133,6 +21,17 @@
   },
   {
     "date": "2026-12-07",
+    "heure": "12:00",
+    "ordre_du_jour": "Examen du texte — Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+    "themes": [
+      "institutions"
+    ],
+    "dossier": "DLR5L17N53456",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-07",
     "heure": "16:30",
     "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
@@ -144,19 +43,8 @@
   },
   {
     "date": "2026-12-08",
-    "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
-    "themes": [
-      "education"
-    ],
-    "dossier": "DLR5L17N54344",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-08",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+    "heure": "14:45",
+    "ordre_du_jour": "Examen du texte — Projet de loi de financement de la sécurité sociale pour 2027",
     "themes": [
       "securite",
       "economie"
@@ -164,6 +52,17 @@
     "dossier": "DLR5L17N54951",
     "scrutin_annonce": false,
     "lecture": "Nouvelle lecture"
+  },
+  {
+    "date": "2026-12-08",
+    "heure": "16:30",
+    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N54344",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
   },
   {
     "date": "2026-12-09",
@@ -174,21 +73,6 @@
       "environnement"
     ],
     "dossier": "DLR5L17N55184",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-09",
-    "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (séance éventuelle)",
-    "themes": [
-      "sante",
-      "economie",
-      "environnement",
-      "agriculture",
-      "transports"
-    ],
-    "dossier": "DLR5L17N53140",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -209,6 +93,21 @@
     "ordre_du_jour": "Examen du texte — Proposition de loi visant à conforter la filière cinématographique en France",
     "themes": [],
     "dossier": "DLR5L16N48687",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "10:00",
+    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche",
+    "themes": [
+      "sante",
+      "economie",
+      "environnement",
+      "agriculture",
+      "transports"
+    ],
+    "dossier": "DLR5L17N53140",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -428,6 +327,39 @@
     "lecture": "1ʳᵉ lecture"
   },
   {
+    "date": "2026-12-15",
+    "heure": "21:30",
+    "ordre_du_jour": "Examen du texte — Simplifier le régime des nullités en procédure pénale (séance éventuelle)",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N54979",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Améliorer l’accueil des gens du voyage au sein des collectivités locales et renforcer l’encadrement juridique des occupations illicites (séance éventuelle)",
+    "themes": [
+      "institutions"
+    ],
+    "dossier": "DLR5L17N53267",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques (séance éventuelle)",
+    "themes": [
+      "economie"
+    ],
+    "dossier": "DLR5L17N51430",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
     "date": "2026-12-16",
     "heure": "09:00",
     "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées (séance éventuelle)",
@@ -435,6 +367,37 @@
       "education"
     ],
     "dossier": "DLR5L17N55308",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Renforcer la réponse pénale contre les narcotrafiquants (séance éventuelle)",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N55306",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Pour que toute amende soit payée (séance éventuelle)",
+    "themes": [],
+    "dossier": "DLR5L17N55307",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Reconnaître l'approche « Une seule santé » (séance éventuelle)",
+    "themes": [
+      "sante"
+    ],
+    "dossier": "DLR5L17N55309",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
