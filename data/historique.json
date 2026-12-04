@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-04T11:35:31.581275Z",
+  "generated_at": "2026-12-04T17:07:01.126487Z",
   "depuis": "2025-12-04",
-  "nombre": 129,
+  "nombre": 131,
   "lois": [
+    {
+      "numero": 10362,
+      "date": "2026-12-04",
+      "titre": "Reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+      "nature": "proposition de loi",
+      "lecture": "deuxième lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "environnement"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 16,
+        "contre": 7,
+        "abstention": 2,
+        "absent": 553
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10362",
+      "type": "scrutin"
+    },
+    {
+      "numero": 10349,
+      "date": "2026-12-04",
+      "titre": "Réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
+      "titre_officiel": "l'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 11,
+        "contre": 0,
+        "abstention": 1,
+        "absent": 565
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10349",
+      "type": "scrutin"
+    },
     {
       "numero": 10315,
       "date": "2026-12-03",

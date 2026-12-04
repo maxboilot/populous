@@ -4353,5 +4353,51 @@
       "defense"
     ],
     "type": "scrutin"
+  },
+  {
+    "numero": 10362,
+    "date": "2026-12-04",
+    "titre": "Reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10362",
+    "themes": [
+      "environnement"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10349,
+    "date": "2026-12-04",
+    "titre": "Réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10349",
+    "themes": [],
+    "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L16N46821",
+    "date": "2026-12-04",
+    "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
+    "adopte": true,
+    "statut": "adopte_modifie",
+    "themes": [],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0390_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N53067",
+    "date": "2026-12-04",
+    "titre": "Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "environnement"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0391_texte-adopte-seance.pdf",
+    "type": "main_levee"
   }
 ]
