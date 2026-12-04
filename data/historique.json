@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-04T03:18:22.558979Z",
+  "generated_at": "2026-12-04T06:08:48.689845Z",
   "depuis": "2025-12-04",
-  "nombre": 128,
+  "nombre": 129,
   "lois": [
+    {
+      "numero": 10315,
+      "date": "2026-12-03",
+      "titre": "Garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "sante",
+        "agriculture"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 84,
+        "contre": 21,
+        "abstention": 26,
+        "absent": 450
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0389_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10288,
       "date": "2026-12-03",

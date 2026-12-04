@@ -4318,6 +4318,19 @@
     "type": "scrutin"
   },
   {
+    "numero": 10315,
+    "date": "2026-12-03",
+    "titre": "Garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0389_texte-adopte-seance.pdf",
+    "themes": [
+      "sante",
+      "agriculture"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10288,
     "date": "2026-12-03",
     "titre": "Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
