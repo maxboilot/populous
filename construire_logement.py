@@ -53,7 +53,9 @@ USER_AGENT = "Populous-logement (https://github.com/maxboilot/populous)"
 DIDO = "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1"
 DATASET_SITADEL = "660432ce0b8987ef5dd9465d"
 DVF = "https://files.data.gouv.fr/geo-dvf/latest/csv"
-ANNEES_DVF = 5            # annees de prix affichees
+PERMIS_MAX_S = 3600        # au-dela, on garde les permis deja publies
+REQUETES_DIDO = 3         # requetes DiDo en parallele (au-dela : 429)
+ANNEES_DVF = 5           # annees de prix affichees
 MIN_VENTES = 30           # en dessous, pas de prix median
 PRIX_MIN, PRIX_MAX = 200, 30000
 SOURCES = {
@@ -71,17 +73,26 @@ ARRONDISSEMENTS = {
 
 
 def get(url, essais=4, **kw):
-    for i in range(essais):
+    limites = 0
+    i = 0
+    while i < essais:
         try:
             r = requests.get(url, timeout=(20, 400), headers={"User-Agent": USER_AGENT}, **kw)
             if r.status_code == 404:
                 return None
+            if r.status_code in (429, 502, 503, 504) and limites < 12:
+                # serveur sature ou lent (DiDo) : on patiente sans consommer un essai
+                limites += 1
+                attente = r.headers.get("Retry-After")
+                time.sleep(int(attente) if attente and attente.isdigit() else 15 * limites)
+                continue
             r.raise_for_status()
             return r
         except requests.RequestException:
             if i == essais - 1:
                 raise
             time.sleep(3 + 4 * i)
+            i += 1
 
 
 def ecrire_si_change(chemin, objet):
@@ -98,13 +109,58 @@ def ecrire_si_change(chemin, objet):
 
 
 # ------------------------------------------------------------------ permis
-def permis(codes):
+class PermisIndisponible(Exception):
+    pass
+
+
+def permis(codes, limite):
     """code -> {annee: (autorises, commences)} pour les annees civiles completes."""
     meta = get(f"{DIDO}/datasets/{DATASET_SITADEL}").json()
     rid = meta["datafiles"][0]["rid"]
-    r = get(f"{DIDO}/datafiles/{rid}/json", params={
-        "CODE_INSEE": "in:" + ",".join(codes), "TYPE_LGT": "eq:Tous Logements", "ANNEE": "gte:2016"})
-    lignes = r.json()
+    # Depuis novembre 2026, DiDo ne tient plus les gros exports : /json et /csv
+    # filtres finissent en 504 (Gateway Timeout), /rows sur les 100 villes a la
+    # fois aussi des qu'on trie (et sans tri l'ordre change d'une page a l'autre,
+    # des lignes sont sautees), le fichier complet met plus de 4 h a arriver.
+    # On lit donc /rows ville par ville, en tranches de 8 ans (96 mois : une
+    # page de 100 lignes suffit d'ordinaire). Si une tranche deborde (certaines
+    # communes ont des mois en double, ex. Cherbourg 2016), on la relit en
+    # entier triee par annee et mois. ~1 a 2 min par requete, quelques
+    # requetes en parallele (au-dela : 429).
+    annees = list(range(2016, dt.date.today().year + 1))
+    tranches = ["in:" + ",".join(str(a) for a in annees[i:i + 8]) for i in range(0, len(annees), 8)]
+
+    def tranche(args):
+        code, annees = args
+        if time.time() > limite:
+            raise PermisIndisponible("temps maximum depasse")
+        filtre = {"CODE_INSEE": f"eq:{code}", "TYPE_LGT": "eq:Tous Logements", "ANNEE": annees, "pageSize": 100}
+        p = get(f"{DIDO}/datafiles/{rid}/rows", params={**filtre, "page": 1}).json()
+        total, recues = int(p["total"]), p["data"]
+        if total > len(recues):
+            recues, n = [], 1
+            while len(recues) < total:
+                q = get(f"{DIDO}/datafiles/{rid}/rows", params={**filtre, "orderBy": "ANNEE,MOIS", "page": n}).json()
+                if not q["data"]:
+                    break
+                recues += q["data"]
+                n += 1
+        if len(recues) != total:
+            # on n'ecrit rien d'incomplet
+            raise PermisIndisponible(f"Permis {code} {annees} : {len(recues)} lignes sur {total}, abandon.")
+        return [{"CODE_INSEE": x["CODE_INSEE"], "ANNEE": x["ANNEE"], "MOIS": x["MOIS"],
+                 "LOG_AUT": x["LOG_AUT"] or 0, "LOG_COM": x["LOG_COM"] or 0} for x in recues]
+
+    with ThreadPoolExecutor(REQUETES_DIDO) as ex:
+        brutes = [x for lot in ex.map(tranche, [(c, t) for c in codes for t in tranches]) for x in lot]
+    # doublons : acceptes s'ils sont identiques, sinon on ne sait pas lequel croire
+    uniques = {}
+    for x in brutes:
+        cle = (x["CODE_INSEE"], x["ANNEE"], x["MOIS"])
+        if cle in uniques and uniques[cle] != x:
+            raise PermisIndisponible(f"Permis {cle} : deux lignes differentes pour le meme mois, abandon.")
+        uniques[cle] = x
+    lignes = list(uniques.values())
+    print(f"Permis : {len(brutes)} lignes recues, {len(lignes)} mois distincts.", flush=True)
     mois = {}
     for x in lignes:
         mois.setdefault(x["CODE_INSEE"], {}).setdefault(int(x["ANNEE"]), {})[x["MOIS"]] = (x["LOG_AUT"] or 0, x["LOG_COM"] or 0)
@@ -115,6 +171,20 @@ def permis(codes):
                         for a, m in par_an.items() if len(m) == 12}
     dernier = max((int(x["ANNEE"]), x["MOIS"]) for x in lignes) if lignes else None
     return sortie, dernier
+
+
+def permis_publies(codes):
+    """Permis deja publies dans data/logement/<insee>.json : code -> {annee: (autorises, commences)}."""
+    sortie = {}
+    for code in codes:
+        chemin = SORTIE / f"{code}.json"
+        if not chemin.exists():
+            continue
+        pe = json.loads(chemin.read_text(encoding="utf-8")).get("permis")
+        if pe:
+            sortie[code] = {a: (x, y) for a, x, y in zip(pe["annees"], pe["autorises"], pe["commences"])
+                            if x is not None and y is not None}
+    return sortie
 
 
 # --------------------------------------------------------------------- DVF
@@ -265,8 +335,14 @@ def main():
     par_code = {v["insee"]: v for v in villes}
     codes = list(par_code)
 
-    aut, dernier = permis(codes)
-    print(f"permis : {len(aut)} villes, dernière ligne {dernier} ({time.time() - t0:.0f} s)")
+    try:
+        aut, dernier = permis(codes, t0 + PERMIS_MAX_S)
+        print(f"permis : {len(aut)} villes, dernière ligne {dernier} ({time.time() - t0:.0f} s)")
+    except (PermisIndisponible, requests.RequestException, ValueError, KeyError) as e:
+        # DiDo tres lent ou en panne : on garde les permis deja publies (meme
+        # source), sans rien inventer, et on met quand meme a jour prix et loyers.
+        aut = permis_publies(codes)
+        print(f"::warning::permis non relus sur DiDo ({e}) : permis deja publies conservés pour {len(aut)} villes")
     if not aut:
         print("aucun permis lu : source indisponible", file=sys.stderr)
         return 1

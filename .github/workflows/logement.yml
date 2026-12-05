@@ -17,6 +17,7 @@ concurrency:
 jobs:
   logement:
     runs-on: ubuntu-24.04
+    # Permis limites a 1 h (sinon permis deja publies conserves) + prix et loyers : ~1 h 15 au plus
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
