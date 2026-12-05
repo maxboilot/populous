@@ -12,7 +12,7 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -20,34 +20,34 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 3 décembre",
+          "eyebrow": "Votes du 4 décembre",
           "titre": "2 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
           "chiffres": {
-            "abstention": 0,
+            "abstention": 1,
             "contre": 0,
-            "pour": 60
+            "pour": 11
           },
           "couleur": "vert",
-          "eyebrow": "Vote du 3 décembre 2026",
-          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
+          "eyebrow": "Vote du 4 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture)",
+          "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture)",
           "type": "loi_resume"
         },
         {
           "chiffres": {
-            "abstention": 26,
-            "contre": 21,
-            "pour": 84
+            "abstention": 2,
+            "contre": 7,
+            "pour": 16
           },
           "couleur": "vert",
-          "eyebrow": "Vote du 3 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "eyebrow": "Vote du 4 décembre 2026",
+          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première…",
+          "titre": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance…",
           "type": "loi_resume"
         }
       ],
@@ -99,7 +99,9 @@
     10285,
     10287,
     10288,
-    10315
+    10315,
+    10349,
+    10362
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
