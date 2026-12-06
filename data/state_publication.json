@@ -12,49 +12,37 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.8,
-          "eyebrow": "Votes du 4 décembre",
-          "titre": "2 textes votés à l’Assemblée nationale",
+          "duree": 3.4,
+          "eyebrow": "Populous · Les institutions",
+          "titre": "Comment naît et évolue une loi ?",
           "type": "titre"
         },
         {
-          "chiffres": {
-            "abstention": 1,
-            "contre": 0,
-            "pour": 11
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 4 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture)",
-          "type": "loi_resume"
-        },
-        {
-          "chiffres": {
-            "abstention": 2,
-            "contre": 7,
-            "pour": 16
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 4 décembre 2026",
-          "suite": "La navette continue jusqu’à un texte identique dans les deux assemblées. En cas de désaccord, une commission mixte paritaire (7 députés et 7 sénateurs) peut être réunie.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance…",
-          "type": "loi_resume"
+          "duree": 12.0,
+          "items": [
+            "Un texte est **déposé** : projet (Gouvernement) ou proposition (parlementaires)",
+            "Examen **en commission** : rapport et amendements",
+            "**Séance publique** : article par article, puis vote",
+            "**Navette** : l'autre assemblée examine à son tour, **CMP** si désaccord",
+            "**Promulgation** par le Président, publication au Journal officiel"
+          ],
+          "numerote": true,
+          "parcours": true,
+          "titre": "Le parcours d'une loi",
+          "type": "liste"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
+      "source": "Sources : Sénat, « La procédure législative » · Assemblée nationale"
     },
     "scrutin": null,
-    "type_reel": "lois"
+    "type_reel": "pedagogique"
   },
   "dernier_sondage_publie": "2026-12-03|Harris",
   "lois_publiees": [
@@ -105,7 +93,8 @@
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
-    "budget-deux-parties"
+    "budget-deux-parties",
+    "naissance-loi"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
