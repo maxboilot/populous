@@ -151,6 +151,17 @@
   },
   {
     "date": "2026-12-09",
+    "heure": "14:00",
+    "ordre_du_jour": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+    "themes": [
+      "social"
+    ],
+    "dossier": "DLR5L17N54372",
+    "scrutin_annonce": false,
+    "lecture": "Commission mixte paritaire"
+  },
+  {
+    "date": "2026-12-09",
     "heure": "21:30",
     "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
     "themes": [

@@ -4399,5 +4399,30 @@
     ],
     "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0391_texte-adopte-seance.pdf",
     "type": "main_levee"
+  },
+  {
+    "numero": 10363,
+    "date": "2026-12-07",
+    "titre": "Améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363",
+    "themes": [
+      "justice"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N53159",
+    "date": "2026-12-07",
+    "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "justice"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0392_texte-adopte-seance.pdf",
+    "type": "main_levee"
   }
 ]

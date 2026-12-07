@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-07T17:18:42.550495Z",
+  "generated_at": "2026-12-07T21:58:21.346245Z",
   "depuis": "2025-12-07",
-  "nombre": 131,
+  "nombre": 132,
   "lois": [
+    {
+      "numero": 10363,
+      "date": "2026-12-07",
+      "titre": "Améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+      "nature": "proposition de loi",
+      "lecture": "texte de la commission mixte paritaire",
+      "solennel": true,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "justice"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 124,
+        "contre": 22,
+        "abstention": 29,
+        "absent": 406
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363",
+      "type": "scrutin"
+    },
     {
       "numero": 10362,
       "date": "2026-12-04",
