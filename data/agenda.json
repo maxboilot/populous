@@ -71,8 +71,8 @@
   },
   {
     "date": "2026-12-09",
-    "heure": "14:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
     "themes": [
       "environnement",
       "institutions",
@@ -84,8 +84,8 @@
   },
   {
     "date": "2026-12-09",
-    "heure": "14:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
     "themes": [
       "defense"
     ],
@@ -95,8 +95,8 @@
   },
   {
     "date": "2026-12-09",
-    "heure": "14:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
     "themes": [
       "economie"
     ],
@@ -106,8 +106,8 @@
   },
   {
     "date": "2026-12-09",
-    "heure": "14:00",
-    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
     "themes": [
       "economie",
       "defense"
@@ -115,17 +115,6 @@
     "dossier": "DLR5L17N54923",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-09",
-    "heure": "14:00",
-    "ordre_du_jour": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
-    "themes": [
-      "social"
-    ],
-    "dossier": "DLR5L17N54372",
-    "scrutin_annonce": false,
-    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-09",
@@ -147,6 +136,17 @@
       "social"
     ],
     "dossier": "DLR5L17N53279",
+    "scrutin_annonce": false,
+    "lecture": "Commission mixte paritaire"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+    "themes": [
+      "social"
+    ],
+    "dossier": "DLR5L17N54372",
     "scrutin_annonce": false,
     "lecture": "Commission mixte paritaire"
   },
