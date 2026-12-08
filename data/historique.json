@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:55:58.420808Z",
+  "generated_at": "2026-12-08T20:33:50.872302Z",
   "depuis": "2025-12-08",
   "nombre": 133,
   "lois": [
@@ -23,7 +23,7 @@
         "abstention": 1,
         "absent": 495
       },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0393_texte-adopte-seance.pdf",
       "type": "scrutin"
     },
     {
@@ -46,7 +46,7 @@
         "abstention": 29,
         "absent": 406
       },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0392_texte-adopte-seance.pdf",
       "type": "scrutin"
     },
     {
