@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235394DEC",
+   "dossier": "DLR5L17N53456",
+   "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-07",
+   "lecture": "premiere",
+   "statut": "modifiée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": false,
+   "vote_ref": null,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
+  },
+  {
    "id": "L17-VD235369DEC",
    "dossier": "DLR5L17N53067",
    "titre": "Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
@@ -271,22 +287,6 @@
    "premiere_assemblee": true,
    "vote_ref": 10033,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51962"
-  },
-  {
-   "id": "L17-VD234948DEC",
-   "dossier": "DLR5L17N50731",
-   "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-   "nature": "projet",
-   "organique": false,
-   "ratification": false,
-   "date": "2026-11-17",
-   "lecture": "premiere",
-   "statut": "modifié",
-   "adopte": true,
-   "sans_modification": false,
-   "premiere_assemblee": false,
-   "vote_ref": null,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
   }
  ]
 }
