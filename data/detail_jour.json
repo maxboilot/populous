@@ -1,415 +1,55 @@
 {
-  "generated_at": "2026-12-09T19:09:34.597981Z",
-  "date": "2026-12-07",
-  "numero_vedette": 10363,
+  "generated_at": "2026-12-09T23:31:35.038132Z",
+  "date": "2026-12-09",
+  "numero_vedette": 10383,
   "lois": [
     {
-      "nature_texte": "proposition de loi",
-      "intitule": "visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+      "nature_texte": "projet de loi",
+      "intitule": "relatif à la protection des enfants",
       "lecture": "(texte de la commission mixte paritaire)",
       "ensemble": {
-        "numero": 10363,
+        "numero": 10382,
         "nature": "ensemble",
         "article": null,
         "n_amendement": null,
         "parent": null,
         "auteur": null,
         "issue": "adopte",
-        "pour": 124,
-        "contre": 22,
-        "abstentions": 29,
-        "votants": 175,
+        "pour": 321,
+        "contre": 5,
+        "abstentions": 138,
+        "votants": 464,
         "solennel": true,
-        "objet": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
-        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363",
-        "vedette": true
+        "objet": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382",
+        "vedette": false
       },
       "motions": [],
       "articles": []
     },
     {
       "nature_texte": "proposition de loi",
-      "intitule": "visant à faciliter la création et le fonctionnement des communes nouvelles",
-      "lecture": "(première lecture)",
+      "intitule": "visant à mettre fin au devoir conjugal",
+      "lecture": "(texte de la commission mixte paritaire)",
       "ensemble": {
-        "numero": 10381,
+        "numero": 10383,
         "nature": "ensemble",
         "article": null,
         "n_amendement": null,
         "parent": null,
         "auteur": null,
         "issue": "adopte",
-        "pour": 75,
-        "contre": 9,
+        "pour": 420,
+        "contre": 0,
         "abstentions": 1,
-        "votants": 85,
-        "solennel": false,
-        "objet": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381",
-        "vedette": false
+        "votants": 421,
+        "solennel": true,
+        "objet": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383",
+        "vedette": true
       },
       "motions": [],
-      "articles": [
-        {
-          "ref": "premier",
-          "article": {
-            "numero": 10364,
-            "nature": "article",
-            "article": "premier",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 36,
-            "contre": 31,
-            "abstentions": 1,
-            "votants": 68,
-            "solennel": false,
-            "objet": "l'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10364",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "2",
-          "article": {
-            "numero": 10365,
-            "nature": "article",
-            "article": "2",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 57,
-            "contre": 10,
-            "abstentions": 7,
-            "votants": 74,
-            "solennel": false,
-            "objet": "l'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10365",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "3",
-          "article": {
-            "numero": 10366,
-            "nature": "article",
-            "article": "3",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 35,
-            "contre": 24,
-            "abstentions": 20,
-            "votants": 79,
-            "solennel": false,
-            "objet": "l'article 3 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10366",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "4",
-          "article": {
-            "numero": 10368,
-            "nature": "article",
-            "article": "4",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 59,
-            "contre": 0,
-            "abstentions": 16,
-            "votants": 75,
-            "solennel": false,
-            "objet": "l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10368",
-            "vedette": false
-          },
-          "modifications": [
-            {
-              "numero": 10367,
-              "nature": "amendement",
-              "article": "4",
-              "n_amendement": 22,
-              "parent": null,
-              "auteur": "Mme Blanc",
-              "issue": "rejete",
-              "pour": 27,
-              "contre": 31,
-              "abstentions": 5,
-              "votants": 63,
-              "solennel": false,
-              "objet": "l'amendement n° 22 de Mme Blanc à l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10367",
-              "vedette": false,
-              "sous_amendements": []
-            }
-          ]
-        },
-        {
-          "ref": "5",
-          "article": {
-            "numero": 10369,
-            "nature": "article",
-            "article": "5",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 58,
-            "contre": 0,
-            "abstentions": 15,
-            "votants": 73,
-            "solennel": false,
-            "objet": "l'article 5 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10369",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "?",
-          "article": null,
-          "modifications": [
-            {
-              "numero": 10370,
-              "nature": "amendement",
-              "article": null,
-              "n_amendement": 1,
-              "parent": null,
-              "auteur": "Mme Blanc",
-              "issue": "rejete",
-              "pour": 34,
-              "contre": 46,
-              "abstentions": 1,
-              "votants": 81,
-              "solennel": false,
-              "objet": "l'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10370",
-              "vedette": false,
-              "sous_amendements": []
-            }
-          ]
-        },
-        {
-          "ref": "7",
-          "article": {
-            "numero": 10372,
-            "nature": "article",
-            "article": "7",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 63,
-            "contre": 0,
-            "abstentions": 11,
-            "votants": 74,
-            "solennel": false,
-            "objet": "l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10372",
-            "vedette": false
-          },
-          "modifications": [
-            {
-              "numero": 10371,
-              "nature": "amendement",
-              "article": "7",
-              "n_amendement": 23,
-              "parent": null,
-              "auteur": "Mme Blanc",
-              "issue": "rejete",
-              "pour": 31,
-              "contre": 40,
-              "abstentions": 3,
-              "votants": 74,
-              "solennel": false,
-              "objet": "l'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10371",
-              "vedette": false,
-              "sous_amendements": []
-            }
-          ]
-        },
-        {
-          "ref": "8",
-          "article": {
-            "numero": 10373,
-            "nature": "article",
-            "article": "8",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 67,
-            "contre": 11,
-            "abstentions": 5,
-            "votants": 83,
-            "solennel": false,
-            "objet": "l'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10373",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "8 bis",
-          "article": null,
-          "modifications": [
-            {
-              "numero": 10374,
-              "nature": "amendement",
-              "article": "8 bis",
-              "n_amendement": 29,
-              "parent": null,
-              "auteur": "du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant",
-              "issue": "rejete",
-              "pour": 23,
-              "contre": 52,
-              "abstentions": 7,
-              "votants": 82,
-              "solennel": false,
-              "objet": "l'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10374",
-              "vedette": false,
-              "sous_amendements": []
-            }
-          ]
-        },
-        {
-          "ref": "8 ter",
-          "article": {
-            "numero": 10375,
-            "nature": "article",
-            "article": "8 ter",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 79,
-            "contre": 0,
-            "abstentions": 1,
-            "votants": 80,
-            "solennel": false,
-            "objet": "l'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10375",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "9 bis",
-          "article": {
-            "numero": 10376,
-            "nature": "article",
-            "article": "9 bis",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 75,
-            "contre": 1,
-            "abstentions": 1,
-            "votants": 77,
-            "solennel": false,
-            "objet": "l'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10376",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "10",
-          "article": {
-            "numero": 10377,
-            "nature": "article",
-            "article": "10",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 81,
-            "contre": 0,
-            "abstentions": 1,
-            "votants": 82,
-            "solennel": false,
-            "objet": "l'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10377",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "11",
-          "article": {
-            "numero": 10378,
-            "nature": "article",
-            "article": "11",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 81,
-            "contre": 0,
-            "abstentions": 1,
-            "votants": 82,
-            "solennel": false,
-            "objet": "l'article 11 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10378",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "11 bis",
-          "article": {
-            "numero": 10379,
-            "nature": "article",
-            "article": "11 bis",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 67,
-            "contre": 0,
-            "abstentions": 10,
-            "votants": 77,
-            "solennel": false,
-            "objet": "l'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10379",
-            "vedette": false
-          },
-          "modifications": []
-        },
-        {
-          "ref": "12",
-          "article": {
-            "numero": 10380,
-            "nature": "article",
-            "article": "12",
-            "n_amendement": null,
-            "parent": null,
-            "auteur": null,
-            "issue": "adopte",
-            "pour": 70,
-            "contre": 0,
-            "abstentions": 11,
-            "votants": 81,
-            "solennel": false,
-            "objet": "l'article 12 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10380",
-            "vedette": false
-          },
-          "modifications": []
-        }
-      ]
+      "articles": []
     }
   ],
   "autres": []

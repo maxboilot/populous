@@ -4413,6 +4413,58 @@
     "type": "scrutin"
   },
   {
+    "numero": 10383,
+    "date": "2026-12-09",
+    "titre": "Mettre fin au devoir conjugal",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383",
+    "themes": [
+      "social"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10382,
+    "date": "2026-12-09",
+    "titre": "La protection des enfants",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382",
+    "themes": [
+      "social"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54567",
+    "date": "2026-12-09",
+    "titre": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "environnement",
+      "institutions",
+      "immigration"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0396_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54629",
+    "date": "2026-12-09",
+    "titre": "Projet de loi de finances pour 2027",
+    "adopte": true,
+    "statut": "adopte_modifie",
+    "themes": [
+      "economie"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+    "type": "main_levee"
+  },
+  {
     "numero": null,
     "dossier": "DLR5L17N54372",
     "date": "2026-12-09",
@@ -4435,7 +4487,75 @@
     "themes": [
       "social"
     ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N53279",
+    "date": "2026-12-09",
+    "titre": "Mettre fin au devoir conjugal",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "social"
+    ],
     "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0395_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54767",
+    "date": "2026-12-09",
+    "titre": "Projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "defense"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0397_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L16N46185",
+    "date": "2026-12-09",
+    "titre": "Charge fiscale de la pension alimentaire",
+    "adopte": true,
+    "statut": "adopte_modifie",
+    "themes": [
+      "economie",
+      "travail",
+      "agriculture"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/charge_fiscale_pension_alimentaire",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54762",
+    "date": "2026-12-09",
+    "titre": "Projet de loi autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l'approbation de  l'addendum à  l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "economie"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0398_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54923",
+    "date": "2026-12-09",
+    "titre": "Projet de loi autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "economie",
+      "defense"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0399_texte-adopte-seance.pdf",
     "type": "main_levee"
   }
 ]

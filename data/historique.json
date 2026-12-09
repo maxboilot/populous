@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-09T19:09:24.577552Z",
+  "generated_at": "2026-12-09T23:31:26.728021Z",
   "depuis": "2025-12-09",
-  "nombre": 132,
+  "nombre": 134,
   "lois": [
+    {
+      "numero": 10383,
+      "date": "2026-12-09",
+      "titre": "Mettre fin au devoir conjugal",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+      "nature": "proposition de loi",
+      "lecture": "texte de la commission mixte paritaire",
+      "solennel": true,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "social"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 420,
+        "contre": 0,
+        "abstention": 1,
+        "absent": 166
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383",
+      "type": "scrutin"
+    },
+    {
+      "numero": 10382,
+      "date": "2026-12-09",
+      "titre": "La protection des enfants",
+      "titre_officiel": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+      "nature": "projet de loi",
+      "lecture": "texte de la commission mixte paritaire",
+      "solennel": true,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "social"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 321,
+        "contre": 5,
+        "abstention": 138,
+        "absent": 124
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382",
+      "type": "scrutin"
+    },
     {
       "numero": 10381,
       "date": "2026-12-07",

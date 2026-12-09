@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235516DEC",
+   "dossier": "DLR5L17N54567",
+   "titre": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières",
+   "nature": "projet",
+   "organique": false,
+   "ratification": true,
+   "date": "2026-12-09",
+   "lecture": "premiere",
+   "statut": "adopté sans modification",
+   "adopte": true,
+   "sans_modification": true,
+   "premiere_assemblee": false,
+   "vote_ref": null,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54567"
+  },
+  {
    "id": "L17-VD235394DEC",
    "dossier": "DLR5L17N53456",
    "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
