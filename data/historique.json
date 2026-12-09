@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T22:28:42.458593Z",
-  "depuis": "2025-12-08",
-  "nombre": 133,
+  "generated_at": "2026-12-09T00:48:02.602236Z",
+  "depuis": "2025-12-09",
+  "nombre": 132,
   "lois": [
     {
       "numero": 10381,
@@ -3086,29 +3086,6 @@
         "absent": 0
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0188_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4691,
-      "date": "2025-12-08",
-      "titre": "Création d'un statut de l'élu local",
-      "titre_officiel": "l'ensemble de la proposition de loi portant création d'un statut de l'élu local (deuxième lecture).",
-      "nature": "proposition de loi",
-      "lecture": "deuxième lecture",
-      "solennel": false,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "institutions"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 109,
-        "contre": 0,
-        "abstention": 22,
-        "absent": 1
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0187_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]

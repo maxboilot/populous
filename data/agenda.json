@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "heure": "14:45",
-    "ordre_du_jour": "Examen du texte — Projet de loi de financement de la sécurité sociale pour 2027",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N54951",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-08",
-    "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
-    "themes": [
-      "education"
-    ],
-    "dossier": "DLR5L17N54344",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
     "date": "2026-12-09",
     "heure": "09:30",
     "ordre_du_jour": "Article 88 — Faciliter le financement de la rénovation énergétique par les économies d'énergie",
