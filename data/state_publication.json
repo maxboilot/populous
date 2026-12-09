@@ -13,75 +13,53 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.4,
-          "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi l'Assemblée nationale ?",
+          "couleur": "vert",
+          "duree": 4.4,
+          "eyebrow": "Vote solennel · 7 décembre 2026",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter…",
           "type": "titre"
         },
         {
-          "groupes": [
-            {
-              "couleur": [
-                143,
-                166,
-                255
-              ],
-              "label": "élus pour **5 ans**, au suffrage universel direct",
-              "n": 577
-            }
-          ],
-          "kicker": "Qui y siège ?",
-          "titre": "**577 députés**",
-          "type": "points"
+          "duree": 5.0,
+          "type": "chiffres"
         },
         {
-          "duree": 5.6,
-          "items": [
-            "Elle **vote la loi**",
-            "Elle **contrôle le Gouvernement**",
-            "Elle **évalue** les politiques publiques"
+          "cartes": [
+            [
+              "Ce que c’est",
+              "Une proposition de loi : un texte déposé par des parlementaires."
+            ],
+            [
+              "Ce vote",
+              "Vote sur l’ensemble du texte. Résultat : adopté (124 pour, 22 contre, 29 abstentions)."
+            ],
+            [
+              "La suite",
+              "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation."
+            ]
           ],
-          "numerote": false,
-          "titre": "À quoi ça sert ?",
-          "type": "liste"
+          "duree": 7.4,
+          "sous": "Trois choses à savoir.",
+          "titre": "De quoi parle ce texte ?",
+          "type": "cartes"
         },
         {
-          "groupes": [
-            {
-              "couleur": [
-                69,
-                150,
-                109
-              ],
-              "label": "**289 voix** sur 577 : la majorité de ses membres",
-              "n": 289
-            },
-            {
-              "couleur": [
-                62,
-                74,
-                134
-              ],
-              "label": "",
-              "n": 288
-            }
-          ],
-          "kicker": "Un pouvoir de contrôle",
-          "titre": "Censurer le Gouvernement",
-          "type": "points"
+          "duree": 4.2,
+          "type": "hemicycle"
         }
       ],
-      "source": "Source : assemblee-nationale.fr"
+      "source": "Sources : Constitution (art. 39 et 45) · senat.fr · assemblee-nationale.fr (fiche n°46)"
     },
-    "scrutin": null,
-    "type_reel": "pedagogique"
+    "scrutin": 10363,
+    "type_reel": "loi"
   },
   "dernier_sondage_publie": "2026-12-03|Odoxa",
   "lois_publiees": [
@@ -129,7 +107,8 @@
     10288,
     10315,
     10349,
-    10362
+    10362,
+    10363
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
