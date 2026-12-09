@@ -4411,5 +4411,31 @@
       "justice"
     ],
     "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N54372",
+    "date": "2026-12-09",
+    "titre": "Projet de loi relatif à la protection des enfants",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "social"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0394_texte-adopte-seance.pdf",
+    "type": "main_levee"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N53279",
+    "date": "2026-12-09",
+    "titre": "Mettre fin au devoir conjugal",
+    "adopte": true,
+    "statut": "adopte",
+    "themes": [
+      "social"
+    ],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0395_texte-adopte-seance.pdf",
+    "type": "main_levee"
   }
 ]
