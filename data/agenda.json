@@ -14,6 +14,17 @@
   {
     "date": "2026-12-09",
     "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — L’interdiction de la multipropriété des clubs de football professionnel au niveau européen",
+    "themes": [
+      "travail"
+    ],
+    "dossier": "DLR5L17N54669",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
+  },
+  {
+    "date": "2026-12-09",
+    "heure": "09:30",
     "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
       "education"
