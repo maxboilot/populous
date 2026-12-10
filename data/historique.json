@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T23:31:26.728021Z",
-  "depuis": "2025-12-09",
-  "nombre": 134,
+  "generated_at": "2026-12-10T01:34:50.657235Z",
+  "depuis": "2025-12-10",
+  "nombre": 133,
   "lois": [
     {
       "numero": 10383,
@@ -3108,30 +3108,6 @@
         "absent": 2
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0192_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4696,
-      "date": "2025-12-09",
-      "titre": "De financement de la sécurité sociale pour 2026",
-      "titre_officiel": "l'ensemble du projet de loi de financement de la sécurité sociale pour 2026 (nouvelle lecture).",
-      "nature": "projet de loi",
-      "lecture": "nouvelle lecture",
-      "solennel": true,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "securite",
-        "economie"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 247,
-        "contre": 234,
-        "abstention": 93,
-        "absent": 0
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0188_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]

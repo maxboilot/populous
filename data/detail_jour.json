@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:31:35.038132Z",
+  "generated_at": "2026-12-10T01:34:59.448707Z",
   "date": "2026-12-09",
   "numero_vedette": 10383,
   "lois": [
@@ -50,6 +50,36 @@
       },
       "motions": [],
       "articles": []
+    },
+    {
+      "nature_texte": "projet de loi",
+      "intitule": "autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+      "lecture": "(première lecture)",
+      "ensemble": null,
+      "motions": [],
+      "articles": [
+        {
+          "ref": "unique",
+          "article": {
+            "numero": 10384,
+            "nature": "article",
+            "article": "unique",
+            "n_amendement": null,
+            "parent": null,
+            "auteur": null,
+            "issue": "adopte",
+            "pour": 74,
+            "contre": 18,
+            "abstentions": 21,
+            "votants": 113,
+            "solennel": false,
+            "objet": "l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture).",
+            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10384",
+            "vedette": false
+          },
+          "modifications": []
+        }
+      ]
     }
   ],
   "autres": []
