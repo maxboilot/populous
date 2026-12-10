@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-10T11:22:25.300616Z",
+  "generated_at": "2026-12-10T16:57:49.476566Z",
   "depuis": "2025-12-10",
-  "nombre": 133,
+  "nombre": 135,
   "lois": [
+    {
+      "numero": 10395,
+      "date": "2026-12-10",
+      "titre": "Conforter la filière cinématographique en France",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 121,
+        "contre": 0,
+        "abstention": 15,
+        "absent": 445
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10395",
+      "type": "scrutin"
+    },
+    {
+      "numero": 10385,
+      "date": "2026-12-10",
+      "titre": "Modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF",
+      "titre_officiel": "l'ensemble de la proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "environnement",
+        "institutions"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 89,
+        "contre": 1,
+        "abstention": 0,
+        "absent": 490
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0400_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10383,
       "date": "2026-12-09",

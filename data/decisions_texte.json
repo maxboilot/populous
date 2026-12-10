@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235545DEC",
+   "dossier": "DLR5L17N54778",
+   "titre": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-10",
+   "lecture": "premiere",
+   "statut": "adoptée sans modification",
+   "adopte": true,
+   "sans_modification": true,
+   "premiere_assemblee": false,
+   "vote_ref": 10385,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54778"
+  },
+  {
    "id": "L17-VD235538DEC",
    "dossier": "DLR5L17N54923",
    "titre": "Projet de loi autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",

@@ -4503,5 +4503,39 @@
     ],
     "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0399_texte-adopte-seance.pdf",
     "type": "main_levee"
+  },
+  {
+    "numero": 10395,
+    "date": "2026-12-10",
+    "titre": "Conforter la filière cinématographique en France",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10395",
+    "themes": [],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10385,
+    "date": "2026-12-10",
+    "titre": "Modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0400_texte-adopte-seance.pdf",
+    "themes": [
+      "environnement",
+      "institutions"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": null,
+    "dossier": "DLR5L17N52977",
+    "date": "2026-12-10",
+    "titre": "Nationalisation d'ArcelorMittal France",
+    "adopte": false,
+    "statut": "rejete",
+    "themes": [],
+    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/nationalisation_arcelormittal_2025",
+    "type": "main_levee"
   }
 ]

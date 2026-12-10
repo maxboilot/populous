@@ -167,7 +167,7 @@
   {
     "date": "2026-12-15",
     "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire",
     "themes": [
       "education"
     ],
@@ -178,7 +178,7 @@
   {
     "date": "2026-12-15",
     "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche",
     "themes": [
       "sante",
       "economie",
@@ -193,7 +193,7 @@
   {
     "date": "2026-12-15",
     "heure": "16:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi relatif à la régulation de l'enseignement supérieur privé",
     "themes": [
       "education"
     ],
@@ -237,7 +237,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées",
     "themes": [
       "education"
     ],
@@ -279,7 +279,7 @@
   {
     "date": "2026-12-16",
     "heure": "15:00",
-    "ordre_du_jour": "Examen du texte — Affirmer la nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Affirmer la nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens",
     "themes": [
       "securite",
       "economie"
@@ -323,6 +323,43 @@
     "dossier": "DLR5L17N54608",
     "scrutin_annonce": false,
     "lecture": "Nouvelle lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire (séance éventuelle)",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55305",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées (séance éventuelle)",
+    "themes": [
+      "education"
+    ],
+    "dossier": "DLR5L17N55308",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (séance éventuelle)",
+    "themes": [
+      "sante",
+      "economie",
+      "environnement",
+      "agriculture",
+      "transports"
+    ],
+    "dossier": "DLR5L17N53140",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
   },
   {
     "date": "2027-01-07",
