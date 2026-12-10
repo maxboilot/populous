@@ -4405,7 +4405,7 @@
     "titre": "Mettre fin au devoir conjugal",
     "adopte": true,
     "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0395_texte-adopte-seance.pdf",
     "themes": [
       "social"
     ],
@@ -4417,26 +4417,11 @@
     "titre": "La protection des enfants",
     "adopte": true,
     "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0394_texte-adopte-seance.pdf",
     "themes": [
       "social"
     ],
     "type": "scrutin"
-  },
-  {
-    "numero": null,
-    "dossier": "DLR5L17N54567",
-    "date": "2026-12-09",
-    "titre": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières",
-    "adopte": true,
-    "statut": "adopte",
-    "themes": [
-      "environnement",
-      "institutions",
-      "immigration"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0396_texte-adopte-seance.pdf",
-    "type": "main_levee"
   },
   {
     "numero": null,
@@ -4453,19 +4438,6 @@
   },
   {
     "numero": null,
-    "dossier": "DLR5L17N54372",
-    "date": "2026-12-09",
-    "titre": "Projet de loi relatif à la protection des enfants",
-    "adopte": true,
-    "statut": "adopte",
-    "themes": [
-      "social"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0394_texte-adopte-seance.pdf",
-    "type": "main_levee"
-  },
-  {
-    "numero": null,
     "dossier": "DLR5L17N53279",
     "date": "2026-12-09",
     "titre": "Mettre fin au devoir conjugal",
@@ -4475,19 +4447,6 @@
       "social"
     ],
     "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e",
-    "type": "main_levee"
-  },
-  {
-    "numero": null,
-    "dossier": "DLR5L17N53279",
-    "date": "2026-12-09",
-    "titre": "Mettre fin au devoir conjugal",
-    "adopte": true,
-    "statut": "adopte",
-    "themes": [
-      "social"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0395_texte-adopte-seance.pdf",
     "type": "main_levee"
   },
   {
