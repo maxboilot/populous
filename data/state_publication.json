@@ -14,53 +14,62 @@
     "L17-VD235249DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "couleur": "vert",
-          "duree": 4.4,
-          "eyebrow": "Vote solennel · 7 décembre 2026",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter…",
+          "duree": 3.8,
+          "eyebrow": "Votes du 7 décembre au 9 décembre",
+          "titre": "3 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
-          "duree": 5.0,
-          "type": "chiffres"
+          "chiffres": {
+            "abstention": 1,
+            "contre": 9,
+            "pour": 75
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 7 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+          "type": "loi_resume"
         },
         {
-          "cartes": [
-            [
-              "Ce que c’est",
-              "Une proposition de loi : un texte déposé par des parlementaires."
-            ],
-            [
-              "Ce vote",
-              "Vote sur l’ensemble du texte. Résultat : adopté (124 pour, 22 contre, 29 abstentions)."
-            ],
-            [
-              "La suite",
-              "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation."
-            ]
-          ],
-          "duree": 7.4,
-          "sous": "Trois choses à savoir.",
-          "titre": "De quoi parle ce texte ?",
-          "type": "cartes"
+          "chiffres": {
+            "abstention": 138,
+            "contre": 5,
+            "pour": 321
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 9 décembre 2026",
+          "suite": "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation.",
+          "tampon": "ADOPTÉ",
+          "titre": "Projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire)",
+          "type": "loi_resume"
         },
         {
-          "duree": 4.2,
-          "type": "hemicycle"
+          "chiffres": {
+            "abstention": 1,
+            "contre": 0,
+            "pour": 420
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 9 décembre 2026",
+          "suite": "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire)",
+          "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · senat.fr · assemblee-nationale.fr (fiche n°46)"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
     },
-    "scrutin": 10363,
-    "type_reel": "loi"
+    "scrutin": null,
+    "type_reel": "lois"
   },
   "dernier_sondage_publie": "2026-12-03|Odoxa",
   "lois_publiees": [
@@ -112,7 +121,10 @@
     10315,
     10349,
     10362,
-    10363
+    10363,
+    10381,
+    10382,
+    10383
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
