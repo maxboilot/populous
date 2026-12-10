@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T16:57:52.996031Z",
+  "generated_at": "2026-12-10T21:03:51.381958Z",
   "date": "2026-12-10",
-  "numero_vedette": 10395,
+  "numero_vedette": 10400,
   "lois": [
     {
       "nature_texte": "proposition de loi",
@@ -46,7 +46,7 @@
         "solennel": false,
         "objet": "l'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
         "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10395",
-        "vedette": true
+        "vedette": false
       },
       "motions": [],
       "articles": [
@@ -236,6 +236,107 @@
             "vedette": false
           },
           "modifications": []
+        }
+      ]
+    },
+    {
+      "nature_texte": "proposition de loi",
+      "intitule": "visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+      "lecture": "(première lecture)",
+      "ensemble": {
+        "numero": 10400,
+        "nature": "ensemble",
+        "article": null,
+        "n_amendement": null,
+        "parent": null,
+        "auteur": null,
+        "issue": "adopte",
+        "pour": 64,
+        "contre": 0,
+        "abstentions": 54,
+        "votants": 118,
+        "solennel": false,
+        "objet": "l'ensemble de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10400",
+        "vedette": true
+      },
+      "motions": [],
+      "articles": [
+        {
+          "ref": "premier",
+          "article": {
+            "numero": 10399,
+            "nature": "article",
+            "article": "premier",
+            "n_amendement": null,
+            "parent": null,
+            "auteur": null,
+            "issue": "adopte",
+            "pour": 83,
+            "contre": 1,
+            "abstentions": 16,
+            "votants": 100,
+            "solennel": false,
+            "objet": "l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+            "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10399",
+            "vedette": false
+          },
+          "modifications": [
+            {
+              "numero": 10396,
+              "nature": "amendement",
+              "article": "premier",
+              "n_amendement": 10,
+              "parent": null,
+              "auteur": "M. Martineau",
+              "issue": "adopte",
+              "pour": 56,
+              "contre": 40,
+              "abstentions": 0,
+              "votants": 96,
+              "solennel": false,
+              "objet": "l'amendement n° 10 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10396",
+              "vedette": false,
+              "sous_amendements": []
+            },
+            {
+              "numero": 10397,
+              "nature": "amendement",
+              "article": "premier",
+              "n_amendement": 11,
+              "parent": null,
+              "auteur": "M. Martineau",
+              "issue": "adopte",
+              "pour": 51,
+              "contre": 41,
+              "abstentions": 10,
+              "votants": 102,
+              "solennel": false,
+              "objet": "l'amendement n° 11 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10397",
+              "vedette": false,
+              "sous_amendements": []
+            },
+            {
+              "numero": 10398,
+              "nature": "amendement",
+              "article": "premier",
+              "n_amendement": 16,
+              "parent": null,
+              "auteur": "M. Martineau",
+              "issue": "adopte",
+              "pour": 77,
+              "contre": 1,
+              "abstentions": 35,
+              "votants": 113,
+              "solennel": false,
+              "objet": "l'amendement n° 16 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+              "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10398",
+              "vedette": false,
+              "sous_amendements": []
+            }
+          ]
         }
       ]
     }

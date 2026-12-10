@@ -4505,6 +4505,19 @@
     "type": "main_levee"
   },
   {
+    "numero": 10400,
+    "date": "2026-12-10",
+    "titre": "Faciliter le financement de la rénovation énergétique par les économies d'énergie",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0402_texte-adopte-seance.pdf",
+    "themes": [
+      "economie",
+      "environnement"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10395,
     "date": "2026-12-10",
     "titre": "Conforter la filière cinématographique en France",

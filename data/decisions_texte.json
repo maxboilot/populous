@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235558DEC",
+   "dossier": "DLR5L17N55184",
+   "titre": "Faciliter le financement de la rénovation énergétique par les économies d'énergie",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-10",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10400,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55184"
+  },
+  {
    "id": "L17-VD235545DEC",
    "dossier": "DLR5L17N54778",
    "titre": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
