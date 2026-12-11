@@ -1,110 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-    "themes": [
-      "economie",
-      "environnement"
-    ],
-    "dossier": "DLR5L17N55184",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-    "themes": [
-      "environnement",
-      "institutions"
-    ],
-    "dossier": "DLR5L17N54778",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-    "themes": [],
-    "dossier": "DLR5L16N48687",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion — Nationalisation d'ArcelorMittal France",
-    "themes": [],
-    "dossier": "DLR5L17N52977",
-    "scrutin_annonce": false,
-    "lecture": "2ᵉ lecture (Sénat)"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "15:00",
-    "ordre_du_jour": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
-    "themes": [],
-    "dossier": "DLR5L17N55151",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "15:00",
-    "ordre_du_jour": "Discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
-    "themes": [
-      "environnement"
-    ],
-    "dossier": "DLR5L17N55191",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
-    "themes": [],
-    "dossier": "DLR5L17N55186",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
-    "themes": [
-      "social"
-    ],
-    "dossier": "DLR5L17N55145",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
-    "themes": [
-      "sante"
-    ],
-    "dossier": "DLR5L17N54988",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2026-12-10",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
-    "themes": [
-      "economie",
-      "numerique"
-    ],
-    "dossier": "DLR5L17N52900",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
     "date": "2026-12-11",
     "heure": "09:00",
     "ordre_du_jour": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
@@ -137,7 +32,7 @@
     ],
     "dossier": "DLR5L17N54629",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture (Sénat)"
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-14",
@@ -160,7 +55,7 @@
     ],
     "dossier": "DLR5L17N54629",
     "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture (Sénat)"
+    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-14",

@@ -1,6 +1,22 @@
 {
  "decisions": [
   {
+   "id": "L17-VD235580DEC",
+   "dossier": "DLR5L17N54988",
+   "titre": "Renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
+   "nature": "proposition",
+   "organique": false,
+   "ratification": false,
+   "date": "2026-12-10",
+   "lecture": "premiere",
+   "statut": "adoptée",
+   "adopte": true,
+   "sans_modification": false,
+   "premiere_assemblee": true,
+   "vote_ref": 10417,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54988"
+  },
+  {
    "id": "L17-VD235558DEC",
    "dossier": "DLR5L17N55184",
    "titre": "Faciliter le financement de la rénovation énergétique par les économies d'énergie",
@@ -303,38 +319,6 @@
    "premiere_assemblee": false,
    "vote_ref": 10102,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54608"
-  },
-  {
-   "id": "L17-VD235060DEC",
-   "dossier": "DLR5L17N54169",
-   "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement d’Antigua-et-Barbuda relatif aux services aériens",
-   "nature": "projet",
-   "organique": false,
-   "ratification": true,
-   "date": "2026-11-20",
-   "lecture": "premiere",
-   "statut": "adopté sans modification",
-   "adopte": true,
-   "sans_modification": true,
-   "premiere_assemblee": false,
-   "vote_ref": null,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54169"
-  },
-  {
-   "id": "L17-VD235059DEC",
-   "dossier": "DLR5L17N54168",
-   "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République unie de Tanzanie relatif aux services aériens",
-   "nature": "projet",
-   "organique": false,
-   "ratification": true,
-   "date": "2026-11-20",
-   "lecture": "premiere",
-   "statut": "adopté sans modification",
-   "adopte": true,
-   "sans_modification": true,
-   "premiere_assemblee": false,
-   "vote_ref": null,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54168"
   }
  ]
 }

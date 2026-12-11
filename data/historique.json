@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:03:47.533314Z",
-  "depuis": "2025-12-10",
-  "nombre": 136,
+  "generated_at": "2026-12-11T01:39:28.039626Z",
+  "depuis": "2025-12-11",
+  "nombre": 135,
   "lois": [
     {
       "numero": 10400,
@@ -3154,29 +3154,6 @@
         "absent": 1
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0193_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4706,
-      "date": "2025-12-10",
-      "titre": "Modifier le II de l’article 43 de la loi organique n° 2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie française",
-      "titre_officiel": "l'ensemble de la proposition de loi organique tendant à modifier le II de l’article 43 de la loi organique n° 2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie française (première lecture).",
-      "nature": "proposition de loi organique",
-      "lecture": "première lecture",
-      "solennel": false,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "institutions"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 76,
-        "contre": 32,
-        "abstention": 0,
-        "absent": 2
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0192_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]
