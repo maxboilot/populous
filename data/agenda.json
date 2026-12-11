@@ -24,7 +24,7 @@
   },
   {
     "date": "2026-12-11",
-    "heure": "21:30",
+    "heure": "15:00",
     "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
     "themes": [
       "securite",
@@ -218,7 +218,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Pour que toute amende soit payée (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Pour que toute amende soit payée",
     "themes": [],
     "dossier": "DLR5L17N55307",
     "scrutin_annonce": false,
@@ -227,7 +227,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Reconnaître l'approche « Une seule santé » (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Reconnaître l'approche « Une seule santé »",
     "themes": [
       "sante"
     ],
