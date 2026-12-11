@@ -1,0 +1,157 @@
+{
+ "cle": "polony",
+ "mention": "Principales propositions de Natacha Polony, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Un médecin ou une équipe traitante sous six mois pour les patients les plus fragiles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Créer ou labelliser 500 maisons de santé.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Augmenter de 20 % la rémunération des professeurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Recréer les Écoles normales pour les former.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Rendre imprescriptibles les viols et agressions sexuelles sur mineurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Créer une filière judiciaire consacrée aux crimes sexuels.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Peines planchers de prison ferme dès la première violence volontaire ou en cas de narcotrafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Démanteler les réseaux criminels et saisir leurs patrimoines.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Ramener le déficit sous 3 % du PIB d'ici 2032.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Une contribution sur les gains de l'IA et de la robotisation quand ils alimentent les dividendes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "250 € de plus par mois sur le salaire net jusqu'à 4 500 € brut, en baissant les cotisations.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Désindexer les pensions de retraite de plus de 2 500 € par mois.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Permettre de conserver une partie de l'allocation adulte handicapé en travaillant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Un congé handicap rémunéré de 16 semaines.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Redonner à EDF les moyens d'investir et garantir une électricité bas carbone à prix stable.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Un plan eau, avec dix fois plus de réutilisation des eaux traitées d'ici 2030.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Encadrer les loyers par un système national de points.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Accélérer la construction, contrôler les locations Airbnb et mobiliser les bureaux vides.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Faire passer la part du rail dans le fret de 9 à 25 %.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Garantir un transport collectif minimal dans chaque bassin de vie.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Obliger à informer avant l'achat sur la durée de service des produits numériques.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Éviter que les objets connectés cessent de fonctionner faute de serveurs du fabricant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Un fonds de développement productif pour les Outre-mer.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Garantir l'eau potable 24h/24 à tous les Français d'Outre-mer d'ici 2032.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Regroupement familial après cinq ans de résidence, avec des revenus égaux à deux SMIC bruts.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Rétablir le délit de séjour irrégulier.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Un grand programme de conservation du patrimoine numérique, jeu vidéo compris.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Valoriser les cultures et les langues locales.",
+   "document": "ifrap"
+  }
+ ]
+}

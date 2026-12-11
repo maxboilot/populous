@@ -1,0 +1,177 @@
+{
+ "cle": "dupont-aignan",
+ "mention": "Principales propositions de Nicolas Dupont-Aignan, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Des bourses aux étudiants en médecine contre installation en zone sous-dotée.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Doubler les effectifs de la médecine scolaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Consacrer 3 % du PIB à la recherche.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Rapprocher centres de recherche, universités et entreprises.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Créer 40 000 places de prison.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Faire contribuer les détenus au coût de leur incarcération.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Recruter 30 000 policiers et gendarmes et 10 000 agents administratifs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Un établissement ultrasécurisé en Guyane contre le terrorisme et le narcotrafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Environ 140 Md€ d'économies d'ici 2032 et un déficit sous 3 % dès 2030.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Emprunter directement auprès de la Banque de France.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "SMIC à 1 600 € net, avec baisse des cotisations salariales.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Exonérer de charges pendant deux ans l'embauche en CDI d'un chômeur de longue durée.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Augmenter l'allocation adulte handicapé d'environ 100 €.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Un congé parental optionnel, partagé et rémunéré.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Diviser par deux le prix de l'électricité en sortant du marché européen.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Fin des aides à l'éolien et au solaire, et construction accélérée des EPR2.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Sortir de la PAC pour une politique agricole nationale.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Refuser l'accord avec le Mercosur.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Élargir le prêt à taux zéro et créer un prêt d'accession à la propriété pour les classes moyennes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Mettre fin à l'interdiction de location liée au DPE.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Renationaliser les autoroutes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Supprimer le permis à points et les ZFE.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Un fonds souverain pour l'IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Un « cloud » souverain et une préférence nationale dans les marchés publics de l'IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Sortir du commandement intégré de l'OTAN.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Relancer un partenariat avec la Russie et agir pour la paix en Ukraine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Référendum d'initiative citoyenne pour la loi et la Constitution.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Passer à 500 députés et 300 sénateurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Sortir de Schengen et recruter 10 000 agents aux frontières.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Limiter strictement le regroupement familial.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Consacrer 1 % du budget à la culture.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Un Pass'Sport pour les 6-18 ans.",
+   "document": "ifrap"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "cle": "tondelier",
+ "mention": "Principales propositions de Marine Tondelier, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Améliorer les conditions de travail à l'hôpital public.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Expérimenter des caisses de « sécurité sociale de l'alimentation ».",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Pas plus de 19 élèves par classe en primaire, 12 en éducation prioritaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Augmenter de 15 % la rémunération des enseignants en cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Créer 9 000 postes de magistrats et 10 000 de greffiers en dix ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Limiter la surpopulation carcérale par un nombre maximal de détenus.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Légaliser et encadrer le cannabis.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Renforcer les moyens de la police et de la justice contre le narcotrafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Revoir le rythme de réduction du déficit pour préserver l'emploi.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Conditionner ou supprimer les aides publiques nuisibles au climat.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Salaire minimum à 2 000 € brut dès 2027.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "32 heures sans baisse de salaire dans les métiers pénibles ou de nuit.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Supprimer les exonérations de cotisations jugées inutiles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Créer une sécurité sociale climatique.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Sortir progressivement du nucléaire en une vingtaine d'années.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "44 % d'énergies renouvelables dans la consommation d'électricité en 2030.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Moratoire sur les méga-bassines.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Premiers mètres cubes d'eau potable gratuits, puis tarif progressif.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Généraliser l'encadrement des loyers.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Porter à 30 % le quota de logements sociaux dans les zones très tendues d'ici 2035.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Doubler les voies cyclables en trois ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Plafonner le trafic aérien et programmer le ferroviaire sur dix ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Imposer un marquage sur les contenus créés par IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Interdire la reconnaissance faciale en temps réel.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Soutenir l'Ukraine, y compris son intégrité territoriale.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Une diplomatie de la paix et féministe, et un moratoire sur l'exploitation des fonds marins.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Proportionnelle intégrale aux législatives et référendum d'initiative citoyenne.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Droit de vote à 16 ans et une Cour constitutionnelle à la place du Conseil constitutionnel.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Garantir le droit du sol et l'accès aux soins et à l'école des personnes exilées.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Supprimer les OQTF automatiques ou inapplicables.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Une loi contre la concentration des médias et de la culture.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Une assurance chômage pour les artistes-auteurs.",
+   "document": "ifrap"
+  }
+ ]
+}

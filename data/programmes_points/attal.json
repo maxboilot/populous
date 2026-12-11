@@ -1,0 +1,167 @@
+{
+ "cle": "attal",
+ "mention": "Principales propositions de Gabriel Attal, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Former 20 000 médecins par an et envoyer 3 000 jeunes docteurs dans les zones qui en manquent.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Sanctionner les rendez-vous médicaux non honorés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Investir 200 Md€ dans l'intelligence artificielle et le quantique, avec une part de fonds privés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Planifier sur dix ans des filières stratégiques, dont la défense, le spatial et les biotechnologies.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Rendre imprescriptibles les crimes sexuels sur mineurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Interdire le voile avant 15 ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Davantage de policiers sur la voie publique, avec le renfort de 47 000 réservistes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Créer un délit d'entrisme islamiste et contrôler les financements étrangers des lieux de culte.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "150 Md€ d'économies sur le quinquennat, dont 20 Md€ dès mai 2027.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Budget rectificatif dès les premiers mois, avec trois priorités : éducation, écologie, défense.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Supprimer la CSG sur le travail pour augmenter les salaires nets (environ 250 € par mois).",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Réduire la durée d'indemnisation du chômage à 15 mois au maximum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Créer une carte « famille monoparentale » et défiscaliser les pensions alimentaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Ouvrir aux parents seuls un droit au répit, avec des heures de garde.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Construire 14 réacteurs nucléaires et réduire la dépendance aux énergies fossiles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Multiplier par cinq la production de géothermie d'ici 2035.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Réserver les aides de la PAC à ceux qui travaillent la terre.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Refuser l'accord avec le Mercosur et alléger les procédures pour l'élevage.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Créer une Banque nationale du logement qui achèterait une part du bien avec l'acquéreur.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Diviser par deux les délais de construction et assouplir les règles d'urbanisme.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Produire une voiture électrique européenne à 10 000 € et étendre le leasing social.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Accélérer l'électrification du transport de voyageurs et de marchandises.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Faire de la France la première puissance européenne de l'IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Former tous les Français à l'IA, de l'école à la reconversion.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Créer des « États-Unis d'Europe » à partir d'un noyau de pays volontaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Poursuivre le soutien à l'Ukraine, notamment avec les avoirs russes gelés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Une journée référendaire chaque année et des référendums locaux facilités.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Supprimer 227 sièges de députés et 148 sièges de sénateurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Quotas d'immigration par secteur, votés par le Parlement tous les deux ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Permis à points sur le modèle canadien, avec priorité à l'immigration de travail.",
+   "document": "ifrap"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "cle": "roussel",
+ "mention": "Principales propositions de Fabien Roussel, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Recruter 100 000 soignants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Recruter 90 000 professeurs en cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Réduire la taille des classes et garantir 32 heures de cours par semaine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Donner plus de moyens à la justice pour accélérer les procédures.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Une police de proximité, avec 60 000 recrutements.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Recruter 21 000 pompiers professionnels.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Nationaliser TotalEnergies et une grande banque.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Créer un pôle public bancaire pour financer les investissements.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "SMIC à 2 200 € bruts.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Retraite à 60 ans à taux plein.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Garantir l'égalité salariale entre femmes et hommes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Obliger les partis à présenter 50 % d'ouvriers et d'employés aux législatives.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Doubler la production d'électricité décarbonée d'ici 2050, avec 20 EPR2.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Sortir des énergies fossiles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Produire 200 000 logements sociaux par an.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Porter à 30 % le quota de logements sociaux en zone urbaine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Produire un million de véhicules électriques à moins de 10 000 €.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Plafonner l'essence et le gazole à 1,60 € le litre.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Sortir de l'OTAN.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Reconnaître l'État de Palestine et soutenir l'Ukraine sans envoyer d'armes ni de soldats.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Recruter 500 000 fonctionnaires en cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Augmenter le point d'indice de 10 %, puis jusqu'à 30 % d'ici 2032.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Régulariser tous les travailleurs sans-papiers.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Garantir le budget et l'indépendance des médias publics.",
+   "document": "ifrap"
+  }
+ ]
+}

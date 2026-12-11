@@ -1,0 +1,172 @@
+{
+ "cle": "zemmour",
+ "mention": "Principales propositions de Éric Zemmour, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Mettre fin au numerus clausus et former massivement des médecins.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Alléger les tâches administratives à l'hôpital.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Classes de niveaux dès le collège.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Dictée quotidienne, calcul mental et histoire chronologique.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Construire 100 000 places de prison supplémentaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Peines planchers et perpétuité réelle.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Redéployer les policiers sur le terrain.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Doter les forces de l'ordre de la vidéosurveillance augmentée.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "280 Md€ de baisse des dépenses publiques, avec des baisses d'impôts.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Supprimer la CSG, les droits de succession et l'impôt sur la fortune immobilière.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Passer à une retraite par capitalisation.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Réduire l'indemnisation chômage de 18 à 12 mois au maximum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Limiter à trois ans le RSA des bénéficiaires capables de travailler.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Supprimer les subventions à la presse, aux syndicats et aux associations jugées politisées.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "6 nouveaux réacteurs nucléaires d'ici 2035 et 14 d'ici 2045.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Supprimer les aides publiques aux énergies renouvelables.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Réorienter la PAC vers la production.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Baisser les impôts et les normes, et augmenter le stockage de l'eau.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Diviser par deux la taxe foncière.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Vendre 10 % du parc social à ses occupants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Revenir à 90 km/h sur les routes nationales et départementales.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Donner la priorité aux trains de proximité.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Faire de la France le troisième grand pays de l'IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Réserver en priorité le surplus d'électricité nucléaire à l'IA française.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Supprimer l'aide au développement et l'Agence française de développement.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Revenir à un budget européen d'avant la crise du Covid.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Référendum sur l'immigration, la sécurité et la justice.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Faire primer les lois nouvelles sur les textes internationaux antérieurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "« Immigration négative » : 2 millions d'immigrés en moins à la fin du quinquennat.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Réserver aux Français les aides sociales non contributives et le logement social.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Privatiser l'audiovisuel public.",
+   "document": "ifrap"
+  }
+ ]
+}

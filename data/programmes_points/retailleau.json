@@ -1,0 +1,167 @@
+{
+ "cle": "retailleau",
+ "mention": "Principales propositions de Bruno Retailleau, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Un jour de carence non indemnisé pour les arrêts de travail.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Contrôle médical des arrêts de travail à trois et six mois.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Concentrer la recherche publique sur sept secteurs stratégiques.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Conserver le crédit d'impôt recherche et lutter contre ses abus.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Instaurer des peines planchers pour les violences contre les détenteurs de l'autorité publique.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Supprimer le juge d'application des peines et abroger la loi Belloubet.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "État d'urgence « anti-trafics » dans les quartiers les plus touchés par la drogue.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Peines courtes dès les premiers délits pour les mineurs impliqués dans les trafics.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "197 Md€ d'économies d'ici 2032, sans hausse d'impôts, dont 146 Md€ contre le déficit.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Inscrire une règle d'or budgétaire dans la Constitution par référendum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Remplacer le RSA et la prime d'activité par un revenu d'incitation à l'activité.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Supprimer les 35 heures et exonérer de cotisations les heures supplémentaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Regrouper les aides non contributives dans un compte social unique.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Doubler le revenu familial au troisième enfant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Prolonger les réacteurs nucléaires jusqu'à 80 ans quand la sûreté le permet.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Supprimer des taxes sur l'énergie pour baisser les factures.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Inscrire l'agriculture comme intérêt fondamental de la Nation dans la Constitution.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Retirer le principe de précaution de la Charte de l'environnement.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Construire un million de logements supplémentaires en cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Réserver le logement social aux personnes qui travaillent et aux familles avec enfants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Supprimer les zones à faibles émissions (ZFE).",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Porter la capacité des centres de données souverains à environ 1 GW d'ici 2030.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Former les actifs à l'IA, avec au moins 20 heures.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Maintenir l'aide à l'Ukraine à son niveau actuel.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Moderniser la dissuasion nucléaire et rédiger un nouveau livre blanc de la défense.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Élargir le référendum à tous les sujets, hors révision de la Constitution.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Permettre au droit français de primer sur le droit européen dans certains cas.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Supprimer le droit du sol et rendre obligatoire l'expulsion des étrangers condamnés ou menaçants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Quotas de titres de séjour fixés par la loi et système à points.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Regrouper l'audiovisuel public en un seul pôle.",
+   "document": "ifrap"
+  }
+ ]
+}

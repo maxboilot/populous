@@ -26,11 +26,10 @@ VOIX_2017 = {  # nom de famille en majuscules -> voix (décision 2017-169 PDR)
     "MÉLENCHON": 7059951, "ASSELINEAU": 332547, "FILLON": 7212995,
 }
 # clé de data/candidats.json -> nom de famille du bulletin
-NOMS = {"arthaud": "ARTHAUD", "asselineau": "ASSELINEAU", "attal": "ATTAL", "bertrand": "BERTRAND",
+NOMS = {"arthaud": "ARTHAUD", "attal": "ATTAL", 
         "dupont-aignan": "DUPONT-AIGNAN", "le_pen": "LE PEN", "lisnard": "LISNARD",
-        "melenchon": "MÉLENCHON", "philippe": "PHILIPPE", "philippot": "PHILIPPOT",
-        "zemmour": "ZEMMOUR", "retailleau": "RETAILLEAU", "roussel": "ROUSSEL",
-        "tondelier": "TONDELIER", "villepin": "VILLEPIN"}
+        "melenchon": "MÉLENCHON", "philippe": "PHILIPPE", "zemmour": "ZEMMOUR", "retailleau": "RETAILLEAU", "roussel": "ROUSSEL",
+        "tondelier": "TONDELIER", "villepin": "VILLEPIN", "polony": "POLONY"}
 
 def lire_2022(chemin):
     if chemin:

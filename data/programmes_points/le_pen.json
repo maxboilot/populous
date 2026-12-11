@@ -1,0 +1,162 @@
+{
+ "cle": "le_pen",
+ "mention": "Principales propositions de Marine Le Pen, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Rembourser à 100 % les soins dentaires et baisser le coût des lunettes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Inciter fortement les médecins à s'installer dans les déserts médicaux et développer la télémédecine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Instaurer l'uniforme à l'école primaire et au collège.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Mettre en place un collège modulaire valorisant les métiers manuels.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Construire 30 000 places de prison.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Abaisser la majorité pénale à 16 ans et réformer l'excuse de minorité.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Instaurer une présomption de légitime défense pour les forces de l'ordre.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "140 Md€ d'économies d'ici 2032 et un déficit sous les 3 %.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Inscrire une règle d'or budgétaire dans la Constitution par référendum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Exonérer d'impôt sur le revenu les actifs de moins de 30 ans jusqu'à 4 SMIC.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Pointage mensuel à France Travail pour toucher le chômage.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Créer un ministère de la Famille et une part fiscale entière dès le deuxième enfant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Garantir l'allocation adulte handicapé au-dessus du seuil de pauvreté.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "TVA à 5,5 % sur l'énergie et les carburants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Revenir à un prix national de l'électricité.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Garantir des prix justes aux agriculteurs face à la grande distribution.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Faciliter l'installation d'une nouvelle génération d'agriculteurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Priorité aux Français pour le logement social et les APL.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Accélérer les expulsions en cas de loyers impayés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Nationaliser les autoroutes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Rendre le train gratuit aux heures creuses et abroger les ZFE.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Taxer davantage les géants étrangers du numérique, au niveau de l'UE ou de l'OCDE.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Quitter le commandement intégré de l'OTAN.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Arrêter l'aide financière à l'Ukraine, en gardant un soutien matériel et humanitaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Soumettre plusieurs sujets au référendum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Augmenter les crédits consacrés à l'Outre-mer.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Référendum sur l'immigration : priorité nationale pour les aides et le logement, expulsions.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Remplacer l'aide médicale d'État par une aide limitée aux urgences.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Baisser puis privatiser une partie de l'audiovisuel public (hors franceinfo, Arte et Outre-mer).",
+   "document": "ifrap"
+  }
+ ]
+}

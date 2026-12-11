@@ -12,7 +12,7 @@ ajouté, retiré ou modifié sans faire échouer la vérification.
 Usage : python verifier_programmes.py [cle ...] [id_document=chemin.pdf ...]
 Dépendance : pypdf (pip install pypdf).
 """
-import hashlib, io, json, pathlib, re, ssl, subprocess, sys, unicodedata, urllib.error, urllib.request
+import hashlib, html, io, json, pathlib, re, ssl, subprocess, sys, unicodedata, urllib.error, urllib.request
 
 UA = "Populous/1.0 (+https://maxboilot.github.io/populous/)"
 
@@ -41,6 +41,34 @@ def pages_pdf(octets):
     return [(p.extract_text() or "") for p in PdfReader(io.BytesIO(octets)).pages]
 
 
+def texte_html(octets):
+    h = octets.decode("utf-8", "ignore")
+    h = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", "", h, flags=re.S)
+    return html.unescape(re.sub(r"<[^>]+>", " ", h))
+
+
+def verifier_points(cle, d, themes):
+    """Points (mesures d'une liste) repris d'une page web officielle : chaque
+    texte doit se retrouver mot pour mot sur la page dont l'adresse est citée."""
+    erreurs, pages = [], {}
+    ids = {doc["id"] for doc in d["documents"]}
+    for i, p in enumerate(d.get("points", []), 1):
+        if p["document"] not in ids:
+            erreurs.append("%s point %d : document inconnu %r" % (cle, i, p["document"]))
+        if p["theme"] not in themes:
+            erreurs.append("%s point %d : thème inconnu %r" % (cle, i, p["theme"]))
+        url = p["url"]
+        if url not in pages:
+            try:
+                pages[url] = normaliser(texte_html(telecharger(url)))
+            except Exception as e:  # page injoignable : on le dit, on n'ignore pas
+                erreurs.append("%s : page injoignable %s (%s)" % (cle, url, e))
+                pages[url] = None
+        if pages[url] is not None and (len(p["texte"].strip()) < 10 or normaliser(p["texte"]) not in pages[url]):
+            erreurs.append("%s point %d : texte absent de la page citée : %.70r" % (cle, i, p["texte"]))
+    return erreurs
+
+
 def verifier(chemin, local):
     d = json.loads(pathlib.Path(chemin).read_text(encoding="utf-8"))
     cle = d["cle"]
@@ -48,6 +76,8 @@ def verifier(chemin, local):
     erreurs, ignores, pages_par_doc = [], [], {}
     for doc in d["documents"]:
         did = doc["id"]
+        if doc.get("format") == "html":
+            continue
         if doc.get("format") != "pdf":
             erreurs.append("%s/%s : format %r non géré par ce script" % (cle, did, doc.get("format")))
             continue
@@ -66,7 +96,8 @@ def verifier(chemin, local):
             erreurs.append("%s/%s : %d pages au lieu de %d" % (cle, did, len(pages), doc["pages"]))
         pages_par_doc[did] = pages
     ids = {doc["id"] for doc in d["documents"]}
-    for i, p in enumerate(d["passages"], 1):
+    erreurs += verifier_points(cle, d, themes)
+    for i, p in enumerate(d.get("passages", []), 1):
         did = p["document"]
         if did not in ids:
             erreurs.append("%s passage %d : document inconnu %r" % (cle, i, did))
@@ -105,8 +136,9 @@ def main():
     total = 0
     for f in fichiers:
         err, ign = verifier(f, local)
-        n = len(json.loads(f.read_text(encoding="utf-8"))["passages"])
-        print("%-12s %s" % (f.stem, ("OK, %d passages mot pour mot" % n if not ign else "OK sauf documents ignorés") if not err else "ÉCHEC"))
+        contenu = json.loads(f.read_text(encoding="utf-8"))
+        n = len(contenu.get("passages", [])) + len(contenu.get("points", []))
+        print("%-12s %s" % (f.stem, ("OK, %d passages ou points mot pour mot" % n if not ign else "OK sauf documents ignorés") if not err else "ÉCHEC"))
         for e in err:
             print("   -", e)
         for e in ign:

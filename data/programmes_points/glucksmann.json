@@ -1,0 +1,177 @@
+{
+ "cle": "glucksmann",
+ "mention": "Principales propositions de Raphaël Glucksmann, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Mieux rémunérer les soignants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Dépister tôt les troubles psychiques chez les jeunes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Revaloriser le salaire de tous les enseignants sur cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Réduire le nombre d'élèves par enseignant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Davantage de moyens et d'effectifs, avec deux fois plus de Maisons de la justice et du droit.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Convention citoyenne sur les drogues, dont le cannabis.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Revenir à une police de proximité.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Renforcer les enquêtes contre le narcotrafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Stabiliser la dette d'ici 2032 en supprimant des dépenses et des niches fiscales jugées inefficaces.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Un grand emprunt européen pour la transition écologique.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "SMIC à 1 700 € net.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Abroger la réforme de l'assurance chômage et généraliser « Territoires zéro chômeur ».",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Un chèque énergie de 200 à 500 € pour 16 millions de foyers.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Un statut pour les familles monoparentales.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Doubler la production d'énergies renouvelables d'ici 2035.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Neutralité carbone en 2050 et fin des importations de gaz russe.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Réformer la PAC pour soutenir l'emploi et le revenu agricoles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Imposer des mesures miroirs aux produits importés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Encadrer les loyers dans les zones tendues.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Accélérer la construction de logements sociaux et développer le bail réel solidaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Un pass mobilité à 1 € par jour pour les moins de 25 ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Relancer les trains de nuit et créer un service public de transport rural.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Interdire les réseaux sociaux aux moins de 15 ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Créer une grande agence industrielle du numérique et de l'IA.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Augmenter fortement l'aide militaire à l'Ukraine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Un fonds européen de défense de 500 Md€ financé par un emprunt commun.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Élections à la proportionnelle et droit de vote à 16 ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Supprimer l'article 16 et créer un droit d'initiative citoyenne.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Régulariser les travailleurs sans-papiers.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Abroger la loi immigration de 2024 et ouvrir des voies légales d'immigration de travail.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Garantir le budget de l'audiovisuel public sur cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Protéger les revenus et les droits sociaux des artistes-auteurs.",
+   "document": "ifrap"
+  }
+ ]
+}

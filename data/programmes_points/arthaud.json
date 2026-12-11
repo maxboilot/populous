@@ -1,0 +1,52 @@
+{
+ "cle": "arthaud",
+ "mention": "Principales propositions de Nathalie Arthaud, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "economie",
+   "texte": "Réquisitionner les profits des grands groupes pour financer les services publics et les salaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Faire supporter la dette publique par les milliardaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "SMIC à 2 200 € nets, avec salaires et allocations indexés sur les prix.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Partager le travail entre tous sans perte de salaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Orienter l'intelligence artificielle vers les besoins essentiels : santé, agriculture, transports.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Mettre fin à la course aux armements.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Remplacer la concurrence entre pays par la coopération.",
+   "document": "ifrap"
+  }
+ ]
+}

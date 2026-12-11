@@ -1,0 +1,177 @@
+{
+ "cle": "villepin",
+ "mention": "Principales propositions de Dominique de Villepin, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Augmenter de 50 % les dépenses de prévention sur le quinquennat.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Plafonner le reste à charge selon le revenu.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Préserver le budget de l'éducation jusqu'au redressement des comptes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Faire du quantique un axe majeur de souveraineté.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Un parquet national contre les violences faites aux femmes et aux enfants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Rendre les affaires de viols aux cours d'assises avec jurés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Une agence de renseignement contre le narcotrafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Plus de compétences pour les polices municipales.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Ramener le déficit à 2,9 % du PIB d'ici 2031.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Créer un « Fonds France » réunissant les actifs de l'État.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Basculer plus de 200 Md€ de cotisations vers la CSG en dix ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Garantir un emploi ou une formation aux 18-25 ans qui n'ont ni l'un ni l'autre.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Un référent pour chaque personne ayant des besoins spécifiques.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Une loi-cadre contre la pauvreté.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Plafonner le carburant à 2,50 € le litre grâce à un encadrement fiscal des énergies fossiles.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Une loi pluriannuelle sur l'énergie, avec une trajectoire carbone.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Des contrats de long terme fixant volumes et prix selon les coûts de production.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "1,5 Md€ de plus par an pour transformer l'agriculture.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Produire 500 000 logements par an, en densifiant les zones tendues.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Une garantie universelle contre les loyers impayés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Nationaliser les autoroutes à la fin des concessions.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Un million de véhicules électriques en leasing social sur le quinquennat.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Un consortium européen pour une IA souveraine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Soumettre à la CSG la consommation d'IA des entreprises.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Porter l'aide au développement à 0,7 % du PIB.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Proposer à l'ONU un traité de sécurité sur l'IA, avec une agence internationale.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Référendums réguliers, y compris sur pétition d'électeurs.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Droit de vote à 16 ans et vote obligatoire sans sanction, avec reconnaissance du vote blanc.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Une programmation pluriannuelle avec des objectifs annuels par type d'immigration.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Obtenir plus de reprises des personnes sous OQTF par des traités avec les pays d'origine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Des Maisons des sports dans chaque bassin de vie.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Rémunérer les auteurs dont les œuvres ont servi à entraîner les IA.",
+   "document": "ifrap"
+  }
+ ]
+}

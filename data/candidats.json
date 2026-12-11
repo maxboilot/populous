@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-12T09:32:39Z",
+ "generated_at": "2026-12-11T17:07:28Z",
  "statuts": {
   "declare": "Candidature annoncée par la personne",
   "designe": "Désigné(e) par son parti",
@@ -31,33 +31,8 @@
    },
    "programme": {
     "statut": "disponible",
-    "fichier": "data/programmes/arthaud.json"
-   }
-  },
-  {
-   "cle": "asselineau",
-   "prenom": "François",
-   "nom": "Asselineau",
-   "nom_tri": "asselineau",
-   "parti": "Union populaire républicaine",
-   "declaration": {
-    "statut": "declare",
-    "date": null,
-    "precision": null,
-    "libelle": "Candidat déclaré",
-    "source_titre": "Sud Radio, liste des candidats déclarés",
-    "source_url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares",
-    "note": "Aucune annonce datée trouvée. À sourcer sur upr.fr ou dans la presse nationale."
-   },
-   "photo": {
-    "fichier": "data/candidats/photos/asselineau.jpg",
-    "auteur": "Union Populaire Républicaine",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg"
-   },
-   "programme": {
-    "statut": "a_documenter"
+    "fichier": "data/programmes/arthaud.json",
+    "points_fichier": "data/programmes_points/arthaud.json"
    }
   },
   {
@@ -83,33 +58,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg"
    },
    "programme": {
-    "statut": "a_documenter"
-   }
-  },
-  {
-   "cle": "bertrand",
-   "prenom": "Xavier",
-   "nom": "Bertrand",
-   "nom_tri": "bertrand",
-   "parti": "Nous France",
-   "declaration": {
-    "statut": "annonce",
-    "date": "2026-08-27",
-    "precision": "jour",
-    "libelle": "A confirmé qu'il sera candidat (« Je le serai »), déclaration formelle prévue « à la fin de l'année »",
-    "source_titre": "LCP",
-    "source_url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election",
-    "note": "Pas de déclaration formelle de candidature à la date du 10 oct. 2026."
-   },
-   "photo": {
-    "fichier": "data/candidats/photos/bertrand.jpg",
-    "auteur": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service",
-    "licence": "CC BY 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
-   },
-   "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/attal.json"
    }
   },
   {
@@ -135,7 +85,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais_(cropped).jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/dupont-aignan.json"
    }
   },
   {
@@ -161,7 +112,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/glucksmann.json"
    }
   },
   {
@@ -187,9 +139,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
    },
    "programme": {
-    "statut": "non_publie",
-    "note": "Aucun programme 2027 n'est publié sur le site du Rassemblement national ni sur celui de la campagne à la date du 10 octobre 2026.",
-    "source_titre": "rassemblementnational.fr et marinelepen.com, consultés le 10 octobre 2026"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/le_pen.json"
    }
   },
   {
@@ -215,7 +166,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_-_2013.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/lisnard.json"
    }
   },
   {
@@ -241,10 +193,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
    },
    "programme": {
-    "statut": "non_publie",
-    "note": "Une version remaniée du programme est annoncée pour début novembre 2026 (livre « L'Avenir en commun », en librairie le 6 novembre selon le site de campagne).",
-    "source_titre": "LCP",
-    "source_url": "https://lcp.fr/actualites/presidentielle-le-programme-remanie-de-la-nouvelle-france-de-jean-luc-melenchon-sera"
+    "statut": "propositions",
+    "fichier": "data/programmes/melenchon.json"
    }
   },
   {
@@ -270,35 +220,35 @@
     "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
    },
    "programme": {
-    "statut": "non_publie",
-    "note": "Aucun programme 2027 n'est publié sur le site d'Horizons à la date du 10 octobre 2026 : seuls des discours, des notes pour les adhérents et un plan contre le narcotrafic y figurent.",
-    "source_titre": "horizonsleparti.fr, consulté le 10 octobre 2026"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/philippe.json"
    }
   },
   {
-   "cle": "philippot",
-   "prenom": "Florian",
-   "nom": "Philippot",
-   "nom_tri": "philippot",
-   "parti": "Les Patriotes",
+   "cle": "polony",
+   "prenom": "Natacha",
+   "nom": "Polony",
+   "nom_tri": "polony",
+   "parti": "Nous sommes la France",
    "declaration": {
     "statut": "declare",
-    "date": "2026-05",
-    "precision": "mois",
-    "libelle": "A annoncé sa candidature sur France 2",
-    "source_titre": "Sud Radio",
-    "source_url": "https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027",
-    "note": "Candidature conditionnelle : il dit se retirer si Philippe de Villiers se présente. Date exacte (9 mai 2026 ?) à confirmer."
+    "date": "2026-10-14",
+    "precision": "jour",
+    "libelle": "A annoncé sa candidature sur France Inter",
+    "source_titre": "CNews",
+    "source_url": "https://www.cnews.fr/france/2026-10-14/presidentielle-2027-lessayiste-natacha-polony-annonce-sa-candidature-1934782",
+    "note": null
    },
    "photo": {
-    "fichier": "data/candidats/photos/philippot.jpg",
-    "auteur": "Thomas Bresson",
-    "licence": "CC BY 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg"
+    "fichier": "data/candidats/photos/polony.jpg",
+    "auteur": "Georges Biard",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_2013.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/polony.json"
    }
   },
   {
@@ -325,7 +275,8 @@
    },
    "programme": {
     "statut": "disponible",
-    "fichier": "data/programmes/retailleau.json"
+    "fichier": "data/programmes/retailleau.json",
+    "points_fichier": "data/programmes_points/retailleau.json"
    }
   },
   {
@@ -351,7 +302,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/roussel.json"
    }
   },
   {
@@ -378,7 +330,8 @@
    },
    "programme": {
     "statut": "disponible",
-    "fichier": "data/programmes/tondelier.json"
+    "fichier": "data/programmes/tondelier.json",
+    "points_fichier": "data/programmes_points/tondelier.json"
    }
   },
   {
@@ -388,13 +341,12 @@
    "nom_tri": "villepin",
    "parti": "La France humaniste",
    "declaration": {
-    "statut": "annonce",
-    "date": "2026-08-30",
+    "statut": "declare",
+    "date": "2026-11-20",
     "precision": "jour",
-    "libelle": "Se dit présent en 2027 ; confirmera sa candidature une fois la campagne commencée",
-    "source_titre": "Euronews",
-    "source_url": "https://fr.euronews.com/my-europe/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc",
-    "note": "Pas de déclaration formelle de candidature à la date du 10 oct. 2026."
+    "libelle": "A annoncé sa candidature à l'élection présidentielle",
+    "source_titre": "LCP",
+    "source_url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372"
    },
    "photo": {
     "fichier": "data/candidats/photos/villepin.jpg",
@@ -404,7 +356,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/villepin.json"
    }
   },
   {
@@ -430,7 +383,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Portrait_%C3%89ric_Zemmour,_avril_2022_cropped.jpg"
    },
    "programme": {
-    "statut": "a_documenter"
+    "statut": "propositions",
+    "points_fichier": "data/programmes_points/zemmour.json"
    }
   }
  ]

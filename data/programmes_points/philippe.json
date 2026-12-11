@@ -1,0 +1,162 @@
+{
+ "cle": "philippe",
+ "mention": "Principales propositions de Édouard Philippe, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Stabiliser les dépenses de santé en misant sur la prévention et les nouvelles technologies.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Augmenter de 20 % le salaire des enseignants sur cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Des écoles publiques autonomes pour les chefs d'établissement volontaires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Peines planchers et courtes peines de prison dès la première infraction.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Construire 30 000 places de prison.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Un « état d'urgence narco » dans les zones les plus touchées par le trafic.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Saisir les biens et les avoirs des trafiquants.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "150 Md€ d'économies d'ici 2032 et un déficit ramené à 2 % du PIB.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Baisser de 50 Md€ les impôts de production en supprimant autant d'aides aux entreprises.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Mettre fin aux 35 heures obligatoires.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Limiter à 12 mois l'indemnisation chômage, sauf pour les seniors.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Une allocation familiale unique de 350 € dès le premier enfant.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Trois jours de carence pour tous les arrêts maladie.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Huit réacteurs nucléaires en plus des six prévus.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Un fonds d'adaptation au climat de 2 Md€ par an.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Aucune surtransposition des règles européennes.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Défiscaliser les transmissions pour aider les jeunes à s'installer.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Construire 400 000 logements par an.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Supprimer les « frais de notaire » au premier achat pour les moins de 35 ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Une aide pour la voiture électrique d'occasion.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Porter la part du fret ferroviaire à 20 %.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Faire de la France le leader européen de la puissance de calcul.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Des zones d'accélération de l'IA, avec permis et raccordements simplifiés.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Soutenir pleinement l'Ukraine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Protéger le marché européen face à la concurrence chinoise.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Supprimer, fusionner ou privatiser une trentaine d'agences de l'État.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Supprimer 250 000 postes de fonctionnaires sur le quinquennat.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Diviser par deux l'immigration légale et suspendre le regroupement familial pendant cinq ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Dénoncer l'accord franco-algérien de 1968.",
+   "document": "ifrap"
+  }
+ ]
+}

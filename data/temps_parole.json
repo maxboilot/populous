@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-12T13:56:29Z",
+ "generated_at": "2026-12-11T17:07:40Z",
  "source_titre": "Arcom, relevés des temps de parole (open data)",
  "source_url": "https://www.data.gouv.fr/datasets/temps-de-parole-des-partis-et-personnalites-politiques-elections-municipales-2026",
  "debut": "2025-01",
@@ -11,20 +11,10 @@
    "secondes_gouvernement": 0,
    "mois_avec_releve": 4
   },
-  "asselineau": {
-   "secondes": 118,
-   "secondes_gouvernement": 0,
-   "mois_avec_releve": 2
-  },
   "attal": {
    "secondes": 140430,
    "secondes_gouvernement": 0,
    "mois_avec_releve": 12
-  },
-  "bertrand": {
-   "secondes": 60754,
-   "secondes_gouvernement": 0,
-   "mois_avec_releve": 11
   },
   "dupont-aignan": {
    "secondes": 45519,
@@ -56,11 +46,7 @@
    "secondes_gouvernement": 0,
    "mois_avec_releve": 12
   },
-  "philippot": {
-   "secondes": 10440,
-   "secondes_gouvernement": 0,
-   "mois_avec_releve": 11
-  },
+  "polony": null,
   "retailleau": {
    "secondes": 71390,
    "secondes_gouvernement": 452646,

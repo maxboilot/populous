@@ -1,0 +1,162 @@
+{
+ "cle": "lisnard",
+ "mention": "Principales propositions de David Lisnard, résumées par Populous à partir du comparateur Présidentielle 2027 de la Fondation iFRAP (un think tank). Ce n'est pas le programme officiel complet.",
+ "documents": [
+  {
+   "id": "ifrap",
+   "format": "html",
+   "titre": "Comparateur Présidentielle 2027",
+   "editeur": "Fondation iFRAP",
+   "date": "2026-12-11",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  }
+ ],
+ "selection": "Une ou deux propositions principales par thème. Date indiquée : celle de la consultation du comparateur.",
+ "points": [
+  {
+   "theme": "sante",
+   "texte": "Mieux rembourser les soins dans les zones qui manquent de médecins.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "sante",
+   "texte": "Accès direct aux infirmiers, kinés et pharmaciens, et maisons de santé généralisées.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Supprimer la carte scolaire.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "education",
+   "texte": "Laisser les chefs d'établissement recruter leurs équipes et gérer leur budget.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Rétablir les peines planchers pour les récidivistes et appliquer systématiquement une sanction.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "justice",
+   "texte": "Doubler les effectifs des tribunaux correctionnels.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Au moins 50 % des forces de sécurité présentes sur le terrain.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "securite",
+   "texte": "Cellules locales anti-stupéfiants placées sous l'autorité du préfet.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Au moins 200 Md€ d'économies d'ici 2032, dont 80 Md€ dès la première année.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "economie",
+   "texte": "Ramener la dépense publique sous 50 % du PIB en dix ans.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Un contrat de travail unique à la place du CDI et du CDD.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "travail",
+   "texte": "Allocations chômage dégressives, avec formation.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Fusionner les aides sociales en une allocation unique plafonnée.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "social",
+   "texte": "Déplafonner le quotient familial.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Prolonger les réacteurs jusqu'à 60 ans et construire six EPR.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "environnement",
+   "texte": "Refuser le nouveau projet d'éolien en mer.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Fin des surtranspositions des règles européennes et clauses miroirs sur les importations.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "agriculture",
+   "texte": "Autoriser les nouvelles techniques génomiques.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Supprimer les quotas de logements sociaux de la loi SRU.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "logement",
+   "texte": "Mettre fin à l'interdiction de louer les passoires thermiques, remplacée par un bonus-malus.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "transports",
+   "texte": "Supprimer les zones à faibles émissions (ZFE) par référendum.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "numerique",
+   "texte": "Instaurer une préférence nationale pour les technologies souveraines.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Maintenir le soutien à l'Ukraine.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "defense",
+   "texte": "Renforcer le Conseil et le Parlement européens face à la Commission et à la Cour de justice de l'UE.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Limiter la loi aux principes et laisser l'application aux collectivités et au gouvernement.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "institutions",
+   "texte": "Renforcer le contrôle du gouvernement par le Parlement.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Fin des régularisations de sans-papiers et quotas selon les besoins de l'économie.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "immigration",
+   "texte": "Regroupement familial sous conditions de ressources et d'intégration.",
+   "document": "ifrap"
+  },
+  {
+   "theme": "culture",
+   "texte": "Recentrer l'audiovisuel public, avec une privatisation envisagée de France 2.",
+   "document": "ifrap"
+  }
+ ]
+}
