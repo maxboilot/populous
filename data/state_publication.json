@@ -11,10 +11,12 @@
   "decisions_reel_publiees": [
     "L17-VD235059DEC",
     "L17-VD235060DEC",
-    "L17-VD235249DEC"
+    "L17-VD235249DEC",
+    "L17-VD235536DEC",
+    "L17-VD235537DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -22,51 +24,30 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 7 décembre au 9 décembre",
-          "titre": "3 textes votés à l’Assemblée nationale",
+          "eyebrow": "Votes du 9 décembre",
+          "titre": "2 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
-          "chiffres": {
-            "abstention": 1,
-            "contre": 9,
-            "pour": 75
-          },
+          "chiffres": null,
           "couleur": "vert",
-          "eyebrow": "Vote du 7 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "eyebrow": "Vote du 9 décembre 2026",
+          "suite": "L’Assemblée a adopté sans modification le texte du Sénat : le texte est définitivement adopté. Le Président de la République dispose de quinze jours pour le promulguer.",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+          "titre": "Projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et…",
           "type": "loi_resume"
         },
         {
-          "chiffres": {
-            "abstention": 138,
-            "contre": 5,
-            "pour": 321
-          },
+          "chiffres": null,
           "couleur": "vert",
           "eyebrow": "Vote du 9 décembre 2026",
-          "suite": "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation.",
+          "suite": "L’Assemblée a adopté sans modification le texte du Sénat : le texte est définitivement adopté. Le Président de la République dispose de quinze jours pour le promulguer.",
           "tampon": "ADOPTÉ",
-          "titre": "Projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire)",
-          "type": "loi_resume"
-        },
-        {
-          "chiffres": {
-            "abstention": 1,
-            "contre": 0,
-            "pour": 420
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 9 décembre 2026",
-          "suite": "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire)",
+          "titre": "Projet de loi autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements…",
           "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46) · senat.fr"
+      "source": "Sources : Constitution (art. 10 et 39) · assemblee-nationale.fr (fiche n°46) · assemblee-nationale.fr (dossier législatif)"
     },
     "scrutin": null,
     "type_reel": "lois"
