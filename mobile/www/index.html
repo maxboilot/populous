@@ -810,6 +810,15 @@ window.__VOTE_EARLY__ = (async function(){
   .progAbsents{font-size:11px;line-height:1.5;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
   .progHead{display:flex;align-items:center;gap:12px;padding-right:34px}
   .progHead .candPhoto{width:48px;height:48px}
+  #programmeSheet .recapTrail{margin-top:16px}
+  #programmeSheet .recapNode .dot,#programmeSheet .recapNode.current .dot{box-shadow:0 0 0 4px var(--card)}
+  .progThTitre{display:flex;align-items:center;gap:10px;margin:14px 0 4px;font-size:19px;font-weight:800;color:var(--ink)}
+  .progSec{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin:18px 0 8px}
+  .progPts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+  .progPts li{position:relative;padding:10px 12px 10px 28px;background:var(--card-alt);border-radius:12px;font-size:13px;line-height:1.5;color:var(--ink)}
+  .progPts li::before{content:"";position:absolute;left:12px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .progPts li.cle{background:var(--accent-soft);font-weight:700}
+  .progPts li.cle small{display:block;font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
 
   .actuRow{display:block;text-decoration:none;color:inherit}
   .actuRow .k{font-size:10px;font-weight:700;color:var(--dim);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -5043,7 +5052,7 @@ async function loadThemesProg(){
   return themesData;
 }
 async function loadProgramme(c){
-  try{ return await (await fetch(CANDIDATS_BASE + String(c.programme.fichier).replace(/^data\//,""), {cache:"no-store"})).json(); }
+  try{ return await (await fetch(CANDIDATS_BASE + String(c.programme.points_fichier || c.programme.fichier).replace(/^data\//,""), {cache:"no-store"})).json(); }
   catch(e){ return null; }
 }
 const dateLongue = iso => { const m = String(iso||"").match(/^(\d{4})-(\d{2})(?:-(\d{2}))?/); return !m ? "" : (m[3] ? parseInt(m[3],10) + (m[3]==="01" ? "er " : " ") : "") + MOIS_FR[parseInt(m[2],10)-1] + " " + m[1]; };
@@ -5066,36 +5075,72 @@ async function ouvrirProgramme(cle){
       <div><div class="eyebrow">Programme</div>
         <div class="candNom"><small>${esc(c.prenom)}</small>${esc(c.nom.toLocaleUpperCase("fr"))}</div></div>
     </div>`;
-  let corps;
-  if(prog.statut === "disponible"){
+  let corps, apres = null;
+  // « propositions » : format par points. Les versions installées plus anciennes
+  // ne le connaissent pas et affichent « arrivent bientôt » au lieu d'une erreur.
+  if(prog.statut === "disponible" || prog.statut === "propositions"){
     const [pg, themes] = await Promise.all([loadProgramme(c), loadThemesProg()]);
-    if(!pg || !pg.passages || !pg.passages.length){
+    const aPoints = !!(pg && pg.points && pg.points.length);
+    const elements = pg ? (aPoints ? pg.points : pg.passages) : null;
+    if(!elements || !elements.length){
       corps = `<p class="lead">Impossible de charger le programme pour l'instant — réessaie un peu plus tard.</p>`;
     } else {
       const docs = pg.documents || [];
       const docParId = Object.fromEntries(docs.map(x=>[x.id, x]));
-      const libelle = Object.fromEntries(themes.map(t=>[t.code, t.libelle]));
-      const ordre = themes.map(t=>t.code);
-      const presents = ordre.filter(code=>pg.passages.some(p=>p.theme===code));
-      const absents = ordre.filter(code=>!presents.includes(code)).map(code=>libelle[code]);
-      const entete1 = pg.mention ? esc(pg.mention) : `<b>${esc(docs[0].titre)}</b><br>${esc(docs[0].description)}<br>Publié par ${esc(docs[0].editeur)} · ${esc(dateLongue(docs[0].date))}`;
+      const entete1 = pg.mention ? esc(pg.mention) : `<b>${esc(docs[0].titre)}</b><br>${docs[0].description ? esc(docs[0].description) + "<br>" : ""}Publié par ${esc(docs[0].editeur)} · ${esc(dateLongue(docs[0].date))}`;
+      const mot = aPoints ? "proposition" : "extrait";
+      const nbPar = code => elements.filter(x=>x.theme===code).length;
       corps = `<div class="progDoc">${entete1}</div>
         <details class="progDocs"><summary>${docs.length > 1 ? "Documents sources (" + docs.length + ")" : "Document source"}</summary>
-          <ul>${docs.map(x=>`<li><b>${esc(x.titre)}</b><br>${esc(x.editeur)} · ${esc(dateLongue(x.date))}</li>`).join("")}</ul></details>
-        <p class="progRegle">Passages repris mot pour mot du document, sans résumé ni commentaire. Une vérification automatique contrôle que chaque passage figure bien dans la page citée.</p>
-        ${presents.map((code, i)=>{
-          const ps = pg.passages.filter(p=>p.theme===code);
-          return `<details class="progTh"${i===0 ? " open" : ""}><summary>${esc(libelle[code])}<span>${ps.length} passage${ps.length>1?"s":""}</span></summary>
-            ${ps.map(p=>progPassageHTML(c, docParId[p.document], p)).join("")}</details>`;
-        }).join("")}
-        <div class="progAbsents">Pas de passage dans ce document sur : ${esc(absents.join(", "))}.</div>
+          <ul>${docs.map(x=>`<li><b>${esc(x.titre)}</b><br>${esc(x.editeur)} · ${esc(dateLongue(x.date))}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">Ouvrir</a>` : ""}</li>`).join("")}</ul></details>
+        <p class="progRegle">${esc(pg.selection || "Textes repris du document, sans résumé ni commentaire.")} Choisis un thème.</p>
+        <div class="recapTrail">${themes.map(t=>{
+          const n = nbPar(t.code);
+          return `<button type="button" class="recapNode" data-theme="${esc(t.code)}" ${n ? "" : "disabled"}>
+            <div class="dot">${THEME_ICONS[t.code]||"•"}</div>
+            <div class="txt"><div class="tt">${esc(t.libelle)}</div>
+              <div class="ts">${n ? n + " " + mot + (n>1?"s":"") : "Rien dans ce document"}</div></div>
+          </button>`;
+        }).join("")}</div>
         <div class="progSrc" style="margin-top:12px"><a href="#" class="lienContact" data-objet="${esc(progSignalerObjet(c, null))}">Signaler une erreur</a></div>`;
+      apres = ()=>{
+        sheet.querySelectorAll(".recapNode:not(:disabled)").forEach(b=>{ b.onclick = ()=>voirTheme(b.dataset.theme); });
+      };
+      const voirTheme = code=>{
+        const t = themes.find(x=>x.code===code);
+        const liste = elements.filter(x=>x.theme===code);
+        let contenu;
+        if(aPoints){
+          const sections = [...new Set(liste.map(x=>x.section || ""))];
+          contenu = sections.map(sec=>`${sec ? `<div class="progSec">${esc(sec)}</div>` : ""}
+              <ul class="progPts">${liste.filter(x=>(x.section||"")===sec).map(x=>x.cle
+                ? `<li class="cle"><small>Mesure clé</small>${esc(x.texte)}</li>`
+                : `<li>${esc(x.texte)}</li>`).join("")}</ul>`).join("") +
+            `<div class="progSrc" style="margin-top:14px">Source : ${esc(docs[0].titre)}, ${esc(docs[0].editeur)} · <a href="#" class="lienContact" data-objet="${esc(progSignalerObjet(c, null))}">Signaler une erreur</a></div>`;
+        } else {
+          contenu = liste.map(x=>progPassageHTML(c, docParId[x.document], x)).join("");
+        }
+        const accueil = sheet.innerHTML;
+        sheet.innerHTML = `<button class="sheetClose" id="programmeClose" aria-label="Fermer">✕</button>
+          <button type="button" class="recapBack" id="progRetour">← Tous les thèmes</button>
+          <div class="progDoc" style="margin-top:8px">${esc(c.prenom)} ${esc(c.nom)}</div>
+          <div class="progThTitre"><span>${THEME_ICONS[code]||""}</span>${esc(t.libelle)}</div>${contenu}`;
+        sheet.scrollTop = 0;
+        $("#programmeClose").onclick = ()=>$("#programmePopup").classList.add("hidden");
+        $("#progRetour").onclick = ()=>{
+          sheet.innerHTML = accueil;
+          $("#programmeClose").onclick = ()=>$("#programmePopup").classList.add("hidden");
+          apres();
+          const n = sheet.querySelector(`.recapNode[data-theme="${code}"]`);
+          if(n) n.scrollIntoView({block:"center"});
+        };
+      };
     }
   } else if(prog.statut === "non_publie"){
     corps = `<p class="lead">Programme pas encore publié.</p>
       ${prog.note ? `<p class="progRegle">${esc(prog.note)}${prog.source_titre ? ` Source : ${esc(prog.source_titre)}.` : ""}</p>` : ""}`;
   } else {
-    corps = `<p class="lead">Les passages du programme officiel, repris mot pour mot et classés par thème, arrivent bientôt.</p>`;
+    corps = `<p class="lead">Les propositions du programme officiel, classées par thème, arrivent bientôt.</p>`;
   }
   sheet.innerHTML = entete + corps;
   const img = sheet.querySelector(".candPhoto");
@@ -5105,6 +5150,7 @@ async function ouvrirProgramme(cle){
   $("#programmeClose").onclick = ()=>popup.classList.add("hidden");
   popup.onclick = e=>{ if(e.target===popup) popup.classList.add("hidden"); };
   sheet.scrollTop = 0;
+  if(apres) apres();
 }
 
 let presiTab = "candidats";
@@ -5976,7 +6022,7 @@ initNotificationsPush();
    versions déjà installées avant ce bandeau ne l'ont pas : il servira pour
    les prochaines mises à jour. ?data=local&plateforme=ios&build=4 permet
    de le voir en test. */
-const APP_BUILD = 11;
+const APP_BUILD = 12;
 async function verifierMiseAJour(){
   const q = new URLSearchParams(location.search);
   const essai = q.get("data") === "local";
