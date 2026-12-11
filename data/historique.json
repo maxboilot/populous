@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-11T01:39:28.039626Z",
+  "generated_at": "2026-12-11T04:30:18.666437Z",
   "depuis": "2025-12-11",
-  "nombre": 135,
+  "nombre": 136,
   "lois": [
+    {
+      "numero": 10417,
+      "date": "2026-12-10",
+      "titre": "Renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "nature": "proposition de loi",
+      "lecture": "première lecture",
+      "solennel": false,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "sante",
+        "economie"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 62,
+        "contre": 0,
+        "abstention": 20,
+        "absent": 497
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0403_texte-adopte-seance.pdf",
+      "type": "scrutin"
+    },
     {
       "numero": 10400,
       "date": "2026-12-10",

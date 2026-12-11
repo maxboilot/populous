@@ -101,6 +101,18 @@
   },
   {
     "date": "2026-12-15",
+    "heure": "14:45",
+    "ordre_du_jour": "Examen du texte — La relance et la décentralisation du logement",
+    "themes": [
+      "logement",
+      "institutions"
+    ],
+    "dossier": "DLR5L17N54608",
+    "scrutin_annonce": false,
+    "lecture": "Nouvelle lecture"
+  },
+  {
+    "date": "2026-12-15",
     "heure": "15:00",
     "ordre_du_jour": "Discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
     "themes": [
@@ -110,18 +122,6 @@
     "dossier": "DLR5L17N53699",
     "scrutin_annonce": false,
     "lecture": "Commission mixte paritaire"
-  },
-  {
-    "date": "2026-12-15",
-    "heure": "15:00",
-    "ordre_du_jour": "Nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-    "themes": [
-      "logement",
-      "institutions"
-    ],
-    "dossier": "DLR5L17N54608",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
   },
   {
     "date": "2026-12-15",
@@ -163,7 +163,7 @@
   {
     "date": "2026-12-15",
     "heure": "21:30",
-    "ordre_du_jour": "Examen du texte — Simplifier le régime des nullités en procédure pénale (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Simplifier le régime des nullités en procédure pénale",
     "themes": [
       "justice"
     ],
@@ -174,7 +174,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — Améliorer l’accueil des gens du voyage au sein des collectivités locales et renforcer l’encadrement juridique des occupations illicites (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Améliorer l’accueil des gens du voyage au sein des collectivités locales et renforcer l’encadrement juridique des occupations illicites",
     "themes": [
       "institutions"
     ],
@@ -185,7 +185,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — Instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
     "themes": [
       "economie"
     ],
@@ -207,7 +207,7 @@
   {
     "date": "2026-12-16",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — Renforcer la réponse pénale contre les narcotrafiquants (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Renforcer la réponse pénale contre les narcotrafiquants",
     "themes": [
       "justice"
     ],
@@ -284,6 +284,24 @@
   },
   {
     "date": "2026-12-17",
+    "heure": "11:00",
+    "ordre_du_jour": "Examen du texte — Instances représentatives des Français établis hors de France",
+    "themes": [],
+    "dossier": "DLR5L15N37121",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2026-12-17",
+    "heure": "15:30",
+    "ordre_du_jour": "Examen du texte — Allocution du Président d'âge",
+    "themes": [],
+    "dossier": "DLR5L17N50155",
+    "scrutin_annonce": false,
+    "lecture": null
+  },
+  {
+    "date": "2026-12-17",
     "heure": "21:30",
     "ordre_du_jour": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
     "themes": [
@@ -305,6 +323,26 @@
     "dossier": "DLR5L17N54608",
     "scrutin_annonce": false,
     "lecture": "Nouvelle lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Proposition de loi organique portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (séance éventuelle)",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N53225",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Proposition de loi visant à dématérialiser l'état civil des bénéficiaires de la protection internationale (séance éventuelle)",
+    "themes": [],
+    "dossier": "DLR5L17N54606",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
   },
   {
     "date": "2027-01-06",

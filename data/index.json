@@ -4440,6 +4440,19 @@
     "type": "main_levee"
   },
   {
+    "numero": 10417,
+    "date": "2026-12-10",
+    "titre": "Renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0403_texte-adopte-seance.pdf",
+    "themes": [
+      "sante",
+      "economie"
+    ],
+    "type": "scrutin"
+  },
+  {
     "numero": 10400,
     "date": "2026-12-10",
     "titre": "Faciliter le financement de la rénovation énergétique par les économies d'énergie",

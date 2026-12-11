@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-12-11T01:39:24.724083Z",
-  "featured_numero": null,
+  "generated_at": "2026-12-11T04:30:14.171479Z",
+  "featured_numero": 10417,
   "featured_is_solennel": false,
-  "autres_scrutins_du_jour": [],
-  "aucun_vote_aujourdhui": true,
-  "last_featured_numero": 10400,
+  "autres_scrutins_du_jour": [
+    10401,
+    10402,
+    10403,
+    10404,
+    10405,
+    10406,
+    10407,
+    10408,
+    10409,
+    10410,
+    10411,
+    10412,
+    10413,
+    10414,
+    10415,
+    10416,
+    10418
+  ],
+  "aucun_vote_aujourdhui": false,
+  "last_featured_numero": 10417,
   "last_featured_date": "2026-12-10"
 }
