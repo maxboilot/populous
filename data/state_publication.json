@@ -15,10 +15,11 @@
     "L17-VD235060DEC",
     "L17-VD235249DEC",
     "L17-VD235536DEC",
-    "L17-VD235537DEC"
+    "L17-VD235537DEC",
+    "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -26,8 +27,8 @@
       "scenes": [
         {
           "duree": 3.8,
-          "eyebrow": "Votes du 9 décembre",
-          "titre": "2 textes votés à l’Assemblée nationale",
+          "eyebrow": "Votes du 9 décembre au 10 décembre",
+          "titre": "3 textes votés à l’Assemblée nationale",
           "type": "titre"
         },
         {
@@ -36,20 +37,37 @@
           "eyebrow": "Vote du 9 décembre 2026",
           "suite": "L’Assemblée a adopté sans modification le texte du Sénat : le texte est définitivement adopté. Le Président de la République dispose de quinze jours pour le promulguer.",
           "tampon": "ADOPTÉ",
-          "titre": "Projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et…",
+          "titre": "Projet de loi autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la…",
           "type": "loi_resume"
         },
         {
-          "chiffres": null,
+          "chiffres": {
+            "abstention": 0,
+            "contre": 1,
+            "pour": 89
+          },
           "couleur": "vert",
-          "eyebrow": "Vote du 9 décembre 2026",
-          "suite": "L’Assemblée a adopté sans modification le texte du Sénat : le texte est définitivement adopté. Le Président de la République dispose de quinze jours pour le promulguer.",
+          "eyebrow": "Vote du 10 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
           "tampon": "ADOPTÉ",
-          "titre": "Projet de loi autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements…",
+          "titre": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à…",
+          "type": "loi_resume"
+        },
+        {
+          "chiffres": {
+            "abstention": 15,
+            "contre": 0,
+            "pour": 121
+          },
+          "couleur": "vert",
+          "eyebrow": "Vote du 10 décembre 2026",
+          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
+          "tampon": "ADOPTÉ",
+          "titre": "Proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
           "type": "loi_resume"
         }
       ],
-      "source": "Sources : Constitution (art. 10 et 39) · assemblee-nationale.fr (fiche n°46) · assemblee-nationale.fr (dossier législatif)"
+      "source": "Sources : Constitution (art. 10, 39 et 45) · assemblee-nationale.fr (fiche n°46) · assemblee-nationale.fr (dossier législatif)"
     },
     "scrutin": null,
     "type_reel": "lois"
@@ -111,7 +129,9 @@
     10363,
     10381,
     10382,
-    10383
+    10383,
+    10385,
+    10395
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
