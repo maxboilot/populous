@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "heure": "09:00",
-    "ordre_du_jour": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N55353",
-    "scrutin_annonce": false,
-    "lecture": null
-  },
-  {
-    "date": "2026-12-11",
-    "heure": "14:00",
-    "ordre_du_jour": "Examen des amendements (art. 88) — Projet de loi de finances pour 2027",
-    "themes": [
-      "economie"
-    ],
-    "dossier": "DLR5L17N54629",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-11",
-    "heure": "15:00",
-    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N54951",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
     "date": "2026-12-14",
     "heure": "09:00",
     "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
