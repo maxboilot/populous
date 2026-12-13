@@ -1,20 +1,6 @@
 [
   {
     "numero": null,
-    "dossier": "DLR5L17N52922",
-    "date": "2025-12-12",
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2026",
-    "adopte": false,
-    "statut": "rejete",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2026",
-    "type": "main_levee"
-  },
-  {
-    "numero": null,
     "dossier": "DLR5L17N52428",
     "date": "2025-12-15",
     "titre": "Projet de loi de finances pour 2026",
