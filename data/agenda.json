@@ -14,6 +14,17 @@
   {
     "date": "2026-12-14",
     "heure": "09:00",
+    "ordre_du_jour": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la première partie du PLF pour 2027) (discussion commune)",
+    "themes": [
+      "economie"
+    ],
+    "dossier": "DLR5L17N55398",
+    "scrutin_annonce": false,
+    "lecture": null
+  },
+  {
+    "date": "2026-12-14",
+    "heure": "09:00",
     "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
     "themes": [
       "securite",
@@ -525,6 +536,17 @@
       "education"
     ],
     "dossier": "DLR5L17N54344",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-13",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles (séance éventuelle)",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N55336",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },

@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-14T17:39:50.119198Z",
+  "generated_at": "2026-12-14T22:59:20.763256Z",
   "depuis": "2025-12-14",
-  "nombre": 130,
+  "nombre": 131,
   "lois": [
+    {
+      "numero": 10425,
+      "date": "2026-12-14",
+      "titre": "Garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+      "nature": "proposition de loi",
+      "lecture": "texte de la commission mixte paritaire",
+      "solennel": true,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "justice",
+        "securite"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 312,
+        "contre": 0,
+        "abstention": 0,
+        "absent": 272
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425",
+      "type": "scrutin"
+    },
     {
       "numero": 10417,
       "date": "2026-12-10",

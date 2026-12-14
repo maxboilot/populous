@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-14T17:39:57.251807Z",
+  "generated_at": "2026-12-14T22:59:26.305481Z",
   "date": "2026-12-14",
-  "numero_vedette": 10422,
-  "lois": [],
+  "numero_vedette": 10425,
+  "lois": [
+    {
+      "nature_texte": "proposition de loi",
+      "intitule": "visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+      "lecture": "(texte de la commission mixte paritaire)",
+      "ensemble": {
+        "numero": 10425,
+        "nature": "ensemble",
+        "article": null,
+        "n_amendement": null,
+        "parent": null,
+        "auteur": null,
+        "issue": "adopte",
+        "pour": 312,
+        "contre": 0,
+        "abstentions": 0,
+        "votants": 312,
+        "solennel": true,
+        "objet": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425",
+        "vedette": true
+      },
+      "motions": [],
+      "articles": []
+    }
+  ],
   "autres": [
     {
       "numero": 10421,
@@ -36,7 +61,41 @@
       "solennel": false,
       "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
       "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10422",
-      "vedette": true
+      "vedette": false
+    },
+    {
+      "numero": 10423,
+      "nature": "motion",
+      "article": null,
+      "n_amendement": null,
+      "parent": null,
+      "auteur": null,
+      "issue": "rejete",
+      "pour": 125,
+      "contre": 0,
+      "abstentions": 0,
+      "votants": 125,
+      "solennel": false,
+      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10423",
+      "vedette": false
+    },
+    {
+      "numero": 10424,
+      "nature": "motion",
+      "article": null,
+      "n_amendement": null,
+      "parent": null,
+      "auteur": null,
+      "issue": "rejete",
+      "pour": 166,
+      "contre": 0,
+      "abstentions": 0,
+      "votants": 166,
+      "solennel": false,
+      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10424",
+      "vedette": false
     }
   ]
 }
