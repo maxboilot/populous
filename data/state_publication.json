@@ -19,49 +19,76 @@
     "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.8,
-          "eyebrow": "Votes du 10 décembre",
-          "titre": "2 textes votés à l’Assemblée nationale",
+          "duree": 3.4,
+          "eyebrow": "Populous · Les institutions",
+          "titre": "C'est quoi le Sénat ?",
           "type": "titre"
         },
         {
-          "chiffres": {
-            "abstention": 54,
-            "contre": 0,
-            "pour": 64
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 10 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
-          "type": "loi_resume"
+          "groupes": [
+            {
+              "couleur": [
+                143,
+                166,
+                255
+              ],
+              "label": "élus pour **6 ans**",
+              "n": 348
+            }
+          ],
+          "kicker": "Qui y siège ?",
+          "titre": "**348 sénateurs**",
+          "type": "points"
         },
         {
-          "chiffres": {
-            "abstention": 20,
-            "contre": 0,
-            "pour": 62
-          },
-          "couleur": "vert",
-          "eyebrow": "Vote du 10 décembre 2026",
-          "suite": "Pour devenir une loi, le texte doit être adopté dans les mêmes termes par l’Assemblée nationale et par le Sénat.",
-          "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
-          "type": "loi_resume"
+          "duree": 5.0,
+          "kicker": "Comment sont-ils élus ?",
+          "texte": "Au suffrage universel **indirect** : par des élus locaux, les « grands électeurs ».",
+          "type": "texte"
+        },
+        {
+          "groupes": [
+            {
+              "couleur": [
+                70,
+                104,
+                255
+              ],
+              "label": "La moitié, tous les **3 ans**",
+              "n": 174
+            },
+            {
+              "couleur": [
+                62,
+                74,
+                134
+              ],
+              "label": "",
+              "n": 174
+            }
+          ],
+          "kicker": "Un renouvellement partiel",
+          "titre": "Renouvelé **par moitié**",
+          "type": "points"
+        },
+        {
+          "duree": 4.8,
+          "kicker": "Son rôle",
+          "texte": "Il assure la représentation **des collectivités territoriales** de la République.",
+          "type": "texte"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46)"
+      "source": "Sources : senat.fr · Constitution, art. 24"
     },
     "scrutin": null,
-    "type_reel": "lois"
+    "type_reel": "pedagogique"
   },
   "dernier_sondage_publie": "2026-12-11|Elabe",
   "lois_publiees": [
@@ -130,7 +157,8 @@
     "bleuet-11-novembre",
     "budget-deux-parties",
     "naissance-loi",
-    "assemblee-nationale"
+    "assemblee-nationale",
+    "senat"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
