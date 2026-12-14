@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-14T10:52:27.987090Z",
-  "date": "2026-12-11",
-  "numero_vedette": 10420,
+  "generated_at": "2026-12-14T17:39:57.251807Z",
+  "date": "2026-12-14",
+  "numero_vedette": 10422,
   "lois": [],
   "autres": [
     {
-      "numero": 10419,
+      "numero": 10421,
       "nature": "motion",
       "article": null,
       "n_amendement": null,
       "parent": null,
       "auteur": null,
       "issue": "rejete",
-      "pour": 125,
+      "pour": 130,
       "contre": 0,
       "abstentions": 0,
-      "votants": 125,
+      "votants": 130,
       "solennel": false,
-      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10419",
+      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10421",
       "vedette": false
     },
     {
-      "numero": 10420,
+      "numero": 10422,
       "nature": "motion",
       "article": null,
       "n_amendement": null,
@@ -34,8 +34,8 @@
       "abstentions": 0,
       "votants": 172,
       "solennel": false,
-      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420",
+      "objet": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10422",
       "vedette": true
     }
   ]
