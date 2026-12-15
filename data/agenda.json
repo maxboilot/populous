@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-15",
-    "heure": "14:45",
+    "heure": "14:50",
     "ordre_du_jour": "Examen du texte — La relance et la décentralisation du logement",
     "themes": [
       "logement",
@@ -117,26 +117,14 @@
   },
   {
     "date": "2026-12-16",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-    "themes": [
-      "securite",
-      "economie"
-    ],
-    "dossier": "DLR5L17N54951",
-    "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
-  },
-  {
-    "date": "2026-12-16",
-    "heure": "09:00",
-    "ordre_du_jour": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
+    "heure": "09:15",
+    "ordre_du_jour": "Examen du texte — Renforcer la transparence fiscale publique des multinationales dans l’Union européenne",
     "themes": [
       "economie"
     ],
-    "dossier": "DLR5L17N54629",
+    "dossier": "DLR5L17N54935",
     "scrutin_annonce": false,
-    "lecture": "Nouvelle lecture"
+    "lecture": "Lecture unique"
   },
   {
     "date": "2026-12-16",
@@ -160,17 +148,6 @@
   },
   {
     "date": "2026-12-16",
-    "heure": "11:30",
-    "ordre_du_jour": "Examen du texte — Renforcer la transparence fiscale publique des multinationales dans l’Union européenne",
-    "themes": [
-      "economie"
-    ],
-    "dossier": "DLR5L17N54935",
-    "scrutin_annonce": false,
-    "lecture": "Lecture unique"
-  },
-  {
-    "date": "2026-12-16",
     "heure": "15:00",
     "ordre_du_jour": "Examen du texte — Affirmer la nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens",
     "themes": [
@@ -180,18 +157,6 @@
     "dossier": "DLR5L17N54910",
     "scrutin_annonce": false,
     "lecture": "Lecture unique"
-  },
-  {
-    "date": "2026-12-16",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-    "themes": [
-      "justice",
-      "travail"
-    ],
-    "dossier": "DLR5L17N53699",
-    "scrutin_annonce": false,
-    "lecture": "Commission mixte paritaire"
   },
   {
     "date": "2026-12-16",
@@ -414,8 +379,8 @@
   },
   {
     "date": "2027-01-11",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+    "heure": "16:00",
+    "ordre_du_jour": "Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
     "themes": [
       "justice"
     ],
@@ -426,38 +391,22 @@
   {
     "date": "2027-01-11",
     "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
-    "themes": [],
-    "dossier": "DLR5L17N54606",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2027-01-11",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-    "themes": [],
-    "dossier": "DLR5L17N54703",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2027-01-12",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-    "themes": [],
-    "dossier": "DLR5L17N54703",
-    "scrutin_annonce": false,
-    "lecture": "1ʳᵉ lecture"
-  },
-  {
-    "date": "2027-01-12",
-    "heure": "21:30",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
     "themes": [
-      "education"
+      "securite"
     ],
-    "dossier": "DLR5L17N54344",
+    "dossier": "DLR5L17N53096",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-12",
+    "heure": "21:30",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+    "themes": [
+      "securite"
+    ],
+    "dossier": "DLR5L17N53096",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -475,11 +424,22 @@
   {
     "date": "2027-01-13",
     "heure": "14:00",
-    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+    "ordre_du_jour": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
     "themes": [
       "education"
     ],
     "dossier": "DLR5L17N54344",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-13",
+    "heure": "14:00",
+    "ordre_du_jour": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+    "themes": [
+      "securite"
+    ],
+    "dossier": "DLR5L17N53096",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -532,6 +492,53 @@
       "education"
     ],
     "dossier": "DLR5L17N54344",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-18",
+    "heure": "16:00",
+    "ordre_du_jour": "Discussion de la proposition de loi, adoptée par le Sénat, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+    "themes": [],
+    "dossier": "DLR5L17N54606",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-19",
+    "heure": "21:30",
+    "ordre_du_jour": "Sous réserve de sa transmission, suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+    "themes": [],
+    "dossier": "DLR5L17N52958",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-20",
+    "heure": "21:30",
+    "ordre_du_jour": "Sous réserve de sa transmission, suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+    "themes": [],
+    "dossier": "DLR5L17N52958",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-21",
+    "heure": "09:00",
+    "ordre_du_jour": "Discussion du projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles",
+    "themes": [
+      "justice"
+    ],
+    "dossier": "DLR5L17N55336",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-21",
+    "heure": "09:00",
+    "ordre_du_jour": "Suite de la discussion de la proposition de loi  visant à moderniser et à simplifier la protection juridique des majeurs",
+    "themes": [],
+    "dossier": "DLR5L17N52958",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   }
