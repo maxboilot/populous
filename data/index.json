@@ -4413,6 +4413,28 @@
     "type": "main_levee"
   },
   {
+    "numero": 10427,
+    "date": "2026-12-14",
+    "titre": "La résilience des infrastructures critiques et au renforcement de la cybersécurité",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427",
+    "themes": [
+      "numerique"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10426,
+    "date": "2026-12-14",
+    "titre": "Moderniser et à rééquilibrer le fonctionnement du titre-restaurant",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426",
+    "themes": [],
+    "type": "scrutin"
+  },
+  {
     "numero": 10425,
     "date": "2026-12-14",
     "titre": "Garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",

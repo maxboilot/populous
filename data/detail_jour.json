@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:59:26.305481Z",
+  "generated_at": "2026-12-15T05:19:00.672826Z",
   "date": "2026-12-14",
-  "numero_vedette": 10425,
+  "numero_vedette": 10427,
   "lois": [
     {
       "nature_texte": "proposition de loi",
@@ -22,6 +22,54 @@
         "solennel": true,
         "objet": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
         "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425",
+        "vedette": false
+      },
+      "motions": [],
+      "articles": []
+    },
+    {
+      "nature_texte": "proposition de loi",
+      "intitule": "visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant",
+      "lecture": "(texte de la commission mixte paritaire)",
+      "ensemble": {
+        "numero": 10426,
+        "nature": "ensemble",
+        "article": null,
+        "n_amendement": null,
+        "parent": null,
+        "auteur": null,
+        "issue": "adopte",
+        "pour": 220,
+        "contre": 0,
+        "abstentions": 76,
+        "votants": 296,
+        "solennel": true,
+        "objet": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426",
+        "vedette": false
+      },
+      "motions": [],
+      "articles": []
+    },
+    {
+      "nature_texte": "projet de loi",
+      "intitule": "relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "lecture": "(texte de la commission mixte paritaire)",
+      "ensemble": {
+        "numero": 10427,
+        "nature": "ensemble",
+        "article": null,
+        "n_amendement": null,
+        "parent": null,
+        "auteur": null,
+        "issue": "adopte",
+        "pour": 230,
+        "contre": 58,
+        "abstentions": 4,
+        "votants": 292,
+        "solennel": true,
+        "objet": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427",
         "vedette": true
       },
       "motions": [],

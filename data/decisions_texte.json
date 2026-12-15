@@ -303,22 +303,6 @@
    "premiere_assemblee": true,
    "vote_ref": 10168,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55074"
-  },
-  {
-   "id": "L17-VD235105DEC",
-   "dossier": "DLR5L17N54608",
-   "titre": "La relance et la décentralisation du logement",
-   "nature": "projet",
-   "organique": false,
-   "ratification": false,
-   "date": "2026-11-24",
-   "lecture": "premiere",
-   "statut": "modifié",
-   "adopte": true,
-   "sans_modification": false,
-   "premiere_assemblee": false,
-   "vote_ref": 10102,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54608"
   }
  ]
 }
