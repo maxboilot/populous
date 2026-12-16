@@ -76,13 +76,45 @@
   },
   {
     "date": "2026-12-16",
-    "heure": "15:00",
+    "heure": "15:05",
     "ordre_du_jour": "Examen du texte — Affirmer la nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens",
     "themes": [
       "securite",
       "economie"
     ],
     "dossier": "DLR5L17N54910",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "15:05",
+    "ordre_du_jour": "Examen du texte — Interdire toute relation commerciale avec les colonies israéliennes illégales installées dans le Territoire palestinien occupé et sur le plateau du Golan",
+    "themes": [
+      "economie"
+    ],
+    "dossier": "DLR5L17N55272",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "15:05",
+    "ordre_du_jour": "Examen du texte — Les actes d’agression et de répression commis par la Fédération de Russie",
+    "themes": [],
+    "dossier": "DLR5L17N55271",
+    "scrutin_annonce": false,
+    "lecture": "Lecture unique"
+  },
+  {
+    "date": "2026-12-16",
+    "heure": "15:05",
+    "ordre_du_jour": "Examen du texte — Refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz",
+    "themes": [
+      "economie",
+      "environnement"
+    ],
+    "dossier": "DLR5L17N55395",
     "scrutin_annonce": false,
     "lecture": "Lecture unique"
   },
