@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-15T21:49:37.452281Z",
-  "depuis": "2025-12-15",
-  "nombre": 133,
+  "generated_at": "2026-12-16T01:24:13.091510Z",
+  "depuis": "2025-12-16",
+  "nombre": 134,
   "lois": [
+    {
+      "numero": 10429,
+      "date": "2026-12-15",
+      "titre": "Visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+      "titre_officiel": "l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+      "nature": "proposition de loi",
+      "lecture": "texte de la commission mixte paritaire",
+      "solennel": true,
+      "adopte": true,
+      "statut": "adopte",
+      "themes": [
+        "justice",
+        "travail"
+      ],
+      "sort": "l'Assemblée nationale a adopté",
+      "tally": {
+        "pour": 325,
+        "contre": 159,
+        "abstention": 5,
+        "absent": 99
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10429",
+      "type": "scrutin"
+    },
     {
       "numero": 10427,
       "date": "2026-12-14",

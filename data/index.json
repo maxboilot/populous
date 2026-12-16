@@ -1,18 +1,5 @@
 [
   {
-    "numero": null,
-    "dossier": "DLR5L17N52428",
-    "date": "2025-12-15",
-    "titre": "Projet de loi de finances pour 2026",
-    "adopte": true,
-    "statut": "adopte_modifie",
-    "themes": [
-      "economie"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2026",
-    "type": "main_levee"
-  },
-  {
     "numero": 4758,
     "date": "2025-12-16",
     "titre": "De financement de la sécurité sociale pour 2026",
@@ -4444,6 +4431,19 @@
     "themes": [
       "justice",
       "securite"
+    ],
+    "type": "scrutin"
+  },
+  {
+    "numero": 10429,
+    "date": "2026-12-15",
+    "titre": "Visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "adopte": true,
+    "statut": "adopte",
+    "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10429",
+    "themes": [
+      "justice",
+      "travail"
     ],
     "type": "scrutin"
   }
