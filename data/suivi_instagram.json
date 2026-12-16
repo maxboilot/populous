@@ -14320,8 +14320,47 @@
  },
  "2026-12-16": {
   "abonnements": 565,
-  "abonnes": 604,
+  "abonnes": 598,
   "posts": [
+   {
+    "commentaires": 0,
+    "date": "2026-12-16",
+    "debut_legende": "Présidentielle 2027 — sondage OpinionWay du 15/12/2026",
+    "enregistrements": null,
+    "id": "18142667557734057",
+    "jaime": 0,
+    "lectures": null,
+    "lien": "https://www.instagram.com/p/DhAgh9ziUq0/",
+    "partages": null,
+    "portee": null,
+    "type": "CAROUSEL_ALBUM"
+   },
+   {
+    "commentaires": 0,
+    "date": "2026-12-16",
+    "debut_legende": "Henri VI d'Angleterre est sacré roi de France, en la cathédrale Notre-",
+    "enregistrements": null,
+    "id": "18664829848063969",
+    "jaime": 0,
+    "lectures": null,
+    "lien": "https://www.instagram.com/p/Dg_6za4lf6R/",
+    "partages": null,
+    "portee": null,
+    "type": "CAROUSEL_ALBUM"
+   },
+   {
+    "commentaires": 0,
+    "date": "2026-12-16",
+    "debut_legende": "Vote d'hier à l'Assemblée nationale — Proposition de loi visant au ren",
+    "enregistrements": null,
+    "id": "17995697489859231",
+    "jaime": 0,
+    "lectures": null,
+    "lien": "https://www.instagram.com/p/Dg_wjiFFOuS/",
+    "partages": null,
+    "portee": null,
+    "type": "CAROUSEL_ALBUM"
+   },
    {
     "commentaires": 0,
     "date": "2026-12-15",
@@ -14672,47 +14711,8 @@
     "partages": null,
     "portee": null,
     "type": "CAROUSEL_ALBUM"
-   },
-   {
-    "commentaires": 0,
-    "date": "2026-12-11",
-    "debut_legende": "Léon X cède Parme et Plaisance à la France.",
-    "enregistrements": null,
-    "id": "17993159322065230",
-    "jaime": 0,
-    "lectures": null,
-    "lien": "https://www.instagram.com/p/DgzCwuNgC6a/",
-    "partages": null,
-    "portee": null,
-    "type": "CAROUSEL_ALBUM"
-   },
-   {
-    "commentaires": 0,
-    "date": "2026-12-11",
-    "debut_legende": "Vote d'hier à l'Assemblée nationale — Proposition de loi relative aux ",
-    "enregistrements": null,
-    "id": "18137232317495105",
-    "jaime": 0,
-    "lectures": null,
-    "lien": "https://www.instagram.com/p/DgytWjhiRKd/",
-    "partages": null,
-    "portee": null,
-    "type": "CAROUSEL_ALBUM"
-   },
-   {
-    "commentaires": 0,
-    "date": "2026-12-10",
-    "debut_legende": "Karl Olive (EPR)",
-    "enregistrements": null,
-    "id": "17962401084016969",
-    "jaime": 0,
-    "lectures": null,
-    "lien": "https://www.instagram.com/p/Dgx-HULiofj/",
-    "partages": null,
-    "portee": null,
-    "type": "CAROUSEL_ALBUM"
    }
   ],
-  "publications": 202
+  "publications": 208
  }
 }
