@@ -19,7 +19,7 @@
     "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -28,9 +28,9 @@
         {
           "couleur": "vert",
           "duree": 4.4,
-          "eyebrow": "Vote solennel · 15 décembre 2026",
+          "eyebrow": "Vote solennel · 16 décembre 2026",
           "tampon": "ADOPTÉ",
-          "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle…",
+          "titre": "Projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
           "type": "titre"
         },
         {
@@ -41,15 +41,15 @@
           "cartes": [
             [
               "Ce que c’est",
-              "Une proposition de loi : un texte déposé par des parlementaires."
+              "Un projet de loi : un texte déposé par le Gouvernement. Ici : nouvelle lecture à l’Assemblée nationale."
             ],
             [
               "Ce vote",
-              "Vote sur l’ensemble du texte. Résultat : adopté (325 pour, 159 contre, 5 abstentions)."
+              "Vote sur l’ensemble du texte. Résultat : adopté (239 pour, 54 contre, 122 abstentions)."
             ],
             [
               "La suite",
-              "Le compromis doit être approuvé par les deux assemblées. S’il l’est, le texte est définitif et part pour promulgation."
+              "Le Sénat l’examine à son tour en nouvelle lecture. S’il l’adopte sans modification, le texte est définitif ; sinon, l’Assemblée a le dernier mot en lecture définitive."
             ]
           ],
           "duree": 7.4,
@@ -62,9 +62,9 @@
           "type": "hemicycle"
         }
       ],
-      "source": "Sources : Constitution (art. 39 et 45) · senat.fr · assemblee-nationale.fr (fiche n°46)"
+      "source": "Sources : Constitution (art. 39 et 45) · assemblee-nationale.fr (fiche n°46)"
     },
-    "scrutin": 10429,
+    "scrutin": 10502,
     "type_reel": "loi"
   },
   "dernier_sondage_publie": "2026-12-16|Ifop",
@@ -137,7 +137,8 @@
     10425,
     10426,
     10427,
-    10429
+    10429,
+    10502
   ],
   "reels_pedagogiques_publies": [
     "bleuet-11-novembre",
