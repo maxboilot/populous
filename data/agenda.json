@@ -40,7 +40,7 @@
   {
     "date": "2027-01-06",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Créer une amende de responsabilisation scolaire",
     "themes": [
       "education"
     ],
@@ -51,7 +51,7 @@
   {
     "date": "2027-01-06",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — L’autonomie des collèges et des lycées",
     "themes": [
       "education"
     ],
@@ -62,7 +62,7 @@
   {
     "date": "2027-01-06",
     "heure": "09:30",
-    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche",
     "themes": [
       "sante",
       "economie",
@@ -223,6 +223,18 @@
       "justice"
     ],
     "dossier": "DLR5L17N55336",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-13",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Proposition de loi visant à sécuriser la procédure d'abrogation des cartes communales dans le cadre d'une approbation d'un plan local d'urbanisme (PLU) ou d'un plan local d'urbanisme intercommunal (PLUi) (séance éventuelle)",
+    "themes": [
+      "justice",
+      "logement"
+    ],
+    "dossier": "DLR5L15N38410",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
