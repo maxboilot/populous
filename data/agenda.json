@@ -2,7 +2,7 @@
   {
     "date": "2027-01-06",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — Proposition de loi organique portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Proposition de loi organique portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
     "themes": [
       "justice"
     ],
@@ -13,7 +13,7 @@
   {
     "date": "2027-01-06",
     "heure": "09:00",
-    "ordre_du_jour": "Examen du texte — Proposition de loi visant à dématérialiser l'état civil des bénéficiaires de la protection internationale (séance éventuelle)",
+    "ordre_du_jour": "Examen du texte — Proposition de loi visant à dématérialiser l'état civil des bénéficiaires de la protection internationale",
     "themes": [],
     "dossier": "DLR5L17N54606",
     "scrutin_annonce": false,
@@ -53,6 +53,15 @@
       "transports"
     ],
     "dossier": "DLR5L17N53140",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-06",
+    "heure": "15:00",
+    "ordre_du_jour": "Examen du texte — Instances représentatives des Français établis hors de France",
+    "themes": [],
+    "dossier": "DLR5L15N37121",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
   },
@@ -207,6 +216,15 @@
     "dossier": "DLR5L17N55336",
     "scrutin_annonce": false,
     "lecture": "1ʳᵉ lecture"
+  },
+  {
+    "date": "2027-01-13",
+    "heure": "09:00",
+    "ordre_du_jour": "Examen du texte — Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme (séance éventuelle)",
+    "themes": [],
+    "dossier": "DLR5L17N54696",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture (Sénat)"
   },
   {
     "date": "2027-01-13",
