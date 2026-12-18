@@ -363,5 +363,17 @@
     "dossier": "DLR5L17N54464",
     "scrutin_annonce": false,
     "lecture": "Lecture unique"
+  },
+  {
+    "date": "2027-02-17",
+    "heure": "09:30",
+    "ordre_du_jour": "Examen du texte — Protéger la santé mentale des agricultrices et des agriculteurs (séance éventuelle)",
+    "themes": [
+      "sante",
+      "agriculture"
+    ],
+    "dossier": "DLR5L17N53053",
+    "scrutin_annonce": false,
+    "lecture": "1ʳᵉ lecture"
   }
 ]
