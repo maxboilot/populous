@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-19T02:22:48.215702Z",
-  "featured_numero": 10506,
+  "generated_at": "2026-12-19T08:03:33.488084Z",
+  "featured_numero": null,
   "featured_is_solennel": false,
-  "autres_scrutins_du_jour": [
-    10503,
-    10504,
-    10505
-  ],
-  "aucun_vote_aujourdhui": false,
+  "autres_scrutins_du_jour": [],
+  "aucun_vote_aujourdhui": true,
   "last_featured_numero": 10506,
   "last_featured_date": "2026-12-18"
 }
