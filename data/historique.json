@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:44:59.072342Z",
-  "depuis": "2025-12-18",
-  "nombre": 134,
+  "generated_at": "2026-12-19T02:22:52.516880Z",
+  "depuis": "2025-12-19",
+  "nombre": 132,
   "lois": [
     {
       "numero": 10502,
@@ -3083,54 +3083,6 @@
         "absent": 0
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0207_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4839,
-      "date": "2025-12-18",
-      "titre": "Reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de grossesse",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de grossesse (première lecture).",
-      "nature": "proposition de loi",
-      "lecture": "première lecture",
-      "solennel": false,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "justice",
-        "social"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 93,
-        "contre": 0,
-        "abstention": 0,
-        "absent": 1
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0205_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4836,
-      "date": "2025-12-18",
-      "titre": "Réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
-      "titre_officiel": "l'ensemble de la proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982 (deuxième lecture).",
-      "nature": "proposition de loi",
-      "lecture": "deuxième lecture",
-      "solennel": false,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "justice",
-        "social"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 114,
-        "contre": 0,
-        "abstention": 0,
-        "absent": 1
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0204_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]

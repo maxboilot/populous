@@ -1,55 +1,5 @@
 [
   {
-    "numero": 4839,
-    "date": "2025-12-18",
-    "titre": "Reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de grossesse",
-    "adopte": true,
-    "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0205_texte-adopte-seance.pdf",
-    "themes": [
-      "justice",
-      "social"
-    ],
-    "type": "scrutin"
-  },
-  {
-    "numero": 4836,
-    "date": "2025-12-18",
-    "titre": "Réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
-    "adopte": true,
-    "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0204_texte-adopte-seance.pdf",
-    "themes": [
-      "justice",
-      "social"
-    ],
-    "type": "scrutin"
-  },
-  {
-    "numero": null,
-    "dossier": "DLR5L17N52460",
-    "date": "2025-12-18",
-    "titre": "Proposition de loi visant à protéger les jeunes de l'exposition excessive et précoce aux écrans et des méfaits des réseaux sociaux",
-    "adopte": true,
-    "statut": "adopte",
-    "themes": [
-      "numerique"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N52460",
-    "type": "main_levee"
-  },
-  {
-    "numero": null,
-    "dossier": "DLR5L17N51329",
-    "date": "2025-12-18",
-    "titre": "Simplifier la sortie de l’indivision successorale",
-    "adopte": true,
-    "statut": "adopte_modifie",
-    "themes": [],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_sortie_indivision_successorale",
-    "type": "main_levee"
-  },
-  {
     "numero": null,
     "dossier": "DLR5L17N52305",
     "date": "2025-12-22",
