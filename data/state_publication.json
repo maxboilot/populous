@@ -19,7 +19,7 @@
     "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -28,46 +28,67 @@
         {
           "duree": 3.4,
           "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi un vote solennel ?",
+          "titre": "C'est quoi le 49.3 ?",
           "type": "titre"
-        },
-        {
-          "duree": 4.2,
-          "kicker": "La définition",
-          "texte": "Un **scrutin public** sur l'ensemble d'un texte important.",
-          "type": "texte"
-        },
-        {
-          "duree": 5.4,
-          "kicker": "Quand ?",
-          "texte": "Il est fixé à l'avance, en général **le mardi après-midi**, après les questions au Gouvernement.",
-          "type": "texte"
         },
         {
           "etapes": [
             {
-              "kicker": "Un député absent",
-              "sous": "à un collègue",
-              "titre": "**Délègue son vote**"
+              "kicker": "Le Premier ministre",
+              "sous": "sur un texte",
+              "titre": "**Engage la responsabilité** du Gouvernement"
             },
             {
-              "kicker": "Le collègue",
-              "sous": "que le député absent",
-              "titre": "Vote **dans le même sens**"
+              "kicker": "Le résultat",
+              "sous": "sauf si une motion de censure est votée",
+              "titre": "Texte **considéré comme adopté**"
             }
           ],
-          "titre": "Voter malgré l'absence",
+          "titre": "Le 49.3, pas à pas",
           "type": "etapes"
         },
         {
-          "kicker": "Une limite",
-          "nombre": 1,
-          "sous": "par député",
+          "anneau": true,
+          "kicker": "Le délai",
+          "nombre": 24,
+          "sous": "pour déposer la motion de censure",
           "type": "chiffre",
-          "unite": "délégation reçue au maximum"
+          "unite": "heures"
+        },
+        {
+          "groupes": [
+            {
+              "couleur": [
+                69,
+                150,
+                109
+              ],
+              "label": "**289 voix** : la majorité des membres",
+              "n": 289
+            },
+            {
+              "couleur": [
+                62,
+                74,
+                134
+              ],
+              "label": "",
+              "n": 288
+            }
+          ],
+          "kicker": "Pour renverser le Gouvernement",
+          "sous": "Seuls les votes **pour** comptent",
+          "titre": "289 voix sur 577",
+          "type": "points"
+        },
+        {
+          "duree": 5.0,
+          "kicker": "Un exemple",
+          "texte": "En décembre 2024, une motion a été adoptée : **le Gouvernement a démissionné**.",
+          "type": "texte"
         }
       ],
-      "source": "Source : assemblee-nationale.fr, « Les votes à l'Assemblée nationale »"
+      "source": "Sources : Constitution, art. 49 · assemblee-nationale.fr"
     },
     "scrutin": null,
     "type_reel": "pedagogique"
@@ -152,7 +173,8 @@
     "assemblee-nationale",
     "senat",
     "lire-un-vote",
-    "vote-solennel"
+    "vote-solennel",
+    "article-49-3"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
