@@ -19,56 +19,65 @@
     "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "scenario": {
       "fin": {
         "duree": 3.8
       },
       "scenes": [
         {
-          "duree": 3.4,
+          "duree": 3.8,
           "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi un amendement ?",
+          "titre": "C'est quoi une commission mixte paritaire ?",
           "type": "titre"
         },
         {
-          "duree": 3.8,
-          "kicker": "La définition",
-          "texte": "Une **modification proposée** à un texte de loi.",
+          "duree": 4.2,
+          "kicker": "Le problème",
+          "texte": "Députés et sénateurs ne sont **pas d'accord** sur un texte.",
           "type": "texte"
         },
         {
-          "duree": 4.0,
-          "kicker": "Qui peut en déposer ?",
-          "texte": "Les députés, **et le Gouvernement aussi**.",
-          "type": "texte"
-        },
-        {
-          "etapes": [
+          "groupes": [
             {
-              "kicker": "D'abord",
-              "titre": "**En commission**"
+              "couleur": [
+                143,
+                166,
+                255
+              ],
+              "label": "**7 députés**",
+              "n": 7
             },
             {
-              "kicker": "Ensuite",
-              "titre": "**En séance publique**"
-            },
-            {
-              "kicker": "Enfin",
-              "titre": "Vote **sur l'ensemble** du texte"
+              "couleur": [
+                255,
+                140,
+                80
+              ],
+              "label": "**7 sénateurs**",
+              "n": 7
             }
           ],
-          "titre": "Où sont-ils examinés ?",
-          "type": "etapes"
+          "kicker": "La solution",
+          "titre": "Un compromis à **14**",
+          "type": "points"
         },
         {
-          "duree": 3.8,
-          "kicker": "Sur Populous",
-          "texte": "Chaque vote est consultable **siège par siège**.",
-          "type": "texte"
+          "droite": {
+            "kicker": "Sinon",
+            "sous": "si le Gouvernement lui demande de statuer",
+            "titre": "**Dernier mot** à l'Assemblée"
+          },
+          "gauche": {
+            "kicker": "Si ça marche",
+            "sous": "si les deux assemblées l'adoptent",
+            "titre": "Texte **définitif**"
+          },
+          "titre": "Et ensuite ?",
+          "type": "compare"
         }
       ],
-      "source": "Sources : assemblee-nationale.fr · senat.fr"
+      "source": "Source : senat.fr, « La commission mixte paritaire »"
     },
     "scrutin": null,
     "type_reel": "pedagogique"
@@ -156,7 +165,8 @@
     "vote-solennel",
     "article-49-3",
     "projet-ou-proposition",
-    "amendement"
+    "amendement",
+    "cmp"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
