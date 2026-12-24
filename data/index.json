@@ -1,30 +1,5 @@
 [
   {
-    "numero": 4947,
-    "date": "2025-12-23",
-    "titre": "Spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances",
-    "adopte": true,
-    "statut": "adopte",
-    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0207_texte-adopte-seance.pdf",
-    "themes": [
-      "economie"
-    ],
-    "type": "scrutin"
-  },
-  {
-    "numero": null,
-    "dossier": "DLR5L17N53386",
-    "date": "2025-12-23",
-    "titre": "Projet de loi spéciale prévue par l'article 45 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances",
-    "adopte": true,
-    "statut": "adopte_modifie",
-    "themes": [
-      "economie"
-    ],
-    "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/loi_speciale_2026",
-    "type": "main_levee"
-  },
-  {
     "numero": null,
     "dossier": "DLR5L17N52728",
     "date": "2026-01-05",

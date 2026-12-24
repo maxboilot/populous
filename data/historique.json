@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T22:00:03.337387Z",
-  "depuis": "2025-12-23",
-  "nombre": 132,
+  "generated_at": "2026-12-24T00:29:04.108806Z",
+  "depuis": "2025-12-24",
+  "nombre": 131,
   "lois": [
     {
       "numero": 10502,
@@ -3060,29 +3060,6 @@
         "absent": 2
       },
       "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0210_texte-adopte-seance.pdf",
-      "type": "scrutin"
-    },
-    {
-      "numero": 4947,
-      "date": "2025-12-23",
-      "titre": "Spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances",
-      "titre_officiel": "l'ensemble du projet de loi spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances (première lecture).",
-      "nature": "projet de loi",
-      "lecture": "première lecture",
-      "solennel": true,
-      "adopte": true,
-      "statut": "adopte",
-      "themes": [
-        "economie"
-      ],
-      "sort": "l'Assemblée nationale a adopté",
-      "tally": {
-        "pour": 496,
-        "contre": 0,
-        "abstention": 62,
-        "absent": 0
-      },
-      "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0207_texte-adopte-seance.pdf",
       "type": "scrutin"
     }
   ]
