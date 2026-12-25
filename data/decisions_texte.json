@@ -127,22 +127,6 @@
    "premiere_assemblee": false,
    "vote_ref": 10381,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
-  },
-  {
-   "id": "L17-VD235369DEC",
-   "dossier": "DLR5L17N53067",
-   "titre": "Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-   "nature": "proposition",
-   "organique": false,
-   "ratification": false,
-   "date": "2026-12-04",
-   "lecture": "deuxieme",
-   "statut": "adoptée sans modification",
-   "adopte": true,
-   "sans_modification": true,
-   "premiere_assemblee": true,
-   "vote_ref": null,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53067"
   }
  ]
 }
