@@ -19,7 +19,7 @@
     "L17-VD235538DEC"
   ],
   "dernier_reel": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "scenario": {
       "fin": {
         "duree": 3.8
@@ -28,7 +28,7 @@
         {
           "duree": 3.4,
           "eyebrow": "Populous · Les institutions",
-          "titre": "C'est quoi l'Assemblée nationale ?",
+          "titre": "C'est quoi le Sénat ?",
           "type": "titre"
         },
         {
@@ -39,35 +39,30 @@
                 166,
                 255
               ],
-              "label": "élus pour **5 ans**, au suffrage universel direct",
-              "n": 577
+              "label": "élus pour **6 ans**",
+              "n": 348
             }
           ],
           "kicker": "Qui y siège ?",
-          "titre": "**577 députés**",
+          "titre": "**348 sénateurs**",
           "type": "points"
         },
         {
-          "duree": 5.6,
-          "items": [
-            "Elle **vote la loi**",
-            "Elle **contrôle le Gouvernement**",
-            "Elle **évalue** les politiques publiques"
-          ],
-          "numerote": false,
-          "titre": "À quoi ça sert ?",
-          "type": "liste"
+          "duree": 5.0,
+          "kicker": "Comment sont-ils élus ?",
+          "texte": "Au suffrage universel **indirect** : par des élus locaux, les « grands électeurs ».",
+          "type": "texte"
         },
         {
           "groupes": [
             {
               "couleur": [
-                69,
-                150,
-                109
+                70,
+                104,
+                255
               ],
-              "label": "**289 voix** sur 577 : la majorité de ses membres",
-              "n": 289
+              "label": "La moitié, tous les **3 ans**",
+              "n": 174
             },
             {
               "couleur": [
@@ -76,15 +71,21 @@
                 134
               ],
               "label": "",
-              "n": 288
+              "n": 174
             }
           ],
-          "kicker": "Un pouvoir de contrôle",
-          "titre": "Censurer le Gouvernement",
+          "kicker": "Un renouvellement partiel",
+          "titre": "Renouvelé **par moitié**",
           "type": "points"
+        },
+        {
+          "duree": 4.8,
+          "kicker": "Son rôle",
+          "texte": "Il assure la représentation **des collectivités territoriales** de la République.",
+          "type": "texte"
         }
       ],
-      "source": "Source : assemblee-nationale.fr"
+      "source": "Sources : senat.fr · Constitution, art. 24"
     },
     "scrutin": null,
     "type_reel": "pedagogique"
@@ -166,7 +167,8 @@
     "bleuet-11-novembre",
     "budget-deux-parties",
     "naissance-loi",
-    "assemblee-nationale"
+    "assemblee-nationale",
+    "senat"
   ],
   "reels_prets_publies": [
     "lisnard-yougov-2026-11-19",
