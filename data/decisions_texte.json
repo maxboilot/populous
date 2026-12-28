@@ -111,22 +111,6 @@
    "premiere_assemblee": false,
    "vote_ref": 10384,
    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54567"
-  },
-  {
-   "id": "L17-VD235394DEC",
-   "dossier": "DLR5L17N53456",
-   "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
-   "nature": "proposition",
-   "organique": false,
-   "ratification": false,
-   "date": "2026-12-07",
-   "lecture": "premiere",
-   "statut": "modifiée",
-   "adopte": true,
-   "sans_modification": false,
-   "premiere_assemblee": false,
-   "vote_ref": 10381,
-   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
   }
  ]
 }
